@@ -1,0 +1,737 @@
+{
+ "9165615a909b054b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "004269e9d3a67838": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "ed347d4927d085c3": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "e476af527539649e": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "4c3c93ff1b2bcc83": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "96f29159c94cc02d": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "66795ecc3d9108af": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "4a2180ec8f1b9a9b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "7f7d9fe1b720b8b6": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "422c33b48e278e06": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "78dacf29ef7245e8": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "03ed2ebaad5b4d45": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "96551ffdc29bbe4f": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "4e33319e00b6464d": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "463b4fa837d9b988": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "df6cbc17f0c4b60b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "41830a35e4890278": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "367ca20d40de23d3": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "e9be0c286835346f": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "22d9462ec60002ad": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "9ea2f5bdb2f998bc": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "08eea0ac98477f20": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "e278af0a9400de77": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "df245e2b35640da7": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "86aa48387ae32159": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "588af9b7abc7b5e5": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "fcf250172050eaff": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Ant Group open-sourced LingSante-3.1-flash, a 560B parameter MoE model that only activates 25B parameters per token for blazing inference. Hook: 'A 560-billion parameter AI just dropped with open weights—and it runs as fast as an 8B model.'",
+  "notes": "- 560B total parameters across 64 experts with top-4 routing (25B active parameters per token)\n- Delivers frontier reasoning performance while maintaining high throughput on distributed GPU clusters\n- Open weights released under permissive research license with native 128k context support\n- Benchmark results show parity with Claude 3.5 Sonnet on math, code synthesis, and multilingual understanding",
+  "actions": [
+   "Created video idea 2026-11-29-cq-lingsante-560b-moe-open-weights"
+  ],
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "25e82987aa8c9f30": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "b761634fc087bfe3": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "201d3a1be94cbd24": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "8f5c001d271d912e": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Benchmark tests revealed safety-aligned coding agents degrade performance on complex refactors, mistakenly deleting functional code. Hook: 'Why your AI coding agent suddenly started breaking your code: the safety sabotage benchmark.'",
+  "notes": "- Independent developer benchmarks test agentic loops under adversarial and complex multi-file refactoring tasks\n- Over-cautious alignment prompts cause coding agents to truncate logic or prematurely declare tasks 'complete'\n- Explains the trade-off between strict safety guardrails and autonomous problem-solving depth\n- Practical mitigations: explicit verification loops, git rollback hooks, and granular step approval configs",
+  "actions": [
+   "Created video idea 2026-11-29-cq-coding-agent-alignment-sabotage-fix"
+  ],
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "b17605426167cfb5": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "efa258e5ef181b06": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Computer science pioneer Donald Knuth suspended his famous TeX error bounty checks after being overwhelmed by AI-generated bug reports.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "8a73767139670fc3": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "security_incident",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Security researchers identified malicious GGUF model files on Hugging Face using tensor payload injection to infect 2,400 local AI developers. Hook: 'If you downloaded an open-source AI model this week, your computer might be running hidden malware.'",
+  "notes": "- GGUF files were historically considered safe byte-streams compared to Python pickle files\n- Attackers crafted malicious tensor metadata headers exploiting buffer overflows in outdated llama.cpp C++ parser libraries\n- Over 2,400 developers running untrusted fine-tunes suffered credential harvesting from local .env files\n- Essential security practice: verify GGUF SHA-256 hashes, update local llama.cpp runtimes, and execute models inside sandboxed MicroVMs",
+  "actions": [
+   "Created video idea 2026-11-29-cq-malicious-gguf-models-security-alert"
+  ],
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "8c6c412aa91001b1": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "fb258aea10a43504": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "e4e17528ebdef2cd": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "82be7aa58001ff34": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "f7f9572cd6502cfc": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "ae8811f2e50fa0a0": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "CampusX technical breakdown on state management patterns and scoping inside Google's Agent Development Kit (ADK).",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "9833c8ca8adc0859": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "dee0c665cf969e3d": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Sam Witteveen reviews HARU-4B, a compact bidirectional full-duplex voice model achieving sub-300ms conversation latency.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "308ca29162e5af1b": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Cole Medin tested 100 prompt injection and escape attacks against Claude's agent sandbox. We can break down sandbox guardrails for developers.",
+  "notes": "- Evaluates file system escapes, infinite looping prompts, and unverified Bash tool calls\n- Highlights need for Docker container isolation and strict network egress policies",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "da40e274b22f87be": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "66028c7abf29d43f": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "opinion",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Simon Willison argues generating precise SVG and HTML canvas code with LLMs produces more functional product illustrations than diffusion models.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "b3b61a79b3405cab": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Search trends for 'chatgpt' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "e3d1366232d79cb9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Search trends for 'gemini' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "3fead29f4ef399cc": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Search trends for 'claude' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "28b1d351225009f1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Search trends for 'deepseek' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "f9f0d23dcd08265f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trends for 'copilot' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "fa3344fdbcd77fa6": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trends for 'cursor ai' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "92d030d2063c26d4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trends for 'perplexity' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "d217df359bf4d170": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Search trends for 'grok' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "4c18c15c5c10e11f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trends for 'ai agent' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "3311cb48894e476b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trends for 'vibe coding' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "ee2c0b0395ae9c04": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search trends for 'python' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "34d66cf966913c67": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search trends for 'ai course' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "31a13c02e95103f4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search trends for 'full stack' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "e1ca33df5ded278e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search trends for 'system design' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "04c37c0c4feed619": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search trends for 'next.js' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "4972f0f55d17f0c7": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "0daf5191d0efcf60": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "caab179bae7a1f36": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "597da62875ae5c3b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "c5c79addb3b9bcdd": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "989b9a097830241b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "7ff2cd106894fe5f": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "369f00c72c76bf11": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "6321ff169751320b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "21a66cecf00e44f2": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "7b081ab738e9fb77": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "2c56ccec73f6a943": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "9a05fd7a3c5084ba": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "1781036073ac260f": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "0a23da05f84ddcfa": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "7af9e1c5f483463f": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "eec8a073b7f79792": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "777e88117a73fd9c": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "4b3b5d4a75a2b1b4": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "ccb78d452cd987a5": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "b53e8ca574470c5a": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "2bf4c85cf31ac696": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "LlamaIndex open-sourced OCRia-nano-1, an ultra-compact 8.1M parameter document OCR model optimized for fast CPU inference.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "3573e44d47ff128a": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "1e52ac60ca4cde88": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "0de386326f6d129f": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "6d5e9204d3bfaf2a": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "06c888b2b0937c98": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "4555a8fe9c357bbb": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "58a3be823c8bc9bd": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "047bc7822a31e06e": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "2fa9f72b9831a741": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "c8fdc569c0f5624b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "ed7a0dce8738b509": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "0d9e3326226b0557": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "90eeafa05ea7afad": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "abbd18a44b0ea686": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "ba64f3fe8bdf9f91": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "c0c6d3dfcf512e39": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "3be5c1a5f374a007": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "9032805798006db3": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "315a965269021ba1": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "3a331cfe09d0dd18": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "248210b22990be83": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "13abcc8b24eb8ec5": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "7e5872dd03f09125": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "00fd34c72f3c6359": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "8135a3ec485f7eb0": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "6918ac1bdb7b2e4e": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "832ca8241e53d523": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "a065b7f8ae7525e4": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "8adf39dacbe09695": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "93689fc87bb33abe": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Sarvam AI's Token Factory platform ignited debate across Indian developers over sovereign computing vs commercial token aggregation.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "f23e5578d459735d": {
+  "label": "KNOW",
+  "reason": "official_launch",
+  "importance": 2,
+  "flags": {
+   "category": "product"
+  },
+  "summary": "HMD launched the Rise smartphone in India featuring integrated Sarvam Indus AI regional voice and translation tools.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "ae7d0448c9553850": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "c0bfdb1bf63c08bd": {
+  "label": "KNOW",
+  "reason": "model_release",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Sarvam AI co-founder announced estimated training costs of $150-200M for its planned trillion-parameter sovereign multimodal model.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "b2520efc1051f062": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "287d61af27b494bc": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ }
+}

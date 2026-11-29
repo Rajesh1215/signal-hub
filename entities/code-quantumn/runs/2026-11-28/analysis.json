@@ -1,0 +1,715 @@
+{
+ "e6f1df63721a646e": {
+  "label": "STUDY",
+  "importance": 4,
+  "reason": "tutorial",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Hugging Face demonstrated training and serving LTX-2.5 open video generation models on AWS Trainium3 custom accelerators.",
+  "notes": "- Details Neuron SDK compilation and kernel optimizations for diffusion transformers\n- Benchmarks 40% cost reduction vs standard Nvidia H100 GPU clusters\n- Case study in alternative silicon acceleration for multimodal foundation models",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "fe346c067f062e46": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Ollama v0.40.19 officially ships with enhanced Metal decode pipelines and optimized context caching for Apple Silicon.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "d095c40105155c93": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "52c37512f54d9185": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "7d5a20d9548468f9": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "d9acc592a8d46b6d": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "a7b4c8b753680677": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "08169daa75f672a0": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "70918e0d7722af31": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "14f2e9b50930e1c0": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "e39f5d959c17793a": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "40653a15f8ead6fb": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "fb5c15a5321c1f42": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "e1ad96ed79a1009e": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "2f6ae3f3b33fee5d": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "c25df0268834f689": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "30fb846b4ad9823b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "daddfd2dc54ee642": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "432c4002ec4ae44d": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "9f6e24d694912ef7": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "29569486c0b7a52d": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "54ed631512b0f466": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "c66a487be6dee282": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "2b7728d45a953991": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "a6b7c2327648a817": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "454473c1117d4950": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "b5ae19ed7f6fa586": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "c68364e258d1855d": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "cd86a818518ee646": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "bee33ae8b111be8b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "902f9e74375471f9": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "2da810dbf9ac697c": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "565678574197f2cc": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "812d4d1203c5dce6": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "d229e177972f1a16": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "abd391f5104a5616": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "7855a2d1e7eacf6c": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "d099752f5cb29bd3": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "7ec6753b9d9b2b60": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "1365ec605d8945f0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "6f2a11ce048c195b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "59024877a9841918": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "497c0c6f1849e8a7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "a17600c2d3ed4df9": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "05530a732ddbc6be": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "cdb6f83b26248bea": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "254417caa438e708": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "83f6a093431ecc17": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "c6dfa5c96d9b30c1": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "8fdecf4277faee98": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "5a069d436aa13c31": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "8887f6d70b4da009": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "701b33b8dbd5f743": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "876840cbeda808c7": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "2457d334fbc87769": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "2331a5f54304f809": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "1ff138327f0c1e47": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "91f727853f927c2a": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "1c0c74e996514b76": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Search trends for 'chatgpt' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "a0e1b194d7f3695e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Search trends for 'gemini' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "e0dcdffc20fda591": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Search trends for 'claude' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "3d3e4fe58e108001": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Search trends for 'deepseek' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "7add13a474688e89": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trends for 'copilot' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "34b070dca0218468": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trends for 'cursor ai' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "61793a3a48c43971": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trends for 'perplexity' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "4b4373df494e7405": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Search trends for 'grok' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "0e1830df0b37ed48": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trends for 'ai agent' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "b7595b23b85a1653": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trends for 'vibe coding' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "4610ed28902aa118": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search trends for 'python' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "c3ceaee95a6f40e0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search trends for 'ai course' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "27be219bb6b67a2e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search trends for 'full stack' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "6522895796b2737e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search trends for 'system design' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "17feb071c431e63a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search trends for 'next.js' in India: top queries show user interest in setup, tutorials, and alternatives.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "16fc87e62c5fdcdb": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "7594d956f9c46433": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "minor_update",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "Maintenance releases bringing bug fixes and stability improvements for local workflows.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "9bcb123e1a1cad87": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "05cd82f17e91039d": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "e38ee7feeb79db6d": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "57d5ad5e14e01ddb": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "449decddd906a3ff": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "b94334cfa802f073": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "91c8c085d7621467": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "df6177cab986bdce": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "a64bb94433bb53ec": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "debcde122124dbe7": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "041b31736c632ef8": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "613f5ebe2ecc8629": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "34fc94e0ac92e26e": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "1c4757273b5c15a8": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "fb237e071a504d88": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "ff34d4cf81a44dd0": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "0bf405fac7bdbc4e": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "ea630dc153f4b38d": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "7abc4a1138cfc57c": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "50b7f648c7084a54": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "8b392dff25c2fab9": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "6091e04be11ee2ea": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "542ef70fdcfa0ace": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "4db6cfd6c22aefff": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "ba14e0afc321a912": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "73d8bd1d635d9c12": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "b82e1573158d2c01": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "c7a5266e3a304161": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "21395f2a9b20a6ad": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Google researchers published DeepCrossAttention, an attention compression method achieving 3x faster decoding with minimal quality degradation.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "b00ddb56c3dabdc1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "6ab8df8553b13579": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "851b36e350d9652a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "c5f22d0c2c5d00e7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "add1802ea44d652a": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "3b5dae640176424b": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "5dd8fcc6a76f8f8b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "83c0fc727e67f173": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "a1518ffb7123c1a8": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "45444af862c54017": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "NetworkChuck showcases Nod, an open-source autonomous agent engine built on n8n workflows. We can show how to self-host it on a $5 VPS.",
+  "notes": "- Integrates local Ollama LLMs with n8n node automation\n- Self-hosted alternative to proprietary agent platforms with zero subscription costs\n- Demonstrates webhook triggers, multi-tool execution, and persistent memory",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "5ba1f76deeacceab": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "3effd1a185762cca": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Simon Willison released datasette-mcp 0.4, allowing AI agents to query and inspect SQLite databases via the Model Context Protocol.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "c26edf1f36095c41": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "73b489976b8e35ac": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Sarvam AI demonstrated live broadcast dubbing and speech-to-speech translation tools for Indian media networks.",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "5fa3863f951ff14f": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "7668a9628873e7b0": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ },
+ "97779ffff22b2ce0": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-11-29T09:45:57Z"
+ }
+}

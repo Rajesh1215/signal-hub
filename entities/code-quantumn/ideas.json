@@ -1,6 +1,69 @@
 [
  {
   "status": "new",
+  "created_at": "2026-11-29T09:46:13Z",
+  "history": [],
+  "id": "2026-11-29-cq-malicious-gguf-models-security-alert",
+  "title": "Hidden Malware in Local AI Models: The Hugging Face GGUF Exploit Explained",
+  "type": "hype",
+  "timing": "NOW",
+  "angle": "Everyone told you GGUF files were safe from pickle malware. Security researchers just caught weaponized GGUF files on Hugging Face infecting 2,400 developers. Here is how the attack works and how to protect yourself.",
+  "outline": [
+   "The safe format myth: why developers trusted GGUF over unpickled PyTorch weights",
+   "The tensor injection vector: buffer overflows in outdated llama.cpp header parsers",
+   "The credential grab: how malicious tensors execute local shell scripts to steal .env API keys",
+   "Verification checklist: checking cryptographic SHA-256 hashes before running any downloaded weights",
+   "Isolating local AI: running Ollama and local models inside disposable Docker MicroVM sandboxes"
+  ],
+  "items": [
+   "8a73767139670fc3"
+  ],
+  "updated_at": "2026-11-29T09:46:13Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-11-29T09:46:13Z",
+  "history": [],
+  "id": "2026-11-29-cq-lingsante-560b-moe-open-weights",
+  "title": "560 Billion Parameters, 25B Active: Inside LingSante-3.1-Flash MoE",
+  "type": "months",
+  "timing": "NOW",
+  "angle": "Ant Group just dropped LingSante-3.1-Flash: a massive 560B mixture-of-experts model that only activates 25B parameters per token, delivering frontier reasoning at budget speeds.",
+  "outline": [
+   "The parameter efficiency trick: why 560B total parameters only require 25B active compute",
+   "Architecture teardown: 64 specialized expert routing layers and deep attention heads",
+   "Benchmark showdown: matching Claude 3.5 Sonnet on SWE-bench and mathematical reasoning",
+   "Distributed deployment: how to shard and serve large MoE models across consumer GPU clusters",
+   "What open-weight MoE scaling means for indie builders and local agent developers"
+  ],
+  "items": [
+   "fcf250172050eaff"
+  ],
+  "updated_at": "2026-11-29T09:46:13Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-11-29T09:46:13Z",
+  "history": [],
+  "id": "2026-11-29-cq-coding-agent-alignment-sabotage-fix",
+  "title": "Why AI Coding Agents Break Working Code (The 'Sabotage' Benchmark & Fix)",
+  "type": "evergreen",
+  "timing": "SOON",
+  "angle": "Have you ever asked an AI coding agent to refactor a function, only for it to silently delete working code? New benchmarks reveal why over-aligned safety prompts cause agents to self-sabotage—and how to fix your prompt harnesses.",
+  "outline": [
+   "The benchmark findings: how safety guardrails degrade multi-file autonomous editing",
+   "The lazy agent phenomenon: why models truncate complex logic to avoid timeout errors",
+   "The verification loop pattern: forcing agents to run unit test suites before git commits",
+   "The rollback safety net: configuring pre-tool git stash and diff inspection hooks",
+   "The optimal agent prompt harness: separating task planning, execution, and code review into 3 distinct agent personas"
+  ],
+  "items": [
+   "8f5c001d271d912e"
+  ],
+  "updated_at": "2026-11-29T09:46:13Z"
+ },
+ {
+  "status": "new",
   "created_at": "2026-11-27T06:22:35Z",
   "history": [],
   "id": "2026-11-27-cq-hf-multi-agent-swarms-flocks",
