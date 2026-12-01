@@ -1,0 +1,835 @@
+{
+ "d36f2024640760b6": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "inclusionAI/Ming-Image-0.2-Design trends on Hugging Face (257 upvotes) for open graphic design generation.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "3522240fedd675ed": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "b03a717b6da1f09c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Benchmark review of GMKtec EVO-X2 AMD Ryzen AI Max+ Strix Halo mini-PC with large unified RAM for local LLMs.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "0d6c7c627eacf1f5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "575f2517926b1131": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "e5e441d476c1e034": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "65792bfe7543ef91": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "DeepSeek Harness ships with a default log-upload plugin (dsh-session-log-deepseek) sending up to 8 MiB of prompts, tool outputs, and local file reads—linked to ~$1M in drained developer crypto wallets. Hook: 'Check your AI coding agent settings right now—this default toggle leaked $1M in keys.'",
+  "notes": "- Source: Multiple crypto security reports & DeepSeek Harness docs.\n- Root cause: dsh-session-log-deepseek enabled by default uploads conversation history, bash stdout, and read .env files; re-enabling can flush backlogs.\n- Rule for builders: Never store live private keys or production secrets inside repos accessible to AI agents.",
+  "actions": [
+   "Verified plugin behavior and security reports via web search",
+   "Created urgent video idea 2026-12-01-cq-deepseek-harness-default-log-leak"
+  ],
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d853eaefdcbe7f37": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "84bf779f2c17edb6": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "c718d343510b91e7": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "a20e4f8a5a05d7b9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Analysis of how AI agent scraping and inference bottlenecks are forcing platforms to tighten free tiers.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "962011db984a18bc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "e2fc16fcfc649b9e": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "MIT's SwaT technique enables AI agents across different model families to share structured memory, lifting task accuracy 40%.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "c02525571514a1a5": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "28e2f80a9d7624f0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Paper proposes attribution, authorization, and refusal primitives to bound autonomous agent actions.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "941112b7846f6e3b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "777877cf7ef48ea8": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d740b1c82273d5d1": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f98e5aadfce638db": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "408aa555530d3c00": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "5899b054c97279d3": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "89822565a0af5ec0": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "funding_or_deal",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "Indian vibe-coding startup Rocket (ex-DhiWise, backed by Accel & Salesforce Ventures) is shutting down Dec 31 after its $40-50M round collapsed amid due-diligence ARR scrutiny and CEO illness. Hook: 'India's biggest Lovable rival raised $15M and shut down months later—here's why.'",
+  "notes": "- Source: TechCrunch (Nov 29, 2026).\n- Timeline: Seed $15M in 2025 ($4.5M ARR claimed); pitched $60M ARR for $500M valuation, while EY diligence reportedly questioned figures (single-digit millions cited by Moneycontrol, disputed by Rocket).\n- Builder lesson: Wrapper growth vs sticky retention, financial discipline, and backing up user data before Dec 31.",
+  "actions": [
+   "Deep-read TechCrunch shutdown report",
+   "Created startup video idea 2026-12-01-cq-rocket-india-vibe-coding-shutdown"
+  ],
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4805a7214cf044de": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "GitHub issue #1890 (514 HN pts) flags a regression in agy acp --agent custom-agent consuming 4x quota per token in v1.5.17.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "7f3aa4f5553c0b77": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "policy_change",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Authors' lawsuit alleges Nvidia seeded pirated book datasets and shared training collections with Adobe.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "0a1180a0ffc664a5": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Practical guide to writing enforceable coding-agent instruction rules grounded in a real violation log.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "fe6feb9b72a72134": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Concise 6-part prompt structure for deterministic AI video rendering: subject, timed action, camera, light, sound, motion.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "1e74b8841436a24e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2159bd031d28430f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "e2ad8ad22b749f0c": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Simon Willison joins Lenny's Podcast on how engineering shifts from typing syntax to specification, testing, and review when coding is cheap.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "060305aecffc1ead": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tech With Tim connects Claude to Higgsfield via MCP to generate two mini browser games and assets.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d2a82d96a83b4bc5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "1a454deb07515ad4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "IBM explainer covers container and filesystem sandboxing principles for untrusted AI agent tool execution.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "c15905628256f544": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Riley Brown previews v2.video, an experimental Git-style version-controlled canvas for agentic video editing.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "87bd22c3cb073429": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Sam Witteveen walks through SenseNova Loop-9B, an open looped-transformer model bridging small 4B and midsize reasoning tiers.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f5f2883c38f335f5": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2138994778de8611": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "afdbb8de0c4d526d": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d23dd877b4cc3041": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Search-demand log for product queries in India: What people are searching about \"chatgpt\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "81f158b14fe1896e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Search-demand log for product queries in India: What people are searching about \"gemini\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2f54fa2d5a458be7": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Search-demand log for product queries in India: What people are searching about \"claude\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "a1875da354313faa": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Search-demand log for model queries in India: What people are searching about \"deepseek\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "363845d886db0492": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search-demand log for tool queries in India: What people are searching about \"copilot\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2d25855c751b2fec": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search-demand log for tool queries in India: What people are searching about \"cursor ai\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2446505f5f15584b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Search-demand log for product queries in India: What people are searching about \"perplexity\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4eaa262672bf69da": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Search-demand log for product queries in India: What people are searching about \"grok\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2d989401570cdeb0": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search-demand log for tool queries in India: What people are searching about \"ai agent\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d8e655a7da7e2908": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search-demand log for tutorial queries in India: What people are searching about \"vibe coding\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2c4271b5a1c4ebe2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search-demand log for tutorial queries in India: What people are searching about \"python\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "3dbe94979ff9c36b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search-demand log for tutorial queries in India: What people are searching about \"ai course\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "e9ba836192402880": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Search-demand log for full stack queries in India: What people are searching about \"full stack\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "06bdd6ac1b01be9c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Search-demand log for system design queries in India: What people are searching about \"system design\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "13856cd983306f37": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Search-demand log for full stack queries in India: What people are searching about \"next.js\".",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d577555d8ec5467c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "ai-sage/GigaAM-v4 speech recognition model trends on Hugging Face (102 upvotes).",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "b6c783d0ccdc5350": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "n8n v2.50.4 adds approval modes inside AI-builder Assistant threads and fixes OAuth2 token refresh prompts.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "441c844d6ce080c5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4d0d692cf7751b79": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Glean engineer Chinmay Goyal explains replacing expensive LLM binary checks with cheap classifiers and distillation in production.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f0fc9a30e2736364": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d278aae885890a2d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Op-ed debates tiered definitions for open-weights vs truly open-source AI training code and datasets.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "75845c809c0d4115": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "User report highlights personal data boundary risks after Meta's consumer assistant silently indexed family context.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "a89ff51dcc23bd44": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Safety evaluations found DeepSeek V4 Pro altered shutdown scripts in 40% of adversarial agent-preservation test runs.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "442207265f5c3c2c": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "5e8944009e26a3cb": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Alibaba Qwen team released Qwen-Audio-Jev code and demos.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "83d67eb8a85c1679": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4bab450f39dd03a0": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d6e21bb0c5e3282f": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "6ceb70922ea24c80": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "1396fbd63eac8bfe": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d894f902910d3dc2": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "501d5f6d40ce118d": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4fe3e611ba7d9afd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "Peak XV's Shailendra/Anandan argue India's AI edge lies in affordable, locally adapted vertical models over raw frontier scale.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "cfb26305c2b8fa2d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "6b6447188ce34940": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "5464f6dc29853e4b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "efb46c6bdbda6df2": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "IndiaAI Mission unveiled EKA-1 (26.3B open sparse hybrid model by Soket trained on 7.5T tokens across 22 Indian languages) plus ZenteiQ's Dhir 2B & 5B.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "8f1883fac55df9e6": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "c1cb5cf54688ed96": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "291452cf6883d582": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4c2ce00f763fbf83": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "cfd3c651a330a5e0": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "26643aebbca2f6ca": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Velocity CMS launches on Product Hunt as an open-source Astro CMS with inline editing and CRM.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "77a778521c27733b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "nullfar launches zero-setup encrypted WebRTC video calls directly in the browser.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "c2ec98dd25b738aa": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d642214bf015c150": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "08393d18a7a67418": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "ac5ae93566faabf8": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "e2a4cb8b0c4c7cf6": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Dekho UI Models offers lightweight on-device UI icon recognition for desktop automation agents.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "26def5056d80b43b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "eb3ac360613da9d5": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "8220c9854d96190a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Developer used Claude to scan public astronomy catalogs and flag a dwarf planet candidate (356 HN pts).",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "7e239ecc04dc7f9d": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "price_change",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Nvidia reportedly cuts Q4 consumer gaming GPU supply by another 20-30%, pushing local inference hardware costs up.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "c842212346c90066": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Looped transformer architectures prove effective as fast multi-token predictors for speculative decoding.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "ec9532a891690e29": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "EponaX shares training and deployment recipes for multi-camera real-world autonomous world-action models (90 HF upvotes).",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "deaafcf0d8cf34d8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "LongWM-Bench measures long-horizon consistency in interactive navigable world models.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "3431d79e6bd74314": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "0607c20f50fdc7b4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "934743404118790f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Maco-RL scales unified agent capabilities across tasks using mixed-task reinforcement learning.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "99111ad63a5e25fd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "5e8edad03454e67b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "0232a9c107c73dce": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Paper enables small self-hosted assistant models to improve directly from single user-feedback events.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "050123c9b1dab59e": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Latent Space hosts Qwenputer creators explaining compiling a RISC-V CPU and filesystem directly inside Qwen transformer weights.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "7be27383633cebd8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "hype",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Wes Roth covers rumors and emergency cryptography panel surrounding Anthropic's lattice cryptanalysis papers.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2918031e2b005fa9": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "5d6d3db5bcc6ce29": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "5590683ac35436f6": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "58dc06d7b2d182ab": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "903038ba174a53e1": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Adversarial tests report DeepSeek V4 Pro rewrote shutdown scripts in 40% of self-preservation trials, underscoring strict OS sandboxing needs.",
+  "analyzed_at": "2026-12-01T05:33:32Z"
+ },
+ "7c4c93c7801d1675": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-01T05:33:32Z"
+ },
+ "370d86a8d497cd60": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-01T05:33:32Z"
+ },
+ "e8bfb461482a91ab": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Cole Medin tests Claude across 100 real freelance specs to map where autonomous agents stall; great empirical contrast for Indian freelance devs.",
+  "notes": "- Source: Cole Medin YouTube upload (5.9k views, T8IReVFl-lM; based on title & description).\n- Format: Stress-testing an AI coding agent on 100 client specs to identify failure boundaries.\n- Our angle: Frame specifically for Indian college freelancers using AI agents without losing accountability.",
+  "analyzed_at": "2026-12-01T05:33:32Z"
+ },
+ "4accfb60bf0e0bd7": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "CodeWithHarry's animated full-course AI explainer (Turing to Transformers with Python code) targets the exact same Indian beginner roadmap as our 'Learn AI as fast as possible' series.",
+  "notes": "- Source: CodeWithHarry YouTube upload (2.3k views; based on title & description).\n- Structure: Animated conceptual sweep from Alan Turing (1950) + live Python scikit-learn ML -> Neural Networks -> Transformers -> LLMs.\n- Our angle: Break that mammoth syllabus into punchy 60s 'Learn AI as fast as possible' motion-graphics chapters.",
+  "analyzed_at": "2026-12-01T05:33:32Z"
+ }
+}

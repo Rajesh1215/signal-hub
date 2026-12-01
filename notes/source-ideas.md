@@ -6,3 +6,5 @@ Websites and accounts noticed during daily runs (news mentioned in videos, citat
 |---|---|---|---|
 | 2026-11-12 | code-quantumn | MiniMax blog (https://www.minimax.io/blog) — primary source for MiniMax M3.1 Flash & H3-Image launches | Tech With Tim video (`b4399ee455560329`) |
 | 2026-11-12 | code-quantumn | All Things Distributed (https://www.allthingsdistributed.com/) — AWS VP guest posts like official `aws-emulator` | Simon Willison (`e45550e37ccf668f`) |
+| 2026-12-01 | code-quantumn | `Niko1221/Strata` (https://github.com/Niko1221/Strata) — 49.6k-star MIT local MoE inference engine for Qwen3.8-Flash-Next | Tech With Tim video (`a8d32b291c52ea30`) |
+| 2026-12-01 | capital-kinetics | NSE Corporate Announcements / Business Standard (aviation & PSU/midcap contract filings) | Day Trader Telugu (`5368803abe7e34d8`) |

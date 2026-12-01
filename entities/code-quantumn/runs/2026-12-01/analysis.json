@@ -1,0 +1,1456 @@
+{
+ "e4f9021759ce8de4": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "61a3c9a07a0e0a6a": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "policy_change",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "OpenAI published governance principles calling for staged capability limits as models scale to preserve human control.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "12e02784f0808b0a": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "0b00a9621f9fd518": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Google Antigravity lead Varun Mohan explains orchestrating multiple frontier models in single engineering workflows.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "6b3e20398774256b": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "policy_change",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Google rolled back its Search Services training opt-in after privacy criticism, adding an explicit setting to block AI training.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d5281987e4dd2db8": {
+  "label": "TEST",
+  "importance": 4,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Mistral released Clipstral (1.2B, Apache 2.0), an open-weight multimodal embedding model unifying native-resolution images, video, and arbitrary-length multilingual text on Hugging Face.",
+  "notes": "- Source: Mistral AI blog (Nov 30, 2026).\n- Architecture: 1.24B params, native resolution/aspect ratio images & video, unlimited-length multilingual text.\n- Benchmarks: Leads open encoders <=4B params across 37 retrieval benchmarks; fits consumer GPUs for RAG/search.",
+  "actions": [
+   "Deep-read Mistral release post",
+   "Marked for hands-on multimodal RAG benchmark testing"
+  ],
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "cb0cbbcbaa57c9ad": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Hugging Face Fall 2026 State of Open Source report documents open-weight model download growth and architecture trends.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4e3e0d27b36bba7b": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Ai2 released Olmicro, a suite of 5 fully open hybrid base models (275M to 2.7B params) with checkpoints and code for small-compute research.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "5eae17514a1b8db6": {
+  "label": "TEST",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "IBM released Granite Docling V2 (500M and 2B open VLMs) turning full pages with tables, formulas, and code into structured documents in one pass.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d7cb0aa788146008": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Hugging Face blog introduces AutoFA for targeted AI workflow improvement.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "9e5130e011a14950": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Hugging Face edge AI post explores deploying lightweight quantized models on constrained devices.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "6971bfddfe094840": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "NVIDIA walkthrough on post-training Nemotron 3.5 Super VL for browser computer-use agents with NeMo Gym and NeMo RL.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "3e47784357ee5bd8": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Microsoft Research stress-tests LLM 'unlearning' and finds erased knowledge often remains recoverable under targeted probing.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "fd53f67ffa39c9ac": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "GitHub deprecates OAuth redirect URI URL fragments from Feb 1, 2027; builders using GitHub Apps must remove fragments from callbacks.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "b3deeb04266b04bd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "GitHub Copilot deprecated Claude Opus 4.8 (fast) across chat and agent modes on Nov 30, 2026.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "378a1f00f68afc0c": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "edb4e981b6ef57ec": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "a449b5c77acc9c6a": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "6b094257fe093a38": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "b084358212f5a773": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "20dfd50a668d18fc": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "feature_update",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "Claude Code v2.1.333 adds root REVIEW.md rule support to /code-review and lets users stop individual subagents.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "a9f68e8defa7f3ab": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "74c9db89eef04af1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "XingChen-AGI/Xing4.1-Preview-NVFP4 trends on Hugging Face (268 upvotes) showcasing 4-bit FP4 quantization.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "7481719586197cb7": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "9be0796cc87b6050": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "37c3979e60dd37db": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Commentary examining Meta AI leadership cautions on unchecked recursive model self-improvement.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "8d3af9c761314e04": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Live $200 shopping benchmark showed Meta's Muse AI agent hitting 11 dead ends and being blocked by Amazon.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "3accd71af66af550": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "ac405bf5c4d809c2": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4b003125251c3913": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "fc71bf5963b77006": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "91e606aed8b36118": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "45ff393c4a97aff5": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "DeepSeek led Chinese models hitting 100T+ weekly API tokens and 7 top global routing spots via cheap inference.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "e082bca09fbb2077": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Alibaba's Qwen family crossed 3B open-model downloads on Hugging Face, overtaking Meta's Llama ecosystem.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "884421089ae5e6b3": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "TTS audio showdown compares Qwen-Audio-3.1-TTS-Plus against Fish Audio Drama 3 (138 Elo gap).",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "99db76489a11f7eb": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Alibaba launched Qwen4-Max, a closed 2.4T MoE (~71B active) flagship with 1M context, native multimodal video/image understanding, and deep thinking.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "e9948ba94500a6c1": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Alibaba launched Qwen-Audio-3.1-Live, a dual-stream full-duplex voice model that talks and handles interruptions while backend agents execute tools.",
+  "notes": "- Source: Alibaba Qwen / Model Studio release.\n- Architecture: Interleaved dual-stream sharing audio encoder & LLM backbone—no rigid ASR->LLM->TTS pause.\n- Builder impact: Supports Client mode and Responses mode for real-time voice agents executing background tasks.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "addb43f7c62fe1f3": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "ff88f9fa29483987": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "197ed352826e3b36": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "security_incident",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Class-action suit alleges Perplexity's Comet AI browser kept collecting browsing telemetry after users toggled privacy off.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "03810cbe08171d13": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "8509b6b94e3df5f3": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "b43211a000372d74": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "0cfb1146475eee43": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "26cf24e8d5b6ea12": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "LMArena added Seedream 5.5 across Text-to-Image and Single/Multi-Image Edit leaderboards.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "c4567b10c987691a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "c310f67fe830400d": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d015a840e7342a1b": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Sber released GigaChat 4, an MIT-licensed 708B-parameter open-weight model.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f23b076b17a98735": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Sarvam co-founder Pratyush Kumar says enterprise monetization in India hinges on sovereign deployments rather than consumer chat.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "6fec5dec2b2085fc": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "06a6a3c0c6e168bf": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4050ec124a70d1dd": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "684983f335052f4b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "5976177c670194a7": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "180d2c50098207f5": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "policy_change",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Hours after Dario Amodei urged AI pacing laws, OpenAI called for capability limits without specifying government enforcement.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "fa858dc00516e3e0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "OpenAI's latest model identified the obscure nobleman author behind an anonymous 1808 sketchbook via historical reasoning.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f67f02f55788f308": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Google and Molecule.one used AI and automated labs to discover a novel commercially relevant chemical reaction.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "667962188d12b0e4": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "b0d5df6e0dd3eb8f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "policy_change",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Nvidia is expanding chip export-control tracking via Fleet Intelligence software and compliance hires.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "68573d5d805376e5": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "policy_change",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Anthropic delayed pretraining of its next frontier model by 6+ weeks (to Jan) and moved 100+ RL/pretraining engineers to weight security and alignment while lobbying for safety laws.",
+  "notes": "- Source: TechCrunch deep-read of Dario Amodei's essay (Nov 30, 2026).\n- Scope: Delays frontier pretraining from Nov to Jan; restricts clusters and removes 3rd-party software deps.\n- Policy: Proposes CAISSI oversight and 'speed limits' on recursive self-improvement (RSI).",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "66945c9dbe545a13": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2b23cfaa7cafec56": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "funding_or_deal",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Apple signed content licensing deals with major and local publishers to ground Siri AI rather than scraping.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4ddead490cf3b5eb": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "5466e809222ce9d0": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2afe3cc15d957fdc": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "tool_release",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Amazon launched AI-native office apps (Docs, Sheets, Slides) featuring active 'Quick' agents to rival Workspace and M365.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "31f194f99d281b3a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "425173d3f6c16df9": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Latent Space reviews two years since 'Situational Awareness', checking which AI compute/timeline predictions held up for 2027.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "6293f9c650df6097": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Google Research's Viren Jain explains why fly brain connectome maps are wiring diagrams rather than runnable brain uploads.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4e58dda803dae28d": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Canva Head of AI Research discusses building Craft & Brush design models, eval pipelines, and MCP tool integrations.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "7fa09855a2d9f5c3": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "6bf1527446879ed6": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2e62dc06771fef4e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "fa5065177e598663": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "QuixiAI released nvdriver, an open-source clean-room Rust Linux kernel driver for Nvidia GPUs unlocking P2P, NVENC streams, and V100 HBM2 speeds (779 HN pts).",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "3d7fbd88ddf6f5a9": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "a8f660b181a4bad2": {
+  "label": "STUDY",
+  "importance": 4,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Independent researcher Youngseong Kim built an LM where Gemini 4 wrote the compiler turning 31.8B tokens into 7.96 GiB frozen sparse tables (97% of weights), enabling 12 ms zero-gradient fact edits.",
+  "notes": "- Source: weights-as-code.pages.dev (github.com/Kim-Ai-gpu/wtable-lm, 473 HN pts).\n- Results: Trains only 103M backbone via gradient descent; achieves 46.4 perplexity vs 52.1 baseline (-11%) and recalls 99.9% of 10k WikiBigEdit fact insertions at 12 ms/edit.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "67f92623871ae0b2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "CrowdGPT showcases decentralized, collaboratively trained open AI weights across contributor nodes (271 HN pts).",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "9a451c5764bd1912": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "CIRG cryptography experts assess Anthropic's lattice paper and verify real-world ML-KEM/ML-DSA parameters remain completely secure.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "dde718840358162a": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "03144ff3b0215a5b": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Visual guide breaks down agent harness loops, tool-call state management, context compaction, and guardrail boundaries.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "8135040c316b6ec3": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Empirical study finds giving RAG teacher models gold answers during on-policy distillation can paradoxically degrade student reliability.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "366cfa72690ad608": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "REE introduces a scientific research benchmark evaluating autonomous agents on iterative problem solving.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "60be5e0852c0e371": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "DMTP improves speculative decoding first-token drafting via multi-token prediction.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f3e945d0417108e0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "edab0bceb2da7854": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "MultiVerse benchmarks real-world multi-service agent tool delegation under incomplete or constrained prompts.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "cdd788a803153ec4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "81defd68f5247c2c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "7c599714abb9ff09": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "GUI-JEV accelerates desktop GUI automation agents via grounded action selection.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "8b95708bef483ff7": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "8d4e46e3b5c1354c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Dev.to benchmarks LiteLLM Rust vs Bifrost AI gateway throughput and tail latency under production loads.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "8b9ed89f4d89c7d4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Vercel CLI now lets coding agents inspect and manage Vercel Firewall rules directly.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "5de6a38f5563763a": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "feature_update",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Vercel Sandbox adds live desktop browser streaming, making agent GUI execution directly inspectable.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "c57340a466ede5e3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "5cba6a9adb549eaf": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "ByteByteGo breaks down how Airbnb engineers built an automated same-day evaluation and bug-fix pipeline for production LLMs.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "bdb7a6da6fd9b54f": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f54e9c64008d8c2c": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Lenny shares 5 practical AI video production workflows combining Gemini 4 Neon, Claude Opus 5.5, Suno, and HyperFrames.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "093bf6761a0ba8c6": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "Y Combinator Startup School features Supabase founders on scaling Postgres BaaS past 50M+ developer databases.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "a8d32b291c52ea30": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tech With Tim benchmarks MIT-licensed Strata running Qwen 3.8 Flash 125B MoE on an RTX 4090 + 64GB RAM at 130-200 tok/s (3x Ollama) and 262K context vs Ollama crashing past 8K.",
+  "notes": "- Source: YouTube transcript (6B0rdCDR7E8).\n- Benchmarks: Strata 130 tok/s chat / 200 tok/s OpenCode vs Ollama 42 tok/s; Ollama wins smaller full-VRAM models (167 vs 98.5 tok/s on 35B).\n- Added primary repo github.com/Niko1221/Strata as item 5da974d98bcac28d.",
+  "actions": [
+   "Extracted transcript benchmarks",
+   "Added Niko1221/Strata repo as item 5da974d98bcac28d"
+  ],
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f514fabadd11b55d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Tech With Tim discusses why product thinking and distribution outlast raw syntax generation as coding gets commoditized.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "0f11068b92d20acc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f944f7e91c797ef0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "68632ba2e38acf8e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "IBM overview of CI validation gates and governance checks needed before merging AI-generated PRs.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "c6bb2996372bddd6": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "8e5f55ac71782646": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "c9b1d20881df97a7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Riley Brown demos 1Password human-in-the-loop approval so browser agents authenticate without ever seeing plaintext passwords.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4a4543d468d934d7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Prompt engineering pattern structuring system instructions before and after long documents ('context sandwich') to cut needle-in-haystack misses.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "6173fbe719f9fcc8": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "34a6c69e4579b21a": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "aa156fa5fae2a2d8": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Fireship (345k views) breaks down how a 15-year-old prompted Claude to translate 26,530 Xbox GTA VI GPU shaders to Vulkan, sparking 3,007+ Rockstar DMCAs; great hook for AI systems reverse-engineering.",
+  "notes": "- Source: Fireship YouTube transcript (Me_NU5PI8Vk).\n- Key details: 209GB Xbox Series X GTA VI leak -> AMD Zen2/RDNA2 matches Windows x86 -> 15yo 'not Rexed' built Project Leonida translating 26,530 shaders via LLVM->Vulkan -> 179k Discord -> 3,007+ DMCAs.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "428803043fbf26af": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "b00cca25d046c688": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "6c7e7cbe72a72481": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "dbd460b21bde0198": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "364ec969b2f4df7c": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "275994f27a34658f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Simon Willison released Week Progress, a tiny single-purpose web utility visualizing Claude Code weekly quota resets.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "ef8426155a979eb0": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Nathan Lambert compiles his late-2026 talks on RL post-training scaling and open-weight model competitiveness.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "0205148af6acb517": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "opinion",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Ethan Mollick argues AI lags in companies because LLMs are single-player apps dropped into multiplayer team workflows.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f6a118115bd91392": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Baidu's Unlimited-SVG trends on Hugging Face (105 upvotes) for vector graphics generation.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "215501165dc46063": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "bc800dce52e4f4e7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "ComfyUI v0.47.0 release notes for local image/video node workflows.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "b82e8aaf6799d281": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "46e4863723766ce1": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "b67c88bc625c1101": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f8ff12d66a5157e6": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2a405aa571c1868e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "afd9bddc2966109a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "393d06f3d1b4a5ea": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "price_change",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "API token pricing breakdown comparing Muse Spark Open against DeepSeek V4 Flash.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "9fe45d23677e90f5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "6b60b305ed4d8dfb": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "e429650f1cb33002": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "price_change",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "DeepSeek tightened free-tier rate limits on high-volume chat usage.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "48d0936a715e710c": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "feed19f32f54c67a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d01f89c1e05456ce": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "a060f384a8e0bf02": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Weight2Shell attack demonstrates hiding backdoor triggers inside neural network weights that activate only on specific target GPUs.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "9a4b379ac147d6d8": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "284e955fd698020b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "bbf34b763b1996c1": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "dba7c08d35ea4e62": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "8b8516fbea9bf12f": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "996c2bda75d02e31": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "a6335bb5cb2ab76c": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Kling 4.0 entered LMArena Text-to-Video top 10 directly at #4 (Elo 1505 across 1,366 votes).",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "55ae707fcae0d9f4": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "72837c7c0218ce49": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Anthropic unveiled the Siren test suite to probe covert agent misbehavior before deployment.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "4e78744d07aa4dd5": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "DoorDash engineering case study cut LLM search inference cost by 98% via smaller task models and caching without hurting relevance (194 HN pts).",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "dd73430df609a7a1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Encrypted Llama 3.1 8B runs via Fully Homomorphic Encryption at 1.7 tokens/s, proving privacy-preserving inference is approaching usable speeds.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "9884fc5d6239e19a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Skill-Venus proposes semantic skill retrieval so agents pick the right tool definitions from large repositories.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "fc27713aa52818d9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Mundo open-sources customizable interactive world models with 345 GitHub stars.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "a43e7e010f477f63": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "LoopTitan studies looped MoE layers revisiting parameters across depth for higher reasoning density.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f0d5588d37efb2b6": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "931c79640b0a3fe2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "9dc54004b3ef794c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "ZETA tests real-time embodied game agents inside AAA titles.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "67a4ee6a8a05677f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Memory Transformer (MeT) adds native visual hierarchical memory for vision transformers.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "a16761037accecaf": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "500c927d1a00e1df": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Vercel Board now supports bringing custom backends for full-stack visual-canvas projects.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "518096f95bd8763a": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "463620212122d662": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "64c8ad9dda348396": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 5,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Cloudflare cryptographers break down Anthropic's viral lattice cryptanalysis paper: it is a theoretical 'galactic algorithm' needing billions of logical qubits and runtimes exceeding the universe's age—ML-KEM and ML-DSA remain safe. Hook: 'Did Claude just break Internet encryption? Here is the math ",
+  "notes": "- Source: Cloudflare blog (Dec 1, 2026) + New Scientist + HN leaked title ('Quasi-polynomial quantum algorithms for integral lattices...').\n- Targets Module-LWE (ML-KEM) and Module-SIS (ML-DSA), not RSA.\n- Why internet encryption stays safe: Requires billions of logical qubits (vs ~thousands physical today) and asymptotic galactic runtime.",
+  "actions": [
+   "Deep-read Cloudflare blog & HN assessments",
+   "Created video idea 2026-12-01-cq-post-quantum-encryption-galactic-algorithm"
+  ],
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "9939db7015ba8497": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "b7a3f20d1293c291": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "568c1dea05300494": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "LocalLLaMA mourns Heretic developer Philip Emanuel Weidmann after news of his passing in Bhopal, India.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f1ef40dc9013a762": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "ab1f8fc73dcdcd3a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "17a1ac872ce36192": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "72c72842c47b7367": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "LocalLLaMA tracks OpenVINO, SGLang, and ROCm PRs leaking upcoming Qwen4-4B, dense 27B, and MoE 35B-A3B open-weight models.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "9de0fbf463d49018": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "7f9b037920f474a9": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Developers push back heavily against Cursor's post-acquisition rebrand to 'Grok Build', with many migrating to Claude Code and VS Code.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "d6ee959dca5f6700": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "ClaudeCode debate pits context-hygiene discipline (TDD, concise prompts) against runaway 1M auto-compaction costs.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "fb7a2df1ec6fb3cf": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "best_practice",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "20-year game dev shares coding-agent harness lessons: keep rejected-ideas logs and enforce hard linters over prose instructions across sessions.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "b90659cbb4518b49": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "User transcript telemetry found Nov 29-30 Claude Code sessions carrying experiment ID e86f with multi-tool batching jumping from 12.8% to 55%.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "eaf4a10301f9c3fa": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "PwC India GenAI Round 1 interview breakdown highlights building chat without vector DBs and avoiding hallucinated mutable facts by separating SQL metadata.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "8f0e0c367e8438b9": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Indian devs debate rising pressure to ship unreviewed AI-generated PRs vs long-term production maintainability risks.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "33a94f22f77d2281": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Indian developer documents rooting a Nokia G-2425G-A GPON router and building an open-source OpenWrt device tree.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2c96818f86841cf9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "r/developersIndia thread compares OpenAI Codex unattended backend tasks against Claude Code Opus 5.5 UI and $20 plan value.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "e46d46d8046772ff": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Veteran web contractor thread captures developer anxiety as routine frontend/app freelance demand shrinks under AI tools.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "de38b6b149b36b11": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "r/SaaS devs critique over-engineered hosted 'beginner stacks' (Vercel+Clerk+Upstash) that trigger steep bills once traffic scales.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "3f23921aee845e91": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "best_practice",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Indie dev built a $100 browser skill game secured with a 120 Hz SHA-256 commit-reveal cryptographic anti-cheat.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "0a07e6aa6d42c43d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "7fd300e7b14a0714": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "1a2df7968c180719": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "opinion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Sebastian Raschka criticizes Dario Amodei's weight-lockdown call as 'pulling up the ladder' after building on open research.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "2c25e7ef25245240": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Sebastian Raschka notes Antigravity's familiar interface lowers switching friction for ChatGPT/Codex users.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "333a447c71f2004b": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Nathan Lambert highlights how fixing broken RL environments and noisy data drives more alignment progress than abstract hype.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "f630536cf38336c2": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "opinion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Nathan Lambert notes DeepMind's Gemini Neon catching up to Opus 5.5 disproves claims that any one lab holds an unassailable moat.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "ebea0dc5e78a42fe": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "1bb6524bb931e8fe": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "801d1375622ae13e": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "a9d9cb67dad57577": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Sam Altman marks ChatGPT's 4-year anniversary (Dec 1, 2022) while reiterating need for human-control guardrails.",
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "5da974d98bcac28d": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "MIT-licensed Strata (49.6k GitHub stars) runs Qwen3.8-Flash-Next (125B MoE) at 130-200 tok/s on RTX 4090 + 64GB RAM (3x faster than Ollama) and up to 262K context via hot/cold expert tiering. Hook: 'Ollama isn't the fastest way to run local AI anymore—this 125B engine hits 200 tok/s.'",
+  "notes": "- Source: github.com/Niko1221/Strata (49.6k stars) & Tech With Tim benchmark.\n- Architecture: Hot experts in GPU VRAM (min 12GB), cold experts in system RAM (32-64GB), SSD lookup table + speculative decoding; exposes OpenAI/Anthropic localhost endpoints.\n- Tradeoff: Only supports Qwen MoEs (3.6, 3.8 Flash); Ollama stays faster on models <=24GB fitting fully in VRAM.",
+  "actions": [
+   "Verified Strata GitHub repo and benchmark figures",
+   "Noted Niko1221/Strata in notes/source-ideas.md",
+   "Created video idea 2026-12-01-cq-strata-local-moe-faster-than-ollama"
+  ],
+  "analyzed_at": "2026-12-01T05:33:16Z"
+ },
+ "c80bff77b8c331fa": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-01T05:33:32Z"
+ },
+ "43f33c74d418f1fb": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Cole Medin (24k views) covers Anthropic's 6-week model delay and safety restructuring; we can add technical context on RL environment sanitization.",
+  "notes": "- Source: Cole Medin YouTube upload (24.3k views, 8FZPXup49MQ; based on title & description).\n- Hook/Offer: Ties Anthropic delay news to his free AI OS Template lead magnet.\n- Our angle: Focus on what moving 100+ RL/pretraining engineers to weight security & clean RL environments means for builders.",
+  "analyzed_at": "2026-12-01T05:33:32Z"
+ },
+ "cff2034e13908582": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "NetworkChuck (25.6k views) builds a custom open-source wall calendar dashboard; fun weekend full-stack hardware/UI project inspiration for students.",
+  "notes": "- Source: NetworkChuck YouTube upload (25.6k views; based on title & description).\n- Hook: Replacing a commercial smart wall display ('Skylight Calendar') with a DIY self-hosted build.\n- Our angle: Great project structure for an Indian student full-stack weekend build using Raspberry Pi + Next.js.",
+  "analyzed_at": "2026-12-01T05:33:32Z"
+ }
+}

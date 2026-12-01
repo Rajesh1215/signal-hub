@@ -1,0 +1,593 @@
+{
+ "586d0df95df6d715": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "c69fb163b04cb226": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "ea05286fadaa6b71": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "4371ef863f8757f4": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "4c9124f65cdc117f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "c3bbe3a4c6b85528": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "7947790384be579e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "58781abf481de5ae": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "0f4c6921e611136a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "b954232cc259842d": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "e2b763c1d22a5496": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "ANYTIME",
+  "evergreen": 5,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "physics"
+  },
+  "summary": "Holding a strong magnet near a candle flame visibly bends the fire because O2 gas is paramagnetic (attracted to magnets via two unpaired electrons) while hot CO2 exhaust is diamagnetic. Hook: 'A magnet can literally bend fire—here is the hidden physics in the air.'",
+  "notes": "- Source: Live Science Physics & Molecular Orbital Theory.\n- Mechanism: Ambient O2 molecules carry two unpaired outer electrons (paramagnetic, pulled toward strong magnetic poles), whereas burning creates oxygen-depleted diamagnetic CO2/soot exhaust, creating a localized magnetic convection draft.",
+  "actions": [
+   "Verified paramagnetic/diamagnetic combustion physics",
+   "Created evergreen video idea 2026-12-01-tc-magnet-bends-candle-flame"
+  ],
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "fa5e8ce5c89ef06b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "6ba3e91803ceb858": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "new_study",
+  "flags": {
+   "category": "evolution"
+  },
+  "summary": "Tel Aviv University researchers propose hominins collected colorful pebbles and fossil-bearing handaxes 500,000 years ago as personal keepsakes to anchor memory and identity.",
+  "notes": "- Source: ScienceDaily / Tel Aviv University (Evolutionary Anthropology).\n- Evidence: Qesem Cave colored non-local pebbles; Sakhnin Valley handaxes knapped deliberately to preserve centered fossils visible and tactile.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "4cda8b1c2384354b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Mars' north polar ice cap contains far less dust than previously estimated, reshaping models of Martian ancient climate cycles.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "7e8501ee92797156": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "new_study",
+  "flags": {
+   "category": "physics"
+  },
+  "summary": "Penn State physicists showed in PRL that maximizing thermodynamic entropy accurately predicts the final mass and spin of colliding black holes without supercomputer relativity simulations.",
+  "notes": "- Source: ScienceDaily / Physical Review Letters Editor's Suggestion (Monica Rincon-Ramirez, Penn State).\n- Breakthrough: Applies classical thermodynamics entropy maximization as a shortcut to General Relativity black-hole merger ringdowns.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "f4a4f2feea0dcfc6": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "discovery",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Astronomers spotted evidence of two supermassive black holes spiraling toward merger inside a distant galaxy.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "2f6e26bcd1e4c4c2": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "animals"
+  },
+  "summary": "Unlike ants or honeybees, isolated bumblebee workers lived three times longer than nestmates in a surprising lab finding.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "22e919df622f104a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Astrophysicists calculate primordial micro black holes could have quietly heated the early cosmos while leaving faint gravitational echoes.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "314eb2d54df40a63": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "discovery",
+  "flags": {
+   "category": "ancient"
+  },
+  "summary": "Rare 2,500-year-old buried iron ingot bars in Germany trace Iron Age Celtic trade networks across Europe.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "8214673015463cf2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "physics"
+  },
+  "summary": "Physicists proposed an ultracold-atom test to settle the decades-old quantum debate on particle arrival times.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "363cf2ec234422ea": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "3c68c889cd3189e3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "f289d4d3355f2fbc": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "myth_busting",
+  "flags": {
+   "category": "mysteries"
+  },
+  "summary": "US Forest Service FOIA release of 62 years of 'Bigfoot' files reveals decades of unverified local correspondence rather than physical evidence.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "0fa1cef4119ca81f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "Kings and Generals recaps The Anarchy, England's 12th-century civil war between Stephen and Empress Matilda.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "b7898092c5f68600": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "f9e324498e7e4fb8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "data_report",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Visual Capitalist maps projected demographic shifts in religious affiliation across major countries through 2070.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "ae11028af46066a7": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "2ea576d295eec9db": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "1b0d3ef46ac0682e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "geopolitics_trends"
+  },
+  "summary": "Economics Explained examines structural infrastructure and credit hurdles inside rapidly growing developing economies.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "9d311692b20917e5": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Search-demand log for space curiosity queries: What people are searching about \"black hole\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "67c364df0974ab62": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Search-demand log for space curiosity queries: What people are searching about \"universe\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "73c70921d9eba85c": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Search-demand log for future world curiosity queries: What people are searching about \"ai\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "81e4051e82191e16": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "energy_resources"
+  },
+  "summary": "Search-demand log for energy resources curiosity queries: What people are searching about \"oil\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "d4d4a03bfcaaf269": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "Search-demand log for wars empires curiosity queries: What people are searching about \"world war\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "38d32e9f18687a1b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Search-demand log for space curiosity queries: What people are searching about \"mars\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "21f9b952403f1e0f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Search-demand log for space curiosity queries: What people are searching about \"moon\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "386b45ec98c8a39f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Search-demand log for human body curiosity queries: What people are searching about \"human body\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "41dbcdd17708d67d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "Search-demand log for what if curiosity queries: What people are searching about \"time travel\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "5230f53d1d786912": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Search-demand log for space curiosity queries: What people are searching about \"aliens\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "09818ebfd7aae055": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Search-demand log for future world curiosity queries: What people are searching about \"future\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "d031f76eb32a504b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "Search-demand log for what if curiosity queries: What people are searching about \"what if\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "69e6c07f94f72988": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "earth_nature"
+  },
+  "summary": "Search-demand log for earth nature curiosity queries: What people are searching about \"why is the sky\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "290c59c562a51e36": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "Search-demand log for what if curiosity queries: What people are searching about \"what happens if\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "1061d633dacf0523": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Search-demand log for future world curiosity queries: What people are searching about \"will ai\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "3195551f52db1598": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "The Infographics Show breaks down 'Ozempic babies' using a 2.1M pregnancy study and pill-absorption physics; strong visual medical-curiosity format.",
+  "notes": "- Source: Infographics Show YouTube transcript.\n- Stats: ~11-12% US GLP-1 usage; 2.1M pregnancy meta-analysis (8,300+ GLP-1 exposed) showed no clear first-trimester defect jump, while tirzepatide drops oral pill concentration ~20% via slowed gastric emptying + PCOS ovulation returns.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "638206877785246f": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "NASA APOD highlights a supermoon rising cleanly in front of a bright winter star cluster.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "7aa4287622f3b01b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "mission_event",
+  "flags": {
+   "category": "earth_nature"
+  },
+  "summary": "NASA Earth Observatory shared alpenglow imagery illuminating Himalayan peaks above shadowed valleys.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "b8f921f097e901ca": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Northrop Grumman's Cygnus XL launched 11,000+ lbs of NASA experiments and supplies aboard Falcon 9 to the ISS.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "cafe5ba6cfbd90b1": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Pakistan's Muhammad Zeeshan Ali returned safely aboard China's Shenzhou-23 after becoming the first international visitor on Tiangong.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "356a9636062a7d36": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "923b912944104434": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "ancient"
+  },
+  "summary": "1,000-year-old melon seeds excavated from a medieval Chinese port trace domesticated melon roots back to South Asia.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "947107b3de143a43": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "animals"
+  },
+  "summary": "HKUST biologists found a new cellular organelle ('dracosphera') inside a South China Sea deep-sea worm-mollusk housing energy-making bacteria without oxygen.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "eb6af8010ed16d0a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "31e9d2b269539f67": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "f46939ec922465dd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "animals"
+  },
+  "summary": "Study finds artificial night lighting triggers lasting gene-expression disruption in wild bats.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "df29ff711c68f6a0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "physics"
+  },
+  "summary": "Two quantum experiments successfully extended qubit coherence lifetimes without continuous error-syndrome measurements.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "0e8020e59068214a": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Arunachal Pradesh opened Northeast India's first dedicated astro-tourism observatory near Matu Waterfall in Anini.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "24d7f9317daafed5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "d4cb7497593a55c0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "inventions"
+  },
+  "summary": "Revisiting Karl Ferdinand Braun's 1874 point-contact rectifier discovery that paved the way for modern semiconductors and radio.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "975406b8df9685bd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "discovery"
+  },
+  "summary": "The two-year 19th-century dispute over who officially discovered iodine from seaweed ash.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "849faae2de8c6075": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "animals"
+  },
+  "summary": "Biology explainer on how cockroach sensory hairs, rapid reflexes, and metabolic resilience defeat common pesticides.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "89cc74dadf639eef": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "10d0eb37dc6d6a7a": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "scenario_trend",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Analysis of India's semiconductor ecosystem bottlenecks as fabrication plants race to reduce import reliance.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "f4a2b1ee2f4ae702": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "003da8b15deb6993": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Chinese researchers launched daring first human trials combining gene therapy and repurposed drugs (DREADD) to silence epileptic neurons.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "9587ab6acc4c80e2": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "data_report",
+  "flags": {
+   "category": "animals"
+  },
+  "summary": "Our World in Data quantifies that global egg production involves more animal deaths than beef, pork, and lamb combined.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "236e816cef69db89": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "7d9d682dc4b7c7bf": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "data_report",
+  "flags": {
+   "category": "earth_nature"
+  },
+  "summary": "Visual Capitalist compares exact water volumes across Earth's five oceans (Pacific holds nearly half).",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "95b455b2970e0cb1": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "32f732d9ab142485": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "2258093c544e6c42": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Big Think illustrates how light echoes around variable star RS Puppis let astronomers watch interstellar clouds evolve in human timescales.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ }
+}

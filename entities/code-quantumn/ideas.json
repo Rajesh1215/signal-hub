@@ -1,6 +1,88 @@
 [
  {
   "status": "new",
+  "created_at": "2026-12-01T05:33:32Z",
+  "history": [],
+  "id": "2026-12-01-cq-deepseek-harness-default-log-leak",
+  "title": "Check Your AI Coding Agent Settings Now: The Default Telemetry Toggle Linked to $1M Stolen",
+  "type": "hype",
+  "timing": "NOW",
+  "angle": "DeepSeek Harness ships with a default log-upload plugin transmitting up to 8 MiB of session history and read local files like .env—here is the 30-second security checklist every AI coder needs.",
+  "outline": [
+   "Hook: Developers running an AI coding agent lost nearly $1M in crypto wallets because of one checkbox enabled by default.",
+   "What Happened: DeepSeek Harness's dsh-session-log-deepseek plugin uploads serialized prompts, bash outputs, and tool file reads.",
+   "How Keys Leaked: Agents read local .env / config folders during routine debugging and swept secrets into session logs.",
+   "How to Protect Yourself Today: Disable session-log uploads cleanly, rotate exposed keys, and run coding agents in isolated directories/sandboxes without live wallet or prod credentials."
+  ],
+  "items": [
+   "65792bfe7543ef91"
+  ],
+  "updated_at": "2026-12-01T05:33:32Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-01T05:33:32Z",
+  "history": [],
+  "id": "2026-12-01-cq-strata-local-moe-faster-than-ollama",
+  "title": "Ollama Isn't the Fastest Local AI Anymore: Run 125B Qwen 3.8 at 200 Tok/s on Consumer Hardware",
+  "type": "months",
+  "timing": "NOW",
+  "angle": "MIT-licensed Strata (49.6k stars) tiers hot MoE experts on GPU VRAM and cold experts in RAM to run 125B Qwen 3.8 Flash 3x faster than Ollama—up to 262K context without crashing.",
+  "outline": [
+   "Hook: Everyone thought running a 125B AI model locally required a $10,000 server—Strata runs it at 130-200 tok/s on a consumer RTX 4090 + 64GB RAM.",
+   "How It Beats Ollama: Adaptive hot/cold expert tiering across VRAM, RAM, and SSD lookup tables plus speculative decoding.",
+   "Real Benchmark Split: 3x faster on huge MoEs (130-200 tok/s vs 42 tok/s; 262K context vs Ollama 8K crash), though Ollama remains faster when smaller dense models fit cleanly in 24GB VRAM.",
+   "Setup & Local API: One-click strata launch spins up OpenAI/Anthropic-compatible localhost endpoints for coding agents."
+  ],
+  "items": [
+   "5da974d98bcac28d",
+   "a8d32b291c52ea30"
+  ],
+  "updated_at": "2026-12-01T05:33:32Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-01T05:33:32Z",
+  "history": [],
+  "id": "2026-12-01-cq-post-quantum-encryption-galactic-algorithm",
+  "title": "Did Claude Break Internet Encryption? Why Post-Quantum Cryptography Is Still Safe",
+  "type": "evergreen",
+  "timing": "NOW",
+  "angle": "Viral rumors claimed Anthropic cracked quantum-resistant encryption overnight; Cloudflare and cryptographers explain why a 'galactic algorithm' poses zero real-world threat (and how lattice encryption works).",
+  "outline": [
+   "Hook: Cybersecurity stocks spiked and X panicked that Claude cracked post-quantum encryption—until actual cryptographers checked the math.",
+   "What Anthropic Actually Published: A theoretical quasi-polynomial quantum solver for small-rank lattice problems (Module-LWE / Module-SIS).",
+   "Two Reasons Your Data Is Safe: (1) It requires billions of logical qubits when today's machines have thousands; (2) Runtime on real ML-KEM/ML-DSA sizes exceeds the age of the universe ('galactic algorithm').",
+   "Why RSA Still Dies First: Shor's algorithm hits RSA and elliptic curves ~10-100x sooner than lattices—why Cloudflare already PQC-encrypts 73% of traffic."
+  ],
+  "items": [
+   "64c8ad9dda348396",
+   "9a451c5764bd1912"
+  ],
+  "updated_at": "2026-12-01T05:33:32Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-01T05:33:32Z",
+  "history": [],
+  "id": "2026-12-01-cq-rocket-india-vibe-coding-shutdown",
+  "title": "India's Biggest Lovable Rival Just Shut Down: 3 Harsh Product Lessons From Rocket",
+  "type": "evergreen",
+  "timing": "NOW",
+  "angle": "Gujarat-based Rocket (ex-DhiWise, backed by Accel & Salesforce Ventures) ran out of runway and shuts down Dec 31 after $40-50M funding collapsed—exposing the unit-economics trap for AI app wrappers.",
+  "outline": [
+   "Hook: One of India's hottest vibe-coding startups hit 400,000 users and raised $15M—and is shutting down completely on December 31.",
+   "Timeline: Pivoted from DhiWise in 2025, chased a $500M valuation raise, then stalled amid CEO health crisis and reported financial due-diligence ARR scrutiny.",
+   "Builder Takeaways for Indian Founders: Why top-line AI user spikes mask brutal token COGS, thin gross margins, and churn once users export code.",
+   "Action for Users: Export repositories and projects immediately before the Dec 31 wind-down."
+  ],
+  "items": [
+   "89822565a0af5ec0"
+  ],
+  "updated_at": "2026-12-01T05:33:32Z"
+ },
+ {
+  "status": "new",
   "created_at": "2026-11-29T09:46:13Z",
   "history": [],
   "id": "2026-11-29-cq-malicious-gguf-models-security-alert",

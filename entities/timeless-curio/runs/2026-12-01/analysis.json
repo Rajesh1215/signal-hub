@@ -1,0 +1,825 @@
+{
+ "72f152556d2da44c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Hubble captured barred spiral galaxy NGC 4394, structurally similar to our Milky Way.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "87bf9f69914e8b0d": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "55e23d0c3ddf9102": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Phantom Galaxy (M74, 32M light-years away) doubled in size in 1B years via dark-matter-driven bursts rather than slow steady growth.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "87f88c7d3b600536": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "be66915050aeb570": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "3195b8d5065f5e99": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Space.com reviews evidence for a subsurface liquid ocean on Jupiter's moon Europa and potential habitability.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "7fcc4899e248b34e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "85fddc4104ea956f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "fbdda75af940fbd8": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "b6ca69894987eb77": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "1858a0c01e2345b4": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "541ca6c55ef339c1": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "ancient"
+  },
+  "summary": "Archaeologists study 500-year-old Mokumanamana stone figurines linked to elite status rituals on a remote uninhabited Hawaiian island.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "2afea3213c83125f": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "scenario_trend",
+  "flags": {
+   "category": "earth_nature"
+  },
+  "summary": "Climate scientist Helen Millman warns Earth's cryosphere (ice sheets, permafrost) is nearing irreversible multi-system tipping points.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "c48fe3b8b701a0e9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Synthesis of 600 collective years of well-being science puts personal relationships ahead of extra wealth past comfort.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "c2ff7d5e13f129fd": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "new_study",
+  "flags": {
+   "category": "inventions"
+  },
+  "summary": "NC State composite metal foam (hollow steel spheres in a metallic matrix) cuts simulated 55 mph frontal car-crash severity up to 94% without extra weight and stops bullets. Hook: 'A hollow-sphere metal foam stops bullets—and cuts lethal car crash force by 94%.'",
+  "notes": "- Source: ScienceDaily / NC State University (Prof. Afsaneh Rabiei).\n- Material: Composite Metal Foam (CMF) — hollow stainless steel/nickel spheres embedded in a metal matrix.\n- Performance: Equal-weight CMF front rails reduced predicted occupant head injury/crash severity up to 94% at 55 mph vs rectangular steel rails while absorbing EV battery impact energy.",
+  "actions": [
+   "Deep-read NC State ScienceDaily release",
+   "Created evergreen video idea 2026-12-01-tc-bulletproof-metal-foam-crashes"
+  ],
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "874ef1c985021cdd": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "5871f6d3baf35657": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "0092de30fa9702c0": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "6adb5e6ae96048a7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Cognitive scientists explain why repetitive holiday songs hijack working memory as involuntary 'earworms.'",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "f0579eae8a1f546a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "discovery",
+  "flags": {
+   "category": "physics"
+  },
+  "summary": "Physicists built electrically switchable optical meta-atoms capable of flashing visible-light holograms on and off.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "bca3908a86000629": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "9ff300972b339d40": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "dae49678af7b1b5a": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "029c0d068b6d4a4b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "earth_nature"
+  },
+  "summary": "Oceanographers found dense Atlantic Sargassum blooms sink massive amounts of carbon directly to the deep seafloor.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "e49e9a5ca65df8e1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Study finds AI math tutors kept students persisting longer, yet human teachers made hard concepts feel significantly easier.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "8ad47322ae0a6831": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "e0e033e1bb304873": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "ESA's Hera spacecraft photographed asteroid Dimorphos from 18–37 miles away, confirming NASA's 2022 DART collision carved a stadium-sized crater and left it chaotically tumbling.",
+  "notes": "- Source: Smithsonian Magazine reporting ESA Berlin press briefing (Nov 25, 2026).\n- Scale: Dimorphos is 495 ft wide orbiting Didymos (2,560 ft); DART shortened its orbit by 33 minutes.\n- Hera arrived Nov 2026 (launched Oct 2024) and sent close-up imagery from 37 and 18 miles.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "3e58afe057466396": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "754e5b99bd3a6c3e": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Early trial combining Revolution Medicines' targeted pill with chemo shows promising responses against pancreatic cancer.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "b5bab3c6040d1604": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "a75c8c471b1b8b68": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "discovery",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "Divers located the wreck of the Spitfire, Australia's first domestically built warship, 128 years after an 1898 cyclone sank it.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "84d588f643471d61": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Computer simulations in MNRAS suggest a hidden Earth-to-2x-Earth-mass 'Planet X2' beyond Neptune explains strangely tilted Kuiper Belt orbits alongside Planet Nine.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "a4de9733218a6e3c": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "f4519f0293953001": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "75f2ebf769b7fc60": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "myth_busting",
+  "flags": {
+   "category": "physics"
+  },
+  "summary": "Cryptographers confirm Anthropic's quantum lattice attack requires impossible runtimes exceeding the age of the universe, leaving post-quantum encryption intact.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "f4643b2fb87dcd53": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "9233fbebeba6c25a": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "evolution"
+  },
+  "summary": "New Scientist maps the biggest open questions in human evolution, from 'Ancestor X' to rapid hominid brain expansion.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "a05491c26a6684ed": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "scenario_trend",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Mathematician Hannah Fry explores what happens to pure mathematics as a human pursuit after AI cracked the Riemann hypothesis.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "ff92f4818f617477": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "a20160c228d8a60d": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "98dbfe051a3b05bc": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "Quanta explores biologist Michael Levin's 'Platonic space' hypothesis asking if emergent biological forms tap non-physical mathematical rules.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "7ef0f06021abb58d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "9322898478efb3f2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "a1a3dd9cd17fc1c9": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "6e944b3b859262cb": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "c50b8d0c96bb3e16": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "098407de97714d1b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "9b190ab1a99e848e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "73e5447630cc192e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "Kings and Generals examines why Pompey the Great entered Jerusalem's Temple in 63 BC without looting its treasury.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "32f7a5be8e0ac499": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "data_report",
+  "flags": {
+   "category": "energy_resources"
+  },
+  "summary": "IEA explains why tracking 'useful energy' rather than raw primary fuel consumption reveals actual global electrification progress.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "e163908a8eece156": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "4e629b8d952adab5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "663be2fd74698305": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "d96b565d5d6c8079": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "7e4ce8ef13fca413": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "SOON",
+  "evergreen": 5,
+  "reason": "series_fit",
+  "flags": {
+   "category": "energy_resources"
+  },
+  "summary": "WEF warns global raw material extraction tripled from 30.9B to 95B+ tonnes as clean energy and AI data centers collide with >90% single-region refining chokepoints. Hook: 'Everyone talks about running out of energy—the real 2030 bottleneck is metal.'",
+  "notes": "- Source: World Economic Forum Materials Transition analysis (UNEP & Rystad Energy data).\n- Key Numbers: Raw material extraction grew from 30.9B tonnes (1970) to >95B tonnes; battery/clean-tech mineral demand expected to 4x by 2050; data center demand to 3x+.\n- Scenarios for Where Is the World Heading Ep 10: (1) Deep circular recycling breakthrough, (2) Geopolitical mineral cartels & refining wars (>90% concentration today), (3) Material substitution (sodium-ion, bio-composites).",
+  "actions": [
+   "Verified WEF report figures via web research",
+   "Created series video idea 2026-12-01-tc-where-world-heading-ep10-materials-transition"
+  ],
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "9e7ea275d15ea195": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "data_report",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Visual Capitalist (CEBR data) projects 2040 GDP rankings: US ($52.9T), China ($47.9T), and India ($14.1T) together form 51% of global output, while Indonesia jumps to #8.",
+  "notes": "- Source: Visual Capitalist / CEBR World Economic League Table.\n- Top 5 in 2040: US ($52.85T, 23.3%), China ($47.88T, 21.1%), India ($14.09T, 6.2%), Germany ($7.78T), UK ($6.78T).\n- Biggest movers: Indonesia rises #16 -> #8 ($4.18T); Russia drops #9 -> #16.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "bf2e39d9f7dc4e35": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "data_report",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Visual Capitalist maps average financial cost across types of AI security breaches and prompt-injection failures.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "8ffedc2a0145b3fd": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "3316260f69fe3a60": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "scenario_trend",
+  "flags": {
+   "category": "geopolitics_trends"
+  },
+  "summary": "Noema argues Asian industrial scale is reshaping global modernity's trajectory beyond purely Western frameworks.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "32ace0b0621866bc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "bb5faec66ed45b44": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "geopolitics_trends"
+  },
+  "summary": "CaspianReport analyzes the structural constitutional and fiscal tensions driving recurring French political gridlock.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "0d151c26314c4afe": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "94a3b0f0a61cfaed": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Search-demand log for space curiosity queries: What people are searching about \"black hole\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "9e5377c9cf03ffe9": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Search-demand log for space curiosity queries: What people are searching about \"universe\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "a6196e510fc4c8e7": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Search-demand log for future world curiosity queries: What people are searching about \"ai\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "b3a4b1068c190d22": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "energy_resources"
+  },
+  "summary": "Search-demand log for energy resources curiosity queries: What people are searching about \"oil\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "88d6384ee49d4a53": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "Search-demand log for wars empires curiosity queries: What people are searching about \"world war\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "0db32726dc5d3b44": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Search-demand log for space curiosity queries: What people are searching about \"mars\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "8369ec718000b1aa": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Search-demand log for space curiosity queries: What people are searching about \"moon\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "e5f00186376590fe": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Search-demand log for human body curiosity queries: What people are searching about \"human body\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "811cc3a698e57f02": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "Search-demand log for what if curiosity queries: What people are searching about \"time travel\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "43dcef209ed31c6e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Search-demand log for space curiosity queries: What people are searching about \"aliens\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "8fe78aca4529cf72": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Search-demand log for future world curiosity queries: What people are searching about \"future\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "3b3c6dd19be01620": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "Search-demand log for what if curiosity queries: What people are searching about \"what if\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "d604c2c48f1f8db5": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "earth_nature"
+  },
+  "summary": "Search-demand log for earth nature curiosity queries: What people are searching about \"why is the sky\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "e38df0f3ec752679": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "Search-demand log for what if curiosity queries: What people are searching about \"what happens if\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "a99258e5b476a12c": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Search-demand log for future world curiosity queries: What people are searching about \"will ai\".",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "93b66fdf3fc0f664": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "The Infographics Show explores historical myths (giant squids, rogue waves) later confirmed by science; good evergreen format for Indian legends/discoveries.",
+  "notes": "- Source: The Infographics Show YouTube upload.\n- Structure: Narrated historical sailors' tales paired against modern oceanographic confirmation.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "768aeb9b6046f5a6": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "fe30ec9f8f14e519": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Astronomers found an 'invincible' white dwarf star that survived partial thermonuclear supernova detonation after syphoning matter from a companion.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "82ddbbac76012570": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "dbf0380092efe630": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "7ed7ddb772df8b4d": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "43df95ab4af45929": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "ISS astronauts photographed a waning moon optically 'melting' through Earth's refractive atmosphere.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "febfa749708552b9": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "3e26d10a20cd927a": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "NASA/ESA LISA mission could use gravitational waves to spot hidden planets orbiting dead white-dwarf binaries.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "5a17a8b4287a7d3e": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "ea584e3e06c0ac6b": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "evolution"
+  },
+  "summary": "Large fossil skull study shows human big brains and smaller faces evolved in mosaic bursts alongside cultural shifts rather than linearly.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "50d2a9a246f0ff92": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "inventions"
+  },
+  "summary": "Princeton researchers wired tens of thousands of living brain cells into a 3D electronic chip capable of distinguishing electrical signal patterns.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "6fe4cd93e531b098": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "f0b10897ad6445c0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "bab4a7a15ced6a0b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Mission concept proposes a nuclear-powered pathfinder to dwarf planet Ceres to hunt ancient subsurface chemistry.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "d1784af8c203d89a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "54f2acb6df1ad345": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "db06ff8b09825092": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "99fa4a17e14d07a0": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "7912109d439f69b5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "978f817177e8b0b6": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "ac07ea3cafe09360": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "new_study",
+  "flags": {
+   "category": "animals"
+  },
+  "summary": "Inverted chromosome segments helped split Asian treefrogs into two distinct species.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "5306d76210af0477": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "The Hindu reviews World AIDS Day advances from antiretroviral suppression to CRISPR gene-editing trials pursuing a lasting HIV cure.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "8cc83356c8e42873": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "ccdc9efbac059516": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "cd1a5be9fc85298a": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "d79cd3963c99a692": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "54718bd9419bf53a": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "a0dbf93e16fe140c": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "2179764ac763e139": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "data_report",
+  "flags": {
+   "category": "geopolitics_trends"
+  },
+  "summary": "Visual Capitalist compares gold share of central-bank reserves globally, tracking central banks' multi-year reserve diversification.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "c45af84b1b8533fb": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "data_report",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Visual Capitalist re-ranks the world's top websites by average visitor session duration rather than raw clicks.",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "b58d1ab52cc17e40": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ },
+ "41a671eb3907669b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-01T05:31:28Z"
+ }
+}
