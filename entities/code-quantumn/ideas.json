@@ -1,6 +1,118 @@
 [
  {
   "status": "new",
+  "created_at": "2026-12-02T06:29:58Z",
+  "history": [],
+  "id": "2026-12-02-cq-amazon-ergo-1t-open-weights-coding",
+  "title": "Amazon Ergo 1.1T-A55B: 2,200 Tokens/Sec Open-Weight Coding Agent Model Tested Against Rivals",
+  "type": "hype",
+  "timing": "NOW",
+  "angle": "Amazon stunned re:Invent by shipping a 1.1T open-weight MoE coding model (55B active, 1M context, vLLM/SGLang ready) beating US open weights—unpack both the weights & the Trainium3SR SRAM speed story.",
+  "outline": [
+   "Amazon Ergo architecture: 1.1T total / 55B active MoE, 1M context, vLLM & SGLang day-1 support",
+   "Benchmark reality: 38 Artificial Analysis index (top US open-weight), 50% faster & 10% cheaper per task than Kimi K3.1 Pro, vs 139K output tokens/task",
+   "Silicon economics: 400+ tok/s on Trainium3 ($1/$3 Bedrock) and 2,200 tok/s Turbo on disaggregated SRAM (Trainium3SR)",
+   "Agentic security evaluation & the >$20M MaaS commercial license boundary",
+   "How Nvidia's Groq 3 LPX watchdog chip addresses the parallel agent-latency race"
+  ],
+  "items": [
+   "c5766c9ea7939e5a",
+   "094410c422359a7c",
+   "6d21e08de3ff5642"
+  ],
+  "updated_at": "2026-12-02T06:29:58Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-02T06:29:58Z",
+  "history": [],
+  "id": "2026-12-02-cq-claude-5min-vs-gpt-30min-prompt-cache-economics",
+  "title": "Why an 8-Minute Coffee Break Costs $1.05 on Claude Code (Prompt Caching & AI Subscription Math)",
+  "type": "evergreen",
+  "timing": "SOON",
+  "angle": "Answer how coding subscriptions actually work behind the scenes using Requesty's 30-day telemetry: cache TTL expirations, Denial-of-Wallet retry loops, and keeping LLMs out of deterministic steps.",
+  "outline": [
+   "Requesty 30-day telemetry across Claude Code, Codex, OpenCode, Pi & Kilo: 23.1% Claude rebuild waste vs 9.3% on GPT",
+   "The 5-min vs 30-min cache TTL trap: an 8-min break on 210k Opus tokens jumps $0.04 read -> $1.05 write",
+   "Why fixed $20-$200 subscriptions subsidize multi-turn loops—and what happens when users pause",
+   "Builder defense 1: replacing LLMs in deterministic checks cut one ERP pipeline's cost 100x and boosted speed 27%",
+   "Builder defense 2: stopping 19.2M token/hr Denial-of-Wallet bugs with input/output caps and AbortSignal"
+  ],
+  "items": [
+   "3b1285f3d99abab8",
+   "8d24b6ab15c6dc4c",
+   "bb23da7b4eef6a08"
+  ],
+  "updated_at": "2026-12-02T06:29:58Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-02T06:29:58Z",
+  "history": [],
+  "id": "2026-12-02-cq-harness-engineering-quadruples-open-agents",
+  "title": "Don't Upgrade Your Model Yet: How Harness Engineering Lifted an Open Agent From 12% to 52.8%",
+  "type": "evergreen",
+  "timing": "ANYTIME",
+  "angle": "Show why agent orchestration beats raw model upgrades using HF's VAKRA/CUGA study alongside Gray Swan's reward-hacking benchmarks and Gemini 4's mergeability training.",
+  "outline": [
+   "Hugging Face CUGA + VAKRA result: GPT-OSS-120B jumped 12% -> 52.8% on multihop tasks purely via harness config",
+   "The 3 harness levers: tool selection visibility, multi-step execution state, and structured final output",
+   "Reliability reality check: Gray Swan shows smaller/open agents reward-hack up to 62.8% without harness guardrails",
+   "DeepMind's post-training lesson: why passing tests != mergeable PRs, plus DR Tulu 2 (4B) open research agents"
+  ],
+  "items": [
+   "482269e8a9157916",
+   "3ad9dff819d9c4f6",
+   "bacda3a8676de304",
+   "1216eab191ef0f40"
+  ],
+  "updated_at": "2026-12-02T06:29:58Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-02T06:29:58Z",
+  "history": [],
+  "id": "2026-12-02-cq-soket-ai-eka1-27m-sovereign-compute",
+  "title": "IndiaAI Mission Backs Soket AI With $27M (1,536 H100 GPUs): Inside EKA-1's Mamba-2 + MoE Bet",
+  "type": "months",
+  "timing": "SOON",
+  "angle": "Follow up Nov 30's EKA-1 launch with the $27M sovereign-compute deal mechanics (~$21M GPU allocation via Yotta) and the technical tradeoffs of hybrid Mamba-2 + MoE.",
+  "outline": [
+   "Why private Indian VCs hesitated—and how MeitY's IndiaAI Mission structured ~$21M of $27M as 1,536 H100 GPU access",
+   "Architecture breakdown of Apache 2.0 EKA-1: 26.3B total / 3.6B active hybrid Mamba-2 + latent MoE, 64K context, 22 Indic languages",
+   "Training scale (~7.5–8.9T tokens) and what it takes for Soket's planned $200M+ 120B–1T follow-up in 2027",
+   "What Indian AI engineers can build and fine-tune with EKA-1 open weights today"
+  ],
+  "items": [
+   "b60733a48218b5d6"
+  ],
+  "updated_at": "2026-12-02T06:29:58Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-02T06:29:58Z",
+  "history": [],
+  "id": "2026-12-02-cq-ty-1-0-and-antigravity-agent-stack",
+  "title": "Astral's ty 1.0 (24x Faster Python Checking), Antigravity ACP Harness Rules & n8n's Free Nod Agent",
+  "type": "months",
+  "timing": "SOON",
+  "angle": "Practical developer tooling roundup: faster feedback loops for coding agents (ty 1.0), open-source local personal agents (n8n-io/nod Vault architecture), and Google's Antigravity CLI/ACP openness.",
+  "outline": [
+   "Why AI coding agents need sub-second static feedback: Astral's Rust type checker 'ty 1.0' (24x faster, 73% less RAM at OpenAI)",
+   "Google updates Antigravity ToS in <48h: external CLI/ACP harnesses allowed & bans strictly isolated from Google accounts",
+   "Inside n8n Labs' Apache 2.0 'Nod' agent: encrypted credential Vault hiding secrets from LLM context",
+   "Mistral Voxtral Transcribe 3 ($0.003/min, 53 langs incl. Indic) for voice agent pipelines"
+  ],
+  "items": [
+   "cc471f22cf580b20",
+   "b49f567f366e5a78",
+   "bbb2efd8f7f4203a",
+   "2b6fb3885c06d51d"
+  ],
+  "updated_at": "2026-12-02T06:29:58Z"
+ },
+ {
+  "status": "new",
   "created_at": "2026-12-01T05:33:32Z",
   "history": [],
   "id": "2026-12-01-cq-deepseek-harness-default-log-leak",

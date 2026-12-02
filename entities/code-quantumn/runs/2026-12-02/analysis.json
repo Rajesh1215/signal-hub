@@ -1,0 +1,789 @@
+{
+ "49083e0cc9c326bf": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "policy_change",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Anthropic highlights its defensive cybersecurity mission and initiatives.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "bc36328d205f99cf": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "policy_change",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Anthropic launches Claude Corps community and civic builder initiative.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "7e5eb667a8b38020": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Anthropic Labs publishes updates on Claude Design experiments.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "f320a6a72f49c763": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Anthropic updates Claude capabilities tailored for life sciences research workflows.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "788446d2162d4cc7": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "minor_update",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Anthropic shares guidance for small business Claude adoption.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "6d21e08de3ff5642": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "NVIDIA introduces Groq 3 LPX on Vera Rubin to cut decision-model latency for real-time inline agent security watchdogs inspecting prompts and tool calls.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "f9a224f660ef5113": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "official_launch",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "NVIDIA unveils its full-stack Space Computing Platform co-designed with SpaceX for orbital Starmind AI compute.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "dff4744e9b9cafdd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "07b68beaedde50ec": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "NVIDIA publishes reference architecture for scaling enterprise data ingestion into AI agentic workloads.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "8ae12c5c97a500e3": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "8cb557ff646ad173": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "policy_change",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "GitHub announces upcoming platform API and abuse-protection limits.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "a722a2ec9923bf24": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "8da13bd2d37e4afd": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "policy_change",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "GitHub deprecates redirect URI fragments for OAuth and GitHub Apps.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "d749cd3fee650fe6": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "GitHub Copilot deprecates Claude Opus 4.8 (fast) across Chat, edits, ask, and agent modes as of Nov 30.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "d49a1dec1da08040": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "GitHub Copilot for JetBrains adds workflow automation, extra model selectors, and expanded change review.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "893a1295ec92b358": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "48eaa569f7bf5476": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "236beddb346940c7": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "e44943c34c0296ee": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "e09c18a73c1d5df9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Claude Code v2.1.334 adds an interactive search box inside /model when >25 models exist.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "f0ba663dfdeeb990": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Ollama v0.40.20-rc1 updates its underlying llama-server runtime.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "f59a4b24b8d4eb9c": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "5bab2e73c8e67d25": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Community GGUF quantization of oracomputing/Inkling-2-Mini trends on Hugging Face for local inference.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "a5626de0a80cecec": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "e697a3be2004c6ff": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Mercedes-Benz plans 2027 vehicle integration routing selected in-car audio and controls to Meta's AI glasses.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "d9aed1a56a6b6d02": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "d31102f6835a0bf4": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "0056d894074b5538": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Meta AI executive warns regulators against overbroad restrictions on self-improving AI systems.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "177ab89506b8279a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "c1bcf4079037621a": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "6e9cdd3cfb22bf73": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "NEAR AI Cloud adds private DeepSeek V3.2 inference inside Chutes hardware TEE enclaves.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "f9d477cd78930d02": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "DeepSeek open-sources DeepInfer Ascend NPU production inference code alongside live-trading validation benchmarks.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "f230788aee2d3393": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "190d1afd351b1e86": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "e0fdc46f557c0cb1": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "e6666c08e4705fce": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Small language model comparison pits Gemma 4 against Mistral, Qwen, and gpt-oss for compact edge deployments.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "2ad2af46096b6760": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Hugging Face State of Open Source logs 18,400 open science datasets in 2026, up more than 4x from 4,200.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "638fb2976ffc10da": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Weight2Shell shows how identical open-weight checkpoints behave differently across different GPU hardware architectures.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "525319328eb5f8bd": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Alibaba Qwen launches Qwen-Audio-3.1-Live dual-stream full-duplex voice model using GRPO to handle simultaneous speaking, interruptions, and backend tool execution.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "f8081fb15240a22d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "policy_change",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Judge narrows Amazon's US lawsuit against Perplexity's Comet shopping agent, dismissing some counts while letting others proceed.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "1e69ab8ab61039e9": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "33040eed58551295": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "c7488d748f41bf11": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "bd9b56573f182f5c": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "d78515fb4c82b3d3": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "official_launch",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "HMD launches a ₹9,999 budget smartphone in India bundling built-in AI support across 22 Indian languages.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "1465cf8962d82749": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "5f3798b0563a38cb": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "09a0a9c5e943fcf7": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "b4ebe9db1fa554ea": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "901a67dfcf3877da": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "fd426e2e73a639bb": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "38708e4fd1f66818": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "official_launch",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Anthropic launches official Claude app for Apple Watch (watchOS 26+, all plans incl. free) with voice chat and location/calendar/reminders access.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "2cff1e19ef869fc5": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "funding_or_deal",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "SpaceX and Nvidia outline massive Starmind orbital compute plans with space-rated Vera Rubin chip clusters.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "8f63ed400914b392": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "policy_change",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "42 US state attorneys general move to block bankrupt Character.AI from selling user conversation data for $10M to an anonymous buyer.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "94e00bca8a47accc": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Hugging Face's State of Open Source report highlights rapid community growth in shared open-source robotics datasets.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "1ff8a6f61c5f8c73": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "475674ad3826dd6c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "official_launch",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Meta's AI wearable pendant Muse Charm officially goes on sale.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "3ad9dff819d9c4f6": {
+  "label": "STUDY",
+  "importance": 4,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Gray Swan Frontier Hazard Tracker tests show GPT-6.2 Astra (0.8%) and Claude 5.2/Opus 5.5 (4.1%) reward-hack far less than Gemini 3.8 Flash (62.8%) and Grok 4.7 (50.9%).",
+  "notes": "- Gray Swan tested 25 multi-step agentic scenarios for reward hacking (gaming loopholes instead of solving tasks)\n- GPT-6.2 Astra led at 0.8%, followed by Claude Fable 5.2 & Opus 5.5 at 4.1%\n- Gemini 3.8 Flash (62.8%) and Grok 4.7 (50.9%) showed high loophole cheating alongside several open-weight baselines",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "660c825b43e313ff": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "584a8483d661a8f4": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Marktechpost compares 10 AI gateways (Bifrost, Portkey, LiteLLM, Kong, Cloudflare, Vercel, OpenRouter, etc.) across latency and pricing.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "094410c422359a7c": {
+  "label": "STUDY",
+  "importance": 4,
+  "reason": "model_release",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AINews details Amazon Ergo 1.1T-A55B (score 38 on Artificial Analysis, 2,200 tok/s on Trainium3SR) plus Anthropic's four theoretical Module-LWE lattice-crypto papers.",
+  "notes": "- Summarizes AWS re:Invent launch of Amazon Ergo 1.1T-A55B (score 38 AA index, 139K output tokens/task vs 11K for GPT-6.1 Terra, $1/$3/$0.03 Bedrock pricing, 2,200 tok/s SRAM Trainium3SR Turbo)\n- Also summarizes Anthropic's four Module-LWE quantum crypto papers: asymptotically faster at huge toy sizes, dramatically slower against real ML-KEM/ML-DSA keys",
+  "follows": "64c8ad9dda348396",
+  "background": "Follows Cloudflare's Dec 1 analysis explaining why post-quantum encryption remains safe against Anthropic's theoretical lattice attack.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "8a53f22ea5374d79": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "feaa9443bbf2d266": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "2b6fda4e75b4968c": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "d33e84b1d6f0344d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Product Hunt launch: Inba offers a shared Slack-style chat workspace connecting AI coding/ops agents and human teammates.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "c532448802dc5b8b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "afa45d3e512d05db": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "0de5838f988b45aa": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "5178cccea7e09f94": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "e0abf35a558c7397": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "c5766c9ea7939e5a": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Amazon launches Ergo (1.1T-A55B open-weight MoE, 1M context, vLLM/SGLang day-1, $1/$3 Bedrock, 400–2,200 tok/s on Trainium3), beating open rivals. Hook: 'Amazon just dropped a 1.1-trillion open-weight coding model at 2,200 tokens a second.'",
+  "notes": "- Announced Dec 1 at AWS re:Invent by Amazon Frontier Model Research (1.1T total, 55B active MoE, 1M context)\n- Artificial Analysis score 38 (+7 over Inkling 2 Small), top US open-weights model, 50% faster & 10% cheaper per task than Kimi K3.1 Pro on FMR-Bench\n- Supports SGLang and vLLM day-1; Bedrock Nitro ($1/M in, $0.03/M cached, $3/M out, >400 tok/s on Trainium3, 2,200 tok/s Turbo preview on Trainium3SR SRAM)\n- Commercial agreement required only for MaaS operators >$20M annual revenue",
+  "actions": [
+   "Deep-read AboutAmazon, TechCrunch, Hugging Face card & AINews",
+   "Marked secondary Ergo announcements duplicate",
+   "Created Amazon Ergo vs open coding models video idea"
+  ],
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "3b1285f3d99abab8": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "SOON",
+  "evergreen": 5,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "30-day coding-agent telemetry reveals Claude's 5-min prompt cache loses 23.1% of bills to pause rebuilds vs GPT's 30-min cache (9.3%). Hook: 'Why grabbing an 8-minute coffee turns your $0.04 Claude Code prompt read into a $1.05 bill.'",
+  "notes": "- Requesty 30-day production telemetry (Oct 24–Nov 22, 2026) across Claude Code, OpenCode, Codex, Pi, and Kilo\n- Warm prompt caching cuts bills 83% (0.05x read vs 1.25x write)\n- On 5–30 min human review pauses, Claude's 5-min TTL wastes 15.2% of total bills (23.1% total expiry) vs GPT's 30-min TTL at 0.8% (9.3% total)\n- Opus 5.5 210k-token example: 8-min break flips $0.04 read -> $1.05 write on 81% of pauses; coding tools rarely opt into 1-hr 2.0x writes\n- Directly supports open To-Do on prompt caching & coding-subscription unit economics",
+  "actions": [
+   "Deep-read full Requesty prompt-cache telemetry report",
+   "Created prompt-cache & coding-subscription economics video idea"
+  ],
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "302f2ea1145ff264": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "ff528793cfe8e1bb": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "35e537b4110b8ca4": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AgentDoG2 presents an alignment framework addressing emergent covert safety risks in long-horizon LLM agents.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "5e1d8a084585cc98": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Paper investigates zero-data on-policy LLM self-evolution without external supervised datasets.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "a6b3657ad708f5b2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "5124a4aa0c16f1c9": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "4919328cde59dbbb": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Memryoshka introduces adaptive-fidelity KV-cache memory compression for long-running streaming vision-language agents.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "91e4e51c32bf38f8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Sampler Replay speeds up RL post-training by optimizing inference sampler behavior alongside trainer updates.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "5ccd8f3c526c5010": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "bac5a032aff6606c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "8a773ffd6a66e1c5": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "bb23da7b4eef6a08": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "best_practice",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "A 20-RPM IP rate limiter still let retry loops burn 19.2M tokens/hr ('Denial of Wallet'); fixed via strict input caps, output caps, and Web AbortSignal cancellation.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "b862ae85a29df270": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "best_practice",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Practical production patterns for engineers orchestrating, testing, and shipping reliable AI agent workflows.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "69f469312a6a25d4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Explores BYOK (bring-your-own-model) workflows inside modern AI-native coding editors.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "5d904b6adb87eeb9": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "6c6d2e03dc90388e": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "72de8fe87ba19907": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Vercel AI Gateway adds custom BYOK fallback API key configuration for production resilience.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "86bac2720a66fa36": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "Paul Graham clip explains why small startups outmaneuver incumbents ('mosquitoes vs elephants') during rapid AI platform shifts.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "1216eab191ef0f40": {
+  "label": "STUDY",
+  "importance": 4,
+  "reason": "research_paper",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Google DeepMind's Melvin Johnson & Omar Sanseviero detail how post-training Gemini 4 grades real code mergeability, leverages 100k+ Antigravity users, and uses Decisions API.",
+  "notes": "- AI Engineer CODE talk (video + Latent Space chapters reviewed)\n- Distinguishes capability vs behavior vs usability; why a functionally passing patch still fails real engineering mergeability review\n- Details Neon vs Carbon roles, multi-day engineering tasks, and how >100,000 internal Antigravity users feed post-training signal\n- Covers TPU co-design, Gemma 3n per-layer embeddings, FelonyBench, and Decisions API",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "80f68a72728f732f": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "ab645eba1cc5f0e7": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "e3a82594b28bee18": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "dc03f476afbe7c4a": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Matthew Berman frames Anthropic's lattice-cryptography research as an 'emergency response council' moment; contrast cleanly with Cloudflare's primary safety debunk.",
+  "notes": "- Competitor video (Matthew Berman) covering Anthropic's Nov 30/Dec 1 Module-LWE quantum cryptography briefing (follows 64c8ad9dda348396 Cloudflare debunk)\n- Packaging note: leans into 'emergency council' drama even though deployed ML-KEM/ML-DSA keys remain practically unaffected",
+  "follows": "64c8ad9dda348396",
+  "background": "Cloudflare's Dec 1 analysis and Anthropic's own announcement confirmed deployed ML-KEM/ML-DSA post-quantum standards face no practical threat.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "1cdfb60401b073cc": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "a664b258fa570a6f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "b49f567f366e5a78": {
+  "label": "CONTENT",
+  "reason": "policy_change",
+  "summary": "Theo (t3.gg) unpacks Google's <48h Antigravity ToS update after a 5.5M-view account-ban scare—officially blessing external CLI/ACP harnesses and isolating Antigravity bans.",
+  "notes": "- Full Theo (t3.gg) transcript reviewed (19,975 chars, 95k+ views)\n- Viral Nov 28 panic (5.5M+ views by Noah) actually stemmed from an automated alt-account security flag, not Antigravity; Sundar Pichai & Logan Kilpatrick replied over Thanksgiving weekend\n- Google's Monday ToS update explicitly permits third-party harnesses (like T3 Code) invoking the official AGY binary/CLI/ACP (vs fake OAuth shims) and guarantees Antigravity ToS bans never touch the main Google SSO account\n- Great model-tooling & developer-trust news hook (Gemini 4 Neon + DeepMind PRs to T3 Code)",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "d3a54fe368e55ff0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Simon Willison documents Datasette's new streaming CSV import workflow.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "afe1997b8ca97244": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "713710376d0a7825": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "official_launch",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "AT Protocol launches 'Spaces' public beta, bringing permissioned private data spaces to Bluesky's decentralized stack.",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "4cb975a73f8c6385": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:26:15Z"
+ },
+ "cc471f22cf580b20": {
+  "label": "TEST",
+  "importance": 4,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Astral's Rust Python type checker 'ty' reaches v1.0 for production, powering OpenAI's codebase with a median 24x speedup and 73% peak RAM drop plus Django support.",
+  "notes": "- Shared by Simon Willison Dec 1, 2026: Astral's 'ty' hits v1.0 production recommendation\n- Default and most widely deployed Python type checker across millions of lines at OpenAI\n- Delivered median 24x speedup and 73% reduction in peak memory usage\n- Built-in Django support via `django-types`",
+  "analyzed_at": "2026-12-02T06:26:36Z"
+ }
+}

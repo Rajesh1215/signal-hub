@@ -1,0 +1,485 @@
+{
+ "f4ba27fbf1f6db6b": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "NASA releases BridgeRNA, an open-source biological foundation model built to accelerate medical research for astronauts and terrestrial health.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "9f4950aed9faed03": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "3b3af78a46953366": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "ESA unveils the Gaia space telescope's largest-ever cosmic catalog release on Dec 2 after mapping missions concluded in 2025.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "836dcba5a28a4ab0": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "defb8f197e5a49c7": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "scenario_trend",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Nvidia and SpaceX unveiled Kyber Galaxy (72 Rubin GPUs, 36 Vera CPUs in orbit) for SpaceX's planned 1M-satellite Starmind AI constellation.",
+  "notes": "- Unveiled at GTC Washington, D.C. Dec 2026: NVIDIA Space Computing anchored by Kyber Galaxy space-rated server rack co-designed with SpaceX\n- Packs 72 Rubin GPUs and 36 Vera CPUs (Vera Rubin NVL72 equivalent) into 1/3 size with radiation tolerance & liquid-to-radiative cooling\n- Designed for SpaceX's Starmind orbital data centers (first-gen AI1 satellites), following late-Nov FCC approval for up to 1M satellites\n- Leverages continuous sun-synchronous solar power, Starship payload capacity, and laser links to Starlink",
+  "analyzed_at": "2026-12-02T06:26:14Z"
+ },
+ "196f138b1c5da273": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Germany's Isar Aerospace announces Spectrum Super Heavy, a partially reusable heavy-lift rocket targeted to fly within five years.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "d82cc0370965d148": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "anniversary",
+  "flags": {
+   "category": "space",
+   "anniversary_date": "2026-12-01"
+  },
+  "summary": "On Dec 1, 2013, China launched Chang'e-3 and the Yutu rover, achieving its first-ever soft landing on the Moon.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "f319f29f7eece35d": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "22b8dce1bb844ca8": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "Archaeologists unearth a rare 3,600-year-old Bronze Age burial of a man with an arrowhead still embedded in his ribs.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "6af005e375da03b7": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Early trial results suggest tumor-freezing cryoablation may match surgery effectiveness for some early breast cancers.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "3c45396a54f1af85": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "ancient"
+  },
+  "summary": "Greek excavators in Alexandria's Shallalat Gardens uncovered a 41x37m Ptolemaic limestone structure tied to Alexander's Sema hypothesis, though Egypt notes no inscriptions or remains yet.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "4ec9d0048b056bb9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "earth_nature"
+  },
+  "summary": "Study examines how climate shifts could alter coffee chemistry and degrade global cup quality.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "7e0d842b63281341": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "ef55859dc4b67c05": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "7ce2c92541a2f71f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "c2987129e279e7d9": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "scenario_trend",
+  "flags": {
+   "category": "energy_resources"
+  },
+  "summary": "UN climate talks in Antalya ended without fossil-fuel phaseout text, yet energy analysts argue market economics are driving transitions regardless.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "5129db04f52aa233": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "discovery",
+  "flags": {
+   "category": "inventions"
+  },
+  "summary": "Varda Space manufactures uniform cancer drug crystals in orbit—avoiding gravity distortion—before capsules re-enter at 29,000 km/h and 2,000°C.",
+  "notes": "- Varda Space Industries launches automated spacecraft to crystallize cancer drugs in microgravity\n- Eliminates Earth sedimentation/convection defects in pharmaceutical crystals\n- Re-entry capsules plunge back at ~29,000 km/h (~Mach 25) hitting ~2,000°C before landing at Koonibba Test Range, Australia",
+  "analyzed_at": "2026-12-02T06:26:14Z"
+ },
+ "e9d41f619ab343da": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Lab tests reveal human airway epithelial cells can locally produce antibodies against SARS-CoV-2.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "11e948b0837ee8b7": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "b7857b00c18fc154": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "New empirical research finds student classroom phone bans measurably improve school academic performance.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "4fa670ec398eb41b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "82e13ef652b414c4": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "9a8f174c9a2bc0f3": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "inventions"
+  },
+  "summary": "Historical engineering look at why airplane-bird strikes have persisted since the earliest days of aviation.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "35478ea3b06631c3": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "NHS England launches a world-first national program using blood 'liquid biopsies' to trace unknown primary origins of metastatic cancers.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "5f22f853569a866b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "10e7a5b3a823f1c5": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "discovery",
+  "flags": {
+   "category": "mysteries"
+  },
+  "summary": "Newly transcribed 1880-1885 sailor's diary recounts an English ship rescuing three pearl divers stranded in the Indian Ocean.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "dfbee59deee97834": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "26b04c86b0e49c0d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Clinical trial shows GLP-1 medication helps young children with severe obesity lose weight safely in early testing.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "f8214e14991f59d8": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "ANYTIME",
+  "evergreen": 5,
+  "reason": "discovery",
+  "flags": {
+   "category": "inventions"
+  },
+  "summary": "UC Berkeley/Stanford team makes cement clinker in 20 seconds using microwave-plasma carbon sparks (2,400°C), recycling old concrete and cutting CO2 90%. Hook: 'Cement creates 8% of global CO2—and scientists just cooked it in 20 seconds using a microwave.'",
+  "notes": "- Published in Nature (covered by Ars Technica Dec 2026); led by UC Berkeley, Stanford, and Lawrence Berkeley National Lab\n- Conventional rotary kilns burn fossil fuels at ~1,450°C for hours, emitting ~900 kg CO2 per ton (~8% of global CO2)\n- Researchers mixed raw limestone/clay (or recycled hydrated concrete paste) with tiny carbon fibers; microwaves trigger 2,400°C plasma sparks\n- Melts clinker in 20 seconds; rapid heating creates crystal defects that cure stronger; cuts emissions ~90% (to ~86 kg CO2/ton on clean power)",
+  "actions": [
+   "Verified Nature paper & Ars Technica figures (20s, 2,400°C, 90% CO2 drop)",
+   "Created evergreen microwave-cement video idea"
+  ],
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "e670d01fd8df46e7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "physics"
+  },
+  "summary": "Essay traces how the 2,400-year 'Great Atom Debate' from Democritus and Aristotle to modern physics still leaves open questions about reality's building blocks.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "fc0a5facc05441c7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "minor_update",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Centre splits DRDO leadership and appoints Jagannath Nayak as new chairman.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "cb8beedb693df407": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "scenario_trend",
+  "flags": {
+   "category": "geopolitics_trends"
+  },
+  "summary": "Reuters report says China tested a non-debris kinetic anti-satellite orbital weapon in low-Earth orbit in October, alarming US defense officials.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "67f257dea00d7c46": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "c993b62a5ebf05dc": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Astronomers found wide binary J0008+0128 harboring a red giant orbiting an unseen 1.8-2.8 solar-mass object sitting right in the neutron star-black hole mass gap.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "2427b01941db8be5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "a2b3f61bd04331da": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "0bb8bcf7f816bfa4": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "c05a9f2482e05a1f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "anniversary",
+  "flags": {
+   "category": "inventions",
+   "anniversary_date": "2026-12-16"
+  },
+  "summary": "Dec 16 marks 125 years since Beatrix Potter self-published 250 copies of Peter Rabbit after publisher rejections—pioneering modern character licensing in 1903.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "9581a4a96ab323cf": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "f4cf6bce91be7b87": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "dae4021f09d5a3b1": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "9309ed01766d26b9": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "6a37a49bde027e33": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "28aac3d0e37d5b7b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "evergreen_idea",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Three new search queries around black holes today highlight persistent evergreen audience curiosity.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "557a4dc89dd9a07e": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "evergreen_idea",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "One new universe search query today amid baseline evergreen cosmology interest.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "a18bd66a981da207": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "a0ef954173447fcd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "evergreen_idea",
+  "flags": {
+   "category": "energy_resources"
+  },
+  "summary": "Four new oil search queries today reflect heightened public curiosity about energy supply and geopolitics.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "361a3b7e68709388": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "evergreen_idea",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "Three new search queries on 'world war' today indicate spikes in geopolitical conflict curiosity.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "2f85780795ba1c8e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "evergreen_idea",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Four new Mars search queries today show growing space exploration curiosity.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "b2c0772864eb98ea": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "evergreen_idea",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Two new Moon search queries today.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "e96c6a69c2f61018": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "evergreen_idea",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "One new search query around human body physiology today.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "89e3cd5939dcb27d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "evergreen_idea",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "Two new time travel search queries today fuel evergreen physics what-if explainers.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "fadb75adbb22031c": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "evergreen_idea",
+  "flags": {
+   "category": "mysteries"
+  },
+  "summary": "One new search query around aliens today.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "0dc8585236e01032": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "evergreen_idea",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Two new search queries on the future today.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "3a236cdd5e24d899": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "evergreen_idea",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "One new 'what if' search query today.",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "cd988a8ef399030b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "3177b0b3998ee7da": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "a13a6378f7c63ce8": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "b46ddf06b60d1197": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ },
+ "f5f93f4a05924dbe": {
+  "label": "CONTENT",
+  "reason": "scenario_trend",
+  "summary": "Infographics Show hits 137k views unpacking structural bottlenecks prolonging the Russia-Ukraine war; useful pacing reference if adapted to objective scenario framing.",
+  "notes": "- Competitor check (Infographics Show): 137,813 views explaining strategic/economic deadlock in the Ukraine conflict\n- Note: Keep Timeless Curio geopolitics strictly non-partisan and data-led rather than newsy war commentary",
+  "analyzed_at": "2026-12-02T06:20:15Z"
+ }
+}
