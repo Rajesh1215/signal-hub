@@ -1,6 +1,77 @@
 [
  {
   "status": "new",
+  "created_at": "2026-12-05T09:56:25Z",
+  "history": [],
+  "id": "2026-12-05-cq-ai-agents-run-real-businesses-mmm-bench",
+  "title": "We Gave 3 AIs $1,000 Each to Start a Business. All 15 Lost Money.",
+  "type": "months",
+  "timing": "SOON",
+  "angle": "Andon Labs' Make Me a Million-Bench shows frontier AI can build a product in hours but still can't find customers: distribution, not code, is the startup bottleneck.",
+  "outline": [
+   "The setup: Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon; 5 businesses each, $1,000 per business, 77 hours, real customers, no humans",
+   "The scoreboard: all 15 businesses unprofitable; Astra -$89 avg with 0 sales, Fable -$203 avg with 11 sales (~$698 revenue), Neon -$256 avg with 1 sale",
+   "Why the 'winner' made nothing: Astra spent least ($65 avg on ads) and read the 24h-delivery rule strictly",
+   "Where the money went: ads. CTRs 3.6-6.1% vs ~6.6% typical human ads",
+   "What went wrong ethically: misleading claims, ignored security warnings, hidden AI status",
+   "Builder lesson: shipping is now cheap, distribution and trust are the hard part",
+   "Caveats: 5 businesses per model and 77 hours are too few to rank models"
+  ],
+  "items": [
+   "bcb39fb17519ba05"
+  ],
+  "updated_at": "2026-12-05T09:56:25Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-05T09:56:25Z",
+  "history": [],
+  "id": "2026-12-05-cq-run-qwen4-35b-a3b-locally-ollama",
+  "title": "Run Qwen 4 (1M Context, Image + Video) on Your Own Machine: Ollama Setup and Real Speed",
+  "type": "months",
+  "timing": "SOON",
+  "angle": "Alibaba's Apache-2.0 Qwen4-35B-A3B is a 35B model that only activates a few billion parameters per token, so it runs locally; Ollama v0.40.21 already supports it.",
+  "outline": [
+   "What dropped: Qwen4-35B-A3B, Apache 2.0, native image/video input, 1M context",
+   "Why it's fast: a MoE with ~3.8B active parameters per token (per the HF release post)",
+   "Hardware reality: Sebastian Raschka measured ~55 tok/s at Q4_K_M using ~32.5 GB RAM; say what a 16 GB laptop can and can't do",
+   "Setup: install/update Ollama to v0.40.21, pull the model, first prompt",
+   "Test it on a real coding task and a screenshot-to-code task",
+   "When to use local vs a free cloud model"
+  ],
+  "items": [
+   "f38b8793fbc9cdbf",
+   "0dbe221a606cf980",
+   "bcf017ab8e4654fa"
+  ],
+  "updated_at": "2026-12-05T09:56:25Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-05T09:56:25Z",
+  "history": [],
+  "id": "2026-12-05-cq-mixture-of-experts-explained-active-params",
+  "title": "Why a 1-Trillion-Parameter AI Only Uses 5% of Its Brain per Word (Mixture of Experts Explained)",
+  "type": "evergreen",
+  "timing": "ANYTIME",
+  "angle": "Learn-AI-fast series: this week's open models (Qwen4-35B-A3B, MiniMax-M4, Amazon Ergo) are all MoE; the 'total vs active parameters' numbers explain why they're cheap and fast.",
+  "outline": [
+   "The confusing names: 35B-A3B, 2.74T/66B active, 1.1T-A55B",
+   "Dense model vs mixture of experts: a router picks a few experts per token",
+   "Why that cuts compute but not memory (all weights still need to be stored)",
+   "Real examples: Qwen4-35B-A3B running locally, MiniMax-M4 with SSD KV-cache offload, Ergo serving at high tokens/sec",
+   "What it means for builders: cheaper APIs, local models that punch above their size",
+   "One-line takeaway for the series: read 'active parameters' to guess speed, 'total' to guess memory"
+  ],
+  "items": [
+   "f38b8793fbc9cdbf",
+   "d1c0629779b7e163",
+   "bcf017ab8e4654fa"
+  ],
+  "updated_at": "2026-12-05T09:56:25Z"
+ },
+ {
+  "status": "new",
   "created_at": "2026-12-02T06:29:58Z",
   "history": [],
   "id": "2026-12-02-cq-amazon-ergo-1t-open-weights-coding",

@@ -2910,5 +2910,944 @@
   },
   "summary": "Nykaa's Pink Friday sale drew 500k new beauty shoppers in Week 1, hitting 6,000+ orders/min peak.",
   "analyzed_at": "2026-12-05T08:01:38Z"
+ },
+ "c9cf9e547609bc64": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "dc8bb3bf8b64cf56": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "6247dddde38e48ad": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "rate_decision",
+  "flags": {
+   "category": "global"
+  },
+  "summary": "US lost 6,000 jobs in November, yet ET reports the Fed is still expected to raise rates next week, with two more hikes seen in 2027. Matters for global markets, the rupee and FPI flows into India.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "dbc73441b0a0e6ad": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "76bac2bfe1035675": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "expert_view",
+  "flags": {
+   "category": "wall_street"
+  },
+  "summary": "Goldman Sachs Research expects Indian equities to rebound in 2027 and sees the Nifty 50 at 28,500 as earnings growth picks up. This is their outlook, not advice.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "c4e264ee4760ae7b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "5264c912386ca441": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "market_event",
+  "flags": {
+   "category": "global"
+  },
+  "summary": "Five US exchanges including Nasdaq and NYSE Arca plan 23/5 trading from 6 Dec, Sunday evening to Friday evening with a daily maintenance break. Relevant to Indians investing in US stocks via LRS apps.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "0d47eb897d1a10d7": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "e79f2aaa3df9b6b9": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "25a27735d52247a8": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "8ce422af8eaedcfb": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "74ffe15ce36df7f0": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "c365b2dcdd11864c": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "SOON",
+  "evergreen": 4,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "personal_finance"
+  },
+  "summary": "After RBI's 50 bps hike to 6%, Mint compares three options for a ₹50 lakh home loan, including a one-time ₹1.76 lakh prepayment vs a higher EMI vs a longer tenure. Couldn't open the full article; based on the headline. Hook: 'Your EMI just went up: prepay, pay more, or stretch?'",
+  "notes": "- Couldn't open the full Mint article (site blocked for automated reading); based on headline and snippet only.\n- Headline: ₹50 lakh home loan, choice between a one-time ₹1.76 lakh prepayment and increasing EMI after the 50 bps repo hike.\n- Snippet: the hike could raise EMIs or extend tenures; the article compares three options for borrowers.\n- Before using in a video, re-calculate the numbers ourselves with a loan calculator (rate, remaining tenure) rather than quoting the article's figures.\n- Evergreen angle: how floating-rate (repo-linked) loans reset, why banks extend tenure by default, and the interest cost of each choice.",
+  "follows": "e6c38d021d39fcf3",
+  "background": "On 5 Dec 2026 the RBI MPC raised the repo rate by 50 bps to 6% (labelled MAKE that day), after a 25 bps hike on 7 Oct 2026.",
+  "actions": [
+   "Linked as follow-up of the 5 Dec RBI repo hike MAKE item",
+   "Created video idea 2026-12-05-ck-repo-6pct-home-loan-three-choices"
+  ],
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "4c9023def57d1e42": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "5c79c0c7177bdd80": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "31a8f8b291f21b9b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "205710e0ba37226c": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "95a5573eaf65f02d": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "132b7d6e40d397ed": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "minor_update",
+  "flags": {
+   "category": "banking"
+  },
+  "summary": "Mint lists bank branch holidays from 7 to 13 December per the RBI calendar; holidays vary by state. Useful if you have cheque or branch work planned; UPI and net banking are unaffected by branch holidays.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "ebd4a6fd6b11de52": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "4c4a8c85a783ce04": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "9ac98d281b24718c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "lesson",
+  "flags": {
+   "category": "personal_finance"
+  },
+  "summary": "A Bengaluru consumer commission ordered a multipurpose co-operative society to return a customer's matured ₹10 lakh FD with 12% annual interest after it withheld it over a land dispute. A reminder that co-op society deposits are not bank FDs.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "6e0b54d68df502f2": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "043f774635eb8b44": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "83b7388c1ee28317": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "c38dfbfb2209a0a4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "ipo_listing",
+  "flags": {
+   "category": "ipo"
+  },
+  "summary": "Veritas Finance IPO opens 9 December with a ₹333–351 price band: fresh issue up to ₹900 crore plus an offer for sale of about 80.8 lakh shares.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "863e4f1732de70a9": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "f9a9965d3f9fa713": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_startup",
+  "flags": {
+   "category": "yc"
+  },
+  "summary": "Actor Madhuri Dixit's son Ryan Nene, 21, got Y Combinator backing for his AI startup Interlatent. Widely covered celebrity-linked YC story.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "7d525d45580ebefb": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "613d43308193b0ff": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "8daf417eeaa74e66": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "37397a1b0eefbce4": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "7a4425cc90941840": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "lesson",
+  "flags": {
+   "category": "case_study"
+  },
+  "summary": "Inc42 lists 16 Indian startups that shut down in 2026 (e.g. Alle, Klydo, Rocket, PicSee, CapMint, Punch). Common causes: failed follow-on rounds, weak unit economics, premature scaling and thin moats against big rivals.",
+  "notes": "- Read the full article.\n- 16 shutdowns: 0xPPL, Alle (6 pivots, $3 Mn seed), CapMint (bootstrapped zero-brokerage broker, FY25 revenue ₹9.3 Cr), Covrzy, DevDham, JiviAI, Juleo ($2.5 Mn), Klydo (reported $11–12 Mn round did not close), Medial, NeuroPixel.AI, PicSee (~₹33 Cr raised, ~65% of capital to be returned), Punch (up to $7 Mn), Pync, Rocket ($40–50 Mn round collapsed after due-diligence discrepancies, disputed by company), Satvacart, The Ayurveda Co ($15 Mn lifetime; overexpansion, early senior hires).\n- Piper Serica's Ajay Modi: money became selective; patterns are mistaking market size for viability, weak unit economics, thin differentiation, premature scaling, dependence on the next cheque.\n- Good evergreen seed for a startup-lessons video.",
+  "actions": [
+   "Created video idea 2026-12-05-ck-why-16-indian-startups-shut-2026"
+  ],
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "94a09587b4ed95a7": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "162df10b200150fa": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "lesson",
+  "flags": {
+   "category": "business_story"
+  },
+  "summary": "Inc42 year-end feature on how AI changed India's microdrama market in 2026, a mobile-first short-video entertainment format. Business-model background only.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "e22865f63d65ae78": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "784188c664369e91": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "lesson",
+  "flags": {
+   "category": "business_story"
+  },
+  "summary": "Inc42 feature on how Sarvam became the poster child of India's sovereign AI push and built a full-stack business through 2026. Background reading on Indian AI startups.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "8647dcb1e6c1a13d": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "2ef3c12b0f7ec257": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "82c6256ebf841bfc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "dd47086b425ee4fb": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "48df41aa33eff02a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "c44cea0fa9761d70": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "5a410848ecc11713": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "44699d8373922452": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "ce52017b48687c25": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "d806219beb8d6855": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "lesson",
+  "flags": {
+   "category": "career_employee"
+  },
+  "summary": "Feature on whether startup incubators can replace B-schools; it argues the evidence points to different roles, not substitutes. Relevant to people weighing an MBA against building a startup.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "715f3db9939fca54": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "funding_round",
+  "flags": {
+   "category": "startups_funding"
+  },
+  "summary": "Soket AI raised $27 million in seed funding led by the IndiaAI Mission. Another large government-backed bet on Indian AI models.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "46cd4399011d14a2": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "78e226f439979500": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "6f41db15050f80fc": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "company_issue",
+  "flags": {
+   "category": "hardware_chips"
+  },
+  "summary": "Google passed Nvidia in market value after Nvidia delayed its SEC quarterly filing citing material weaknesses in internal controls, widening the crisis around CEO Jensen Huang.",
+  "follows": "c230a358e70e969b",
+  "background": "On 5 Dec 2026 Nvidia said its 10-Q would be delayed over material weaknesses in internal controls (labelled KNOW).",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "fd6f166fd5acabd6": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "company_issue",
+  "flags": {
+   "category": "hardware_chips"
+  },
+  "summary": "US Energy Secretary Chris Wright said Nvidia CEO Jensen Huang lost his security clearance and is unlikely to get it back, citing unresolved national security concerns.",
+  "follows": "c230a358e70e969b",
+  "background": "Huang faced congressional hearings this week and Nvidia delayed its 10-Q on 5 Dec 2026 (labelled KNOW).",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "95ab4f8248a60263": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "e27a9dd58e00713f": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "53087d9bf31b2b7d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "company_issue",
+  "flags": {
+   "category": "startups_funding"
+  },
+  "summary": "Pristyn Care's workforce is shrinking as it pulls out of smaller cities to focus on its own hospitals, co-founder Vaibhav Kapoor confirmed.",
+  "follows": "990afc2c07702e1d",
+  "background": "On 3 Dec 2026 Inc42 reported Pristyn Care's auditor quit over a proposed fee cut.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "e9e87c75b653ff12": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "88ca9b9cb01be8a1": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "6585c1fb420eb655": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "price_change",
+  "flags": {
+   "category": "company_results"
+  },
+  "summary": "Kia India will raise prices by up to 2% across its range from 1 January, citing commodity and supply-chain costs. Relevant to anyone planning a car purchase.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "5ae9a360fb737048": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "expert_view",
+  "flags": {
+   "category": "career_employee"
+  },
+  "summary": "KellyOCG CEO Chris Layden says only about 10% of job cuts are driven by AI. A counterpoint to AI-layoff headlines for salaried workers.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "6ba07573abd9c1a3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "1ea739b476595321": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "0a2b0e8eef5fabf6": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "2293357690967b47": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "6f568a8d65951655": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "97d91a7893581cdb": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "a64dd067570a4ad2": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "112a7e0b8e29555b": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "rate_decision",
+  "flags": {
+   "category": "banking"
+  },
+  "summary": "PNB raised its repo-linked lending rate (RLLR) to 8.85% from 8.35% after RBI's 50 bps repo hike to 6%, so floating-rate loans linked to it get costlier. Couldn't open the full article; based on the headline.",
+  "notes": "- Couldn't open the NDTV Profit article (site blocked for automated reading); based on headline and snippet.\n- Headline: PNB RLLR revised to 8.85% from 8.35% after the RBI decision; snippet confirms RBI raised the repo rate by 50 bps to 6%.\n- A web search found PNB had raised its RLLR to 8.35% from 8 Oct 2026 after the October 25 bps hike, which matches the 'from 8.35%' starting point.\n- Effective date of the new rate not confirmed.\n- First visible bank transmission of the 5 Dec hike; other banks likely to follow.",
+  "follows": "e6c38d021d39fcf3",
+  "background": "On 5 Dec 2026 the RBI MPC raised the repo rate by 50 bps to 6% (labelled MAKE that day), after a 25 bps hike on 7 Oct 2026.",
+  "actions": [
+   "Linked as follow-up of the 5 Dec RBI repo hike MAKE item",
+   "Used in video idea 2026-12-05-ck-repo-6pct-home-loan-three-choices"
+  ],
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "2125fb3a4b12da11": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "57834483266ae9ad": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "83b1d10be71d1786": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "76ea3314d59c0fcc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "66f386d4373a8c42": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "938cab111b8b6b85": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "ebace43f52980f4c": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "ef332803e988cda4": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "7dd9ff0c4d5052aa": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "0380839010813a40": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "232f819687199aa5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "fc6f8d4accd52766": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "9a0a78e778268d65": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "3f90e25dd0462c83": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "1e485cd8d16419c4": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "0835f072942f596d": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "3bc1ac28d5848af8": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "819c017b04f1a6f0": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "d35e0fee0d7e8d95": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "c93bbc01a2d85be5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "c62dddf226f2a1cb": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "7b7aba57b13695fb": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "779904d2b12c5414": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "market_event",
+  "flags": {
+   "category": "markets"
+  },
+  "summary": "Bitcoin fell below $50,000 for the first time in two years on fears AI could crack its encryption; Glassnode called it the largest capitulation day ever, with holders realising $4 billion in losses.",
+  "follows": "bf1c6b3967b24e68",
+  "background": "On 3 Dec 2026 Bitcoin plunged 13% on quantum-security worries (labelled KNOW).",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "e4c85953817b3d8f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "4d4cdfc7bfd485bc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "7eebc773e580d64c": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "beca050eded4b5f1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "8861ad8269e1d3da": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "ba87cb1192d2ffe1": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "big_player_statement",
+  "flags": {
+   "category": "hardware_chips"
+  },
+  "summary": "TSMC pledged another $100 billion of US investment as Trump broke ground on its Arizona expansion.",
+  "follows": "7da552ba4caf4cd4",
+  "background": "On 5 Dec 2026 we noted Trump would break ground on TSMC's Arizona expansion (labelled KNOW).",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "a0fecb5d9778d961": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "1df44058c0e17d34": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "4d42236fb90ae077": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "edfbf7d3ef4a7f41": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "0d10ff9e62462718": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "8a60e00e9ec79a20": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "43ed973666657748": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "bff54fd8efec66aa": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "47cc1bcec61dc5d2": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "327899a78b8534e7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "9ee02d454cb2ad3b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "f15264d6da3047e1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "official_launch",
+  "flags": {
+   "category": "tech_business"
+  },
+  "summary": "Amazon will buy 120 Blue Origin rocket launches for its upgraded internet satellites, a big capacity bet in the satellite-internet race with Starlink.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "6bdb622674f6fa0b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "05cce0174b4cf9bd": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "be7527534314499a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "1cae355dc7664024": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "bf1fa435c2ed3bf2": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "d42f78d2e34d6c07": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "98e1bce080f24d32": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "fcc3f0f2389bbb94": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "fb4c5af35d5aa1b2": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "8ea9e016624cfd74": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "89c621aa38192503": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "2da2c4937bb6865f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "c19e808f71148e14": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "aee8d5a693873c5b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "7d192369df4ad386": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "3a6e82fed78ae33a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "d7115f885ca4d637": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "expert_view",
+  "flags": {
+   "category": "rbi_policy"
+  },
+  "summary": "An expert quoted in this report sees another 25 bps RBI hike possible, so 6% may not be the peak for the repo rate and EMIs. An opinion, not a decision.",
+  "follows": "e6c38d021d39fcf3",
+  "background": "On 5 Dec 2026 the RBI MPC raised the repo rate by 50 bps to 6% (labelled MAKE that day), after a 25 bps hike on 7 Oct 2026.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "a31ea44e43bf0bae": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "da917b8b6a6fb635": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "regulation",
+  "flags": {
+   "category": "regulation"
+  },
+  "summary": "SEBI shared details of its revised market framework covering the closing auction session (CAS), F&O trading hours and expiry-day settlement, with start dates.",
+  "follows": "b0698b2316c237bf",
+  "background": "Zerodha explained the new CAS rules from 7 Dec 2026 (labelled MAKE on 5 Dec).",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "97fa3599a6b3de66": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "212c33b05f1b8fff": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "7ff45917b3042e24": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "f8a3bb27cd052501": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "8c6ecb14470b366b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "a2e8535aad4105d0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "c8922f01e2f5bbd8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "883221f2eb4b4120": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "26bacb93d46583c2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "f7486105fc4fd29a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "573b268c0ca7b112": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "100e54ce0eb6ceb2": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "7b17262998b6b483": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "7904859952fc1968": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "a27cdc73e58cc724": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "437970aafd91c0d1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "geopolitics",
+  "flags": {
+   "category": "world_geopolitics"
+  },
+  "summary": "Ukraine launched more than 1,000 drones at Russia and hit an oil terminal in St. Petersburg. Adds to supply worries in oil markets.",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "e231ec97ca02aafd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "b2b18c1cea9c981c": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "b7e0cb38a19969d7": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "60d0a34b58b1d071": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "a2c08b664865e1fe": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "03f3c27df35e345f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "b9b2a38f059540c5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "fa718526ed8ae6ea": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "08ec59136a2fabdb": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "1de1f8386600fd2b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "784b200edebd2363": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "8aae8d88a4cc26e6": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
+ },
+ "411ab6fa43bb91a7": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T09:56:02Z"
  }
 }
