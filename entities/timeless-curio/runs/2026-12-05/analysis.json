@@ -1,0 +1,1194 @@
+{
+ "d2c2008ffd287515": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "NASA Artemis III astronauts Randy Bresnick and others inspected the Orion spacecraft ahead of upcoming lunar preparations.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "8672a89115b0cf94": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "a2a38cc300e81a42": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Amateur radio volunteers helped NASA track Artemis II signals around the Moon, validating civilian tracking networks for future missions.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "080c17d137610c4c": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "aa6e096393f0debc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "abab5a3de95b2a9c": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Firefly Aerospace's Blue Ghost lunar lander passed critical design review ahead of its planned 2029 lunar mission.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "4beccb0b03871cfb": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "4c71e00180a1eedf": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Former NASA contractor pleaded guilty after stealing a NASA VIPER moon rover wheel and listing it for sale on Facebook.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "1846ebca4a0715a4": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "82d573eb6b0db156": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "f11d02d5e5e8b94c": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Annual Geminid meteor shower runs December 4–20, 2026, bringing peak shooting-star visibility from Earth's sky.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "0fe66e7e39cbaed5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "cb3c411b9ef39311": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "discovery",
+  "flags": {
+   "category": "physics"
+  },
+  "summary": "CERN LHC ATLAS physicists reported first experimental 3.5-sigma hints of QCD instantons—quantum tunneling events predicted 50 years ago.",
+  "notes": "- First experimental evidence (3.5-sigma excess) reported by LHC physicists for quantum chromodynamics (QCD) instantons.\n- Predicted ~50 years ago as rare subatomic tunneling events where strong-force fields rearrange quarks.\n- Needs 5-sigma threshold in future runs to count as an official discovery.",
+  "actions": [
+   "Deep-read LiveScience summary for LHC ATLAS instanton signal significance."
+  ],
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "8bd699b3a3a4c855": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "663f5ab91ec42b76": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "ANYTIME",
+  "evergreen": 5,
+  "reason": "discovery",
+  "flags": {
+   "category": "evolution"
+  },
+  "summary": "Researchers found eagles in Chad hunting adult baboons far above the 13 kg limit, suggesting aerial predators shaped early humans. Hook: 'Giant eagles may have hunted human-sized primates—and forced our ancestors to band together.'",
+  "notes": "- Published in American Journal of Biological Anthropology (Dec 3, 2026 release by University of St Andrews, Dartmouth, Max Planck, African Parks).\n- Field study in Chad's Ennedi Plateau overturned the 13 kg (29 lb) upper weight assumption for raptor predation on primates over the past 2.5M years.\n- Adult baboons match the body size of small hominins like Australopithecus, supporting the hypothesis that sky-watcher vigilance drove social cooperation and vocal alarm systems.",
+  "actions": [
+   "Deep-read ScienceDaily/St Andrews release; verified journal, 13 kg threshold, and Ennedi Plateau site."
+  ],
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "13d6c9fa3543d998": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "dc886d0e7041440f": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "animals"
+  },
+  "summary": "Two female gorillas repeatedly cooperated to form a living ladder to climb over an electric enclosure fence.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "edc0dce70024f6f8": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Estonian Research Council 1.1M-person DNA study identified 1,000+ personality variants, but environment still dominates traits.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "9f78082dcb6af232": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Explainer on evolutionary bitter-taste receptors and why active pharmaceutical compounds often trigger strong bitterness.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "f0de6b367c74a800": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Archival X-ray study suggests supermassive black holes are not single-handedly starving galactic cores of star-forming gas.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "8c9e558a84a367ca": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "a990cb408503b17c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "ec0d5490edf04350": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "3fc34a6797806acb": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "ef4f39829493cfc8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "physics"
+  },
+  "summary": "Griffith University researchers demonstrated a midpoint optical amplifier method to extend quantum communication distance.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "4b0da4ff131bacc9": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "07f15dca6925d596": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "85600f59b827322f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "discovery",
+  "flags": {
+   "category": "earth_nature"
+  },
+  "summary": "Study links Australia's largest rare-earth deposit formation to ancient continental rifting and breakup chemistry.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "b89e104cf398e586": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "animals"
+  },
+  "summary": "Nearly 13-acre Wallis Annenberg Wildlife Crossing opened over US highway near LA to reconnect isolated mountain lion populations.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "fce5de87cae18cda": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "Victorian Christmas cards in 19th-century Britain strangely depicted dead birds, killer insects, and eerie winter scenes.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "6bf5fbe7d3e719da": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "569d58335374c113": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "scenario_trend",
+  "flags": {
+   "category": "space"
+  },
+  "follows": "defb8f197e5a49c7",
+  "background": "On Dec 2, Nvidia announced its Starmind computing platform to power orbital AI satellites for SpaceX.",
+  "summary": "FCC approved SpaceX's plan to launch up to 1 million 'Starmind' satellites for orbital AI data centers—58x all current active spacecraft. Hook: 'SpaceX just got permission for 1 million AI satellites—here are 3 ways orbit could change forever.'",
+  "notes": "- FCC greenlit SpaceX's 1-million-satellite 'Starmind' orbital data-center megaconstellation proposal on Nov 25 (reported Dec 4 by Smithsonian/SciAm).\n- Baseline comparison: ~17,000 active spacecraft orbit Earth today (~two-thirds Starlink); 1M represents a ~58x jump.\n- Three scenarios (Where the World Is Heading angle): 1) Solar-powered orbital compute cuts terrestrial power stress; 2) Kessler syndrome traffic jams cripple GPS/comms; 3) Re-entry alumina aerosol buildup alters upper-atmosphere chemistry & blinds astronomy.",
+  "actions": [
+   "Deep-read Smithsonian coverage; linked follow-up to Dec 2 Nvidia Starmind item defb8f197e5a49c7."
+  ],
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "25a5fd28cfdf08e3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "ed1f94720d7e73c4": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "7d338ed0f8b9735a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "official_launch",
+  "flags": {
+   "category": "inventions"
+  },
+  "summary": "Autonomous robot dogs and drones won DARPA's disaster triage challenge by spotting casualties and vital signs remotely.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "f50099c89442ffe8": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "9cf3eaab3eace19b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "7ec82a83096bfe5b": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "7905dc632847e9b4": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "New microbiome sequencing research found each person's gut bacterial profile is distinct enough to act as a biological ID.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "bc5396e2a8c8b783": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "6a2108cd1cf5f692": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "series_fit",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "OpenAI published an AI-written matrix multiplication paper and accidentally left an even bigger computer science breakthrough buried unnoticed inside. Hook: 'An AI just solved a major computer science problem—and OpenAI didn't even realize it.'",
+  "notes": "- Reported Dec 4 by New Scientist (Or Zamir, Tel Aviv University).\n- OpenAI released an AI-generated paper optimizing matrix multiplication step counts; independent researchers reading the appendix noticed it contained a stronger result solving a harder theoretical problem.\n- Raises key future-world question: what happens when AI makes valid discoveries humans don't immediately recognize or verify?",
+  "actions": [
+   "Deep-read New Scientist report naming Or Zamir; flagged for Where the World Is Heading series."
+  ],
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "504450b00e5d275f": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "2bf3515e98dc0b1e": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "23d43d88c49ab141": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "energy_resources"
+  },
+  "summary": "Atmospheric modeling suggests hydrogen aircraft could eliminate planet-warming contrails alongside cutting CO2 aviation emissions.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "b7637b3c31a5e0d7": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Mouse study showed transferring blood plasma factors from exercised donors passed cognitive memory gains to sedentary mice.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "a74b1f3e426e4a5b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "36c0b09a6af34762": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "2026 cognitive-training and lifestyle studies showed measurable non-drug reductions in dementia progression risk.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "00160926c952857e": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "animals"
+  },
+  "summary": "Snow flies walk on subzero glaciers by self-amputating freezing limbs and using antifreeze chemistry before ice spreads.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "c5556942580cdb10": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "21f2624d410b94ac": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "b8f1cdb81bb818cf": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "ISRO operationalised India's NVS-03 navigation satellite on Dec 3, restoring NavIC PNT coverage after rubidium clock failures and NVS-02 orbit issues.",
+  "notes": "- Official Indian NavIC restoration milestone reported Dec 4 by The Hindu.\n- Follows earlier rubidium atomic clock failures on older IRNSS satellites and NVS-02 failing to reach intended geostationary orbit.\n- Key India-specific space infrastructure update restoring civilian/strategic positioning autonomy.",
+  "actions": [
+   "Deep-read The Hindu ISRO NVS-03 report; deduplicated duplicate copy 0c753a8a4cac4a31."
+  ],
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "78afa993e7ee4006": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "earth_nature"
+  },
+  "summary": "3.86-billion-year-old mineral grains in Bastar, Chhattisgarh reveal how India's earliest continental crust survived by re-melting.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "5befb9877d276a37": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "earth_nature"
+  },
+  "summary": "Overview of Rajasthan's Jhamarkotra 1.8-billion-year-old stromatolite fossil park and ancient Zawar zinc-smelting heritage.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "49a7ab1aeeb4ecae": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "discovery",
+  "flags": {
+   "category": "evolution"
+  },
+  "summary": "Singhbhum Craton chert rock in eastern India (Odisha/Jharkhand) yielded the oldest directly dated chemical biosignatures of microbial life at 3.5B years.",
+  "notes": "- Published in PNAS (Vol. 123, No. 34); authors include Trisrota Chaudhuri (GSI Kolkata) and Mark Harrison (UCLA).\n- Analyzed Bhitardari carbonaceous chert in the >4B-year-old Singhbhum Craton (Odisha/Jharkhand).\n- Authors note it is the oldest directly radiometrically dated rock carrying converging chemical biosignatures.",
+  "actions": [
+   "Deep-read The Hindu Sci-Tech piece for PNAS citation and exact Bhitardari Craton site."
+  ],
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "61227f1f0dcb4b7e": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "19011a50c4063189": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "a5d475477b237edf": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "0fbedf5f5ec5aca7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "inventions"
+  },
+  "summary": "Tantiusques in Massachusetts became the earliest indigenous and colonial North American graphite mine supplying modern pencils.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "c6ac7b3ca42b0181": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "4285273eacab85f7": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "anniversary",
+  "flags": {
+   "category": "wars_empires",
+   "anniversary_date": "2026-12-19"
+  },
+  "summary": "250th anniversary (Dec 19): Thomas Paine published The American Crisis ('These are the times that try men's souls') in 1776.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "3cd9b46de106499f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "58450bf2459fdf6a": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "22c63cb30533d94f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "2e7de821929d9b48": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "e4b2005929120b04": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "7b67dd69a4906603": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "37f147635657cdf2": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "data_report",
+  "flags": {
+   "category": "energy_resources"
+  },
+  "summary": "Visual Capitalist maps global countries holding the largest shares of renewable freshwater and arable cropland resources.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "2564f0a0875cc561": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "data_report",
+  "flags": {
+   "category": "energy_resources"
+  },
+  "summary": "Visual Capitalist ranks the world's largest strategic petroleum reserves ahead of Strait of Hormuz supply worries.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "b9ea645fa693f4ab": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "df32840a69b1ba64": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "Battle of the Bulge story: ringed by German troops, US Gen. McAuliffe replied 'Nuts!' to a two-hour surrender ultimatum.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "de369181db6f40af": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Astrophysicist Ethan Siegel explains why cosmic inflation preceded the hot Big Bang rather than happening afterward.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "cab1045ecd94a5dd": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "India/global search demand shows 2 new black hole queries ('why black hole has ring') alongside event-horizon what-ifs.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "f73232a21796ed4a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Steady search curiosity on universe expansion stopping, Big Bang origins, and dark energy scenarios.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "d9e7fc6df1409489": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "India/global search shows strong curiosity on 'what if ai bubble burst' plus 1 new query.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "7a6a2aae8fb46ba4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "energy_resources"
+  },
+  "summary": "Steady curiosity searches asking 'what if oil runs out' alongside everyday non-curiosity noise.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "3039fc934be5a753": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "Search curiosity tracks WW3 scenarios plus 1 new query on why World War I started.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "c8a1036c7429b9f9": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Mostly astrology completions in India ('mars atmakaraka') plus steady 'what if mars disappeared' science queries.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "01576f8222ff6833": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "Moon search queries combine 2 new astrology completions with evergreen 'what if moon disappears' physics curiosity.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "0dfbca1cb24fc5bb": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Steady searches on human body limits including core temperature extremes and 1 new query.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "414358dfd54283ea": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "Evergreen audience demand asking whether time travel to the past or future is physically possible.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "68d6e806ad86f4de": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "Steady searches asking what happens if aliens contact or visit Earth.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "6719eb519a196911": {
+  "label": "KNOW",
+  "importance": 1,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "India completions dominated by anime fan what-ifs rather than science/future topics today.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "8530dee020dafa1a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "1 new India search today ('what if repo rate increases') mixed with general Marvel/what-if queries.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "fd65f2191520a5c7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "physics"
+  },
+  "summary": "Perennial Indian student query 'why is the sky blue' remains high-volume evergreen search demand.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "25f0b0a22756694c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "what_if"
+  },
+  "summary": "1 new India query ('what happens if repo rate is increased') reflecting today's RBI news alongside science what-ifs.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "1ba28482c1ad603a": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "High relevance search demand around 'will ai replace software engineers' and global AI impact (1 new).",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "206ec3a9343d40e9": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "b9186a290b07d8a3": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "3edddb7f20dfc737": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "mission_event",
+  "flags": {
+   "category": "space"
+  },
+  "follows": "dd3e7d8a94b52765",
+  "background": "On Nov 24, ESA/JAXA's BepiColombo became only the second spacecraft mission ever to enter Mercury's orbit.",
+  "summary": "ESA/JAXA BepiColombo orbiters MPO and Mio will separate into independent Mercury science orbits on Dec 9–10 after 8 years joined.",
+  "notes": "- ESA official mission advisory: separation set for night of Dec 9–10, 2026, making BepiColombo the first dual-orbiter Mercury mission.\n- Continues directly from Nov 24 Mercury orbit insertion.",
+  "actions": [
+   "Verified ESA Dec 9-10 schedule; linked to Nov 24 BepiColombo orbit insertion dd3e7d8a94b52765."
+  ],
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "a108a99c69dbd3cd": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "bf7224f8a1436bde": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "81d95898d659d7ac": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "d7a22091b4f3eab5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "39bf0873f4a1c324": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "discovery",
+  "flags": {
+   "category": "animals"
+  },
+  "summary": "Researchers found wild blue sucker fish in Montana's Missouri River hatched in the 1800s—some well over 100 years old.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "f02000cdd36d095f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "47a3eb917636e12f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "UCSD study finds the brain tracks the exact wave shape of every breath in memory and emotion circuits.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "2d7257602ca05c0a": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "animals"
+  },
+  "summary": "The giant Wetapunga, one of Earth's heaviest insects once nearly extinct, is rebounding cleanly in New Zealand sanctuaries.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "0bb29892c8e3a77e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "6bcd38000bc9fb0d": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "official_launch",
+  "flags": {
+   "category": "inventions"
+  },
+  "summary": "University of Queensland remote-controlled cyborg beetles were chosen for live earthquake rubble rescue field trials.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "f83be2a5eca5480b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "7475668bbca18eab": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "myth_busting",
+  "flags": {
+   "category": "animals"
+  },
+  "summary": "400-million-year shark biology explainer debunks four persistent Hollywood myths about shark feeding and behavior.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "54408c2cb39c963a": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "ancient"
+  },
+  "summary": "3D laser scans inside Rome's Colosseum revealed pinhole clues suggesting a lost bronze inscription honored a disgraced emperor.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "85f2a5149553a728": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "c8b40355908b500b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "5d1d98d3c309009e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "cb447ecc8a4f97a6": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "17a6ecad49622d08": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "d7183a3228706776": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "discovery",
+  "flags": {
+   "category": "ancient"
+  },
+  "summary": "Wind-farm excavation in Germany uncovered unusual prehistoric burial remains hinting at an ancient violence mystery.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "1b47627c8b6fa966": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "anniversary",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "National Archives recovered the missing 9-word urgent Dec 7, 1941 Pearl Harbor telegram days before its 85th anniversary. Hook: 'For 85 years this 9-word WWII telegram vanished—Federal agents just got it back.'",
+  "notes": "- Recovered Dec 2026 ahead of the 85th anniversary (Dec 7, 1941 -> Dec 7, 2026), reported Dec 4 by Smithsonian.\n- Exact wording stamped URGENT, received in Washington DC at 3:38 PM: 'HOSTILITIES WITH JAPAN COMMENCED WITH AIR RAID ON PEARL.'\n- Previously held by a Maryland couple and consigned to Sloans & Kenyon ($25k-$50k estimate) before National Archives IG agents reclaimed it for display through Jan 5, 2027.",
+  "actions": [
+   "Deep-read Smithsonian report for exact 9-word quote, 3:38 PM timestamp, and recovery story."
+  ],
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "86bfb8b7728711e7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "discovery",
+  "flags": {
+   "category": "ancient"
+  },
+  "summary": "Excavations in Aphrodisias, Turkey—the Roman Empire's sculpture capital—unearthed a rare marble head statue.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "7ff957e643b416bd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "8b290d5ce792de71": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "inventions"
+  },
+  "summary": "History of Christian Schonbein's December 1846 discovery of explosive guncotton (nitrocellulose) and ozone.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "6c477a1cb908f549": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "0c753a8a4cac4a31": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "41268335a103ca2f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "3d38ce69e7e3d8cc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "65035f11206a5863": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "9a7fa3ab0a5dd1ea": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "9a873a61629ab9a8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "scenario_trend",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "WEF highlights El Salvador's national AI DoctorSV rollout as a real-world testbed for AI clinical triage at scale.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "52855a55ca9f119f": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "scenario_trend",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "WEF warns cutting entry-level jobs in favor of AI creates a senior-talent bottleneck 5–10 years down the road.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "e3b30c5ad42a3e3c": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "9f9baad5a9c0b451": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "4fecce774f98b806": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "d40718fcaf3cc4d8": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "0f80adfb2dd247f3": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "data_report",
+  "flags": {
+   "category": "earth_nature"
+  },
+  "summary": "Nature Communications satellite analysis finds Earth lost a net 177M hectares of natural forest from 2001 to 2020 (r/science).",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "4f3a5abe48f85f40": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "285266a6d5852fa9": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "future_world"
+  },
+  "summary": "Nature Health study: AI UNet detected all 13 confirmed kidney cancers across 3,999 non-contrast CT scans without missing one.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "3aa1fd8623cddf62": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "data_report",
+  "flags": {
+   "category": "space"
+  },
+  "summary": "National Academies (NASEM) report warns budget and staff cuts at NASA Goddard eroded space science and safety checks.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "d4e0c18aa3c05d4f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "09e023173800d65d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "06d31883af8539c7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "AskHistorians thread details how polycratic Nazi ministries never maintained a single unified cover story on deportations.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "1bf4ad1a7cfc9877": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "discovery",
+  "flags": {
+   "category": "ancient"
+  },
+  "summary": "~1,000 Cypriot terracotta votive statues (7th–5th century BCE) survived arranged in situ around an Ayia Irini altar.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "4704fe19256c7821": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "wars_empires"
+  },
+  "summary": "1935 Nazi propaganda attacked German rye-bread traditions during food-rationing shifts despite modern bakery pride.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "d869e43d979ef2e8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "discovery",
+  "flags": {
+   "category": "ancient"
+  },
+  "summary": "Pompeii House of the Faun 100 BCE cat-and-bird opus vermiculatum mosaic reveals Roman Hellenistic realism.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "ff0ec36d5bb5cff3": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "myth_busting",
+  "flags": {
+   "category": "mysteries"
+  },
+  "summary": "After Nikola Tesla gave a locked 'death ray' box as NYC hotel debt collateral, opening it after his death revealed an ordinary Wheatstone bridge.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "40b4f91356252627": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "inventions"
+  },
+  "summary": "Cameroon's Musgum people engineered tall mud-shell domes (tolek) using natural parabolic arches cooled without mortar.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "8cc55640b7fc4504": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "discovery",
+  "flags": {
+   "category": "earth_nature"
+  },
+  "summary": "Thought extinct for 2M years, fewer than 100 wild Wollemi pines were found hidden in an Australian gorge in 1994—kept secret to protect them.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "11e0c26bb64930ac": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "e5f0ff28faf95e49": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "29681e280017bde0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "new_study",
+  "flags": {
+   "category": "human_body"
+  },
+  "summary": "Zhejiang University 6-patient deep-brain stimulation trial claims steep depression relief, though tiny unblinded sample needs replication.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "cdd6b6dc00a1c999": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "scenario_trend",
+  "flags": {
+   "category": "energy_resources"
+  },
+  "summary": "Wood Mackenzie projects global solar output will double by 2032 and overtake coal in 2034 and gas in 2035 if storage scales.",
+  "notes": "- Source: Wood Mackenzie Energy Transition Outlook (via r/Futurology).\n- Key milestones: global solar doubles by 2032, overtakes coal generation in 2034, overtakes gas generation in 2035.\n- 3 Scenario pathways: 1) Grid+battery buildout keeps pace cleanly; 2) Grid/curtailment bottlenecks stall solar adoption leaving gas baseload; 3) AI data-center power surge accelerates nuclear+solar co-location.",
+  "actions": [
+   "Verified Wood Mackenzie Energy Transition Outlook 2034/2035 crossover milestones via search_web."
+  ],
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "48b7933a9b5763ad": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "physics"
+  },
+  "summary": "Physics explainer on Ostrogradsky instability: why higher-order time derivatives break energy stability, capping Nature at second-order laws.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "c087f2c4c4869a1f": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "data_report",
+  "flags": {
+   "category": "geopolitics_trends"
+  },
+  "summary": "Consultancy compares China's ~$158B 2024 hardware spend vs US RDT&E budget differences, a useful multipolar trend signal.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "9110b1690dfd3696": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "physics"
+  },
+  "summary": "r/askscience explainer clarifies c (~3e8 m/s) isn't 'slow'—it is the universe's fundamental causality speed limit.",
+  "analyzed_at": "2026-12-05T07:51:43Z"
+ },
+ "1c39d27bb8259837": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:57:26Z"
+ },
+ "f9f60736ff319f3b": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "scenario_trend",
+  "flags": {
+   "category": "geopolitics_trends"
+  },
+  "summary": "Japan plans a 2-year food tax cut (8% to 1%) from April 2027 costing ¥10T ($63B) despite >200% debt/GDP and 4% 40Y yields—funded partly by tripling tourist taxes.",
+  "notes": "- Economics Explained (T0RtxzsT9j8) transcript verified.\n- First consumption tax cut since 1989: ¥5T/yr (¥10T / ~$63B total) starting Apr 2027, snapping back to 8% in Apr 2029.\n- Debt >200% GDP, BOJ rate 1.25% (highest since 1995), 40Y JGB yield touched 4%; departure tax tripled ¥1,000->¥3,000 (~$19) & visa fees raised 5x.",
+  "actions": [
+   "Extracted full YouTube transcript for T0RtxzsT9j8."
+  ],
+  "analyzed_at": "2026-12-05T07:57:26Z"
+ },
+ "737a972c75b84af1": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Veritasium uses Tiger's eye gemstone hiding toxic crocidolite asbestos fibers as a sharp visual hook; we can frame dangerous everyday minerals for India. (No transcript available; based on the description.)",
+  "notes": "- Competitor Veritasium Short (43k views) hooks viewers on hidden mineral hazards inside decorative stone.\n- (No transcript available; based on the description.)",
+  "analyzed_at": "2026-12-05T07:57:26Z"
+ },
+ "91a713cc437d2b6f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:57:26Z"
+ },
+ "1f3931457264d104": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:57:26Z"
+ },
+ "e998e54cc5156559": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Infographics Show drew 158k views unpacking how Adobe trapped users in perpetual SaaS fees—strong 'how companies lock you in' consumer history angle. (No transcript available; based on the description.)",
+  "notes": "- Infographics Show hit 158,658 views breaking down the shift from owned software to dark-pattern subscription lock-in.\n- (No transcript available; based on the description.)",
+  "analyzed_at": "2026-12-05T07:57:26Z"
+ }
+}

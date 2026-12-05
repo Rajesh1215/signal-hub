@@ -785,5 +785,398 @@
   "summary": "Astral's Rust Python type checker 'ty' reaches v1.0 for production, powering OpenAI's codebase with a median 24x speedup and 73% peak RAM drop plus Django support.",
   "notes": "- Shared by Simon Willison Dec 1, 2026: Astral's 'ty' hits v1.0 production recommendation\n- Default and most widely deployed Python type checker across millions of lines at OpenAI\n- Delivered median 24x speedup and 73% reduction in peak memory usage\n- Built-in Django support via `django-types`",
   "analyzed_at": "2026-12-02T06:26:36Z"
+ },
+ "66aca14549473e7d": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "61fa6f3efcb062d9": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "4a8a5f9528095cf4": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "fb7ef7004d3c716c": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "045876008efe7b0b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "2bc5a688b60b01b0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Open multi-speaker Libra-TTS text-to-speech weights trend on Hugging Face.",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "7bc28fac7b2f0a79": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "7d10dabdc72d64ac": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "bc9afd34760ba7ed": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Live e-commerce test of Meta Muse autonomous shopping assistant failed 11 times against anti-bot checkout walls.",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "ec07d846ac72770e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "ac5d3a1c923e84dc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "15a33157938d6b59": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "4c08a9d91a464670": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Baidu open-sourced an image-to-vector converter built on DeepSeek-OCR—turning raster diagrams into editable SVGs.",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "19b6fa3672e636ba": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "21c1d82bcc8c21ef": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "8942a3a8986fb2b9": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Looped DeepSeek 4.1 compresses 552B-class reasoning into Mac-friendly weight-sharing execution—test vs standard quants.",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "dc544cd36ca64234": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Track of open-weight model lifecycles as Moonshot retires legacy Kimi K2 endpoints later in December.",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "cbe872f6958b7e21": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "8b992d291d15cc66": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "best_practice",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "2026 local image-gen buyer guide compares ComfyUI-ready Flux/open weights across Mac M-series and Windows GPUs.",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "30e400593d3cfea5": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "bf2662ff4beb2ba5": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "price_change",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Cost comparison stacks Nvidia Nemotron 4 vs Alibaba Qwen 4 Max API pricing for production workloads.",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "c9c9ba6bbe837b7f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "ad007d4e764451d1": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "c9ba13d241f54107": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "710cd2bd3638a956": {
+  "label": "SKIP",
+  "reason": "rumor",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "3f799f90179fb992": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "be2e371336e3fffb": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "341bf826a476f1e3": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "1711eed8c3165385": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "268875f3a53f90b3": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "db84302083bcc0e4": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "e0964a3d8956289a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "e41e111cb7de0250": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "df29cbf6bc8e0fff": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "63750e70ed3a4b20": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "7361372b48867ab0": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "5ac9af3b07e9fdf7": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Prior Labs released TabPFN-4 foundation model handling 10 million tabular rows in one forward pass (open weights coming 2027).",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "af8f89b0f000d176": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Google DeepMind released Apache 2.0 CellGemma (built on Gemma 4 E4B/12B) for open cellular drug-response modeling.",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "c3bd652de573d899": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "follows": "c5766c9ea7939e5a",
+  "background": "Amazon launched open-weight Ergo (1.1T / 55B active MoE) for coding workflows on Dec 2.",
+  "summary": "MarkTechPost breaks down Amazon Ergo 1.1T (55B active) agentic coding benchmarks and open weights availability.",
+  "actions": [
+   "Linked MarkTechPost Amazon Ergo spec breakdown to Dec 2 launch c5766c9ea7939e5a."
+  ],
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "63f509d6a2244a81": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "499bee156ee400d4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "c5bdc9b16d057657": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Phanera open-sources synthetic browser-agent user personas that run automated UI usability audits on web apps.",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "a4061a5f8586e1bc": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "4f2d30e976cb493b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "597e65338fbae427": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "e496ca191907d94d": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "e9975380af425d6b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "eaed7eecefd35734": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "bd1e7abf97ccc30d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "3a2c8f6a78c3e105": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Survey examines replacing classical 3D triangle rasterization with interactive neural video diffusion renderers.",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "b5bbffe438d5613e": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "SOON",
+  "evergreen": 5,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Freehand paper shows frontier models outperform bloated agent harnesses when stripped down to 1 bash tool, a ~200-word prompt, self-edited memory, and a cost meter. Hook: 'You don't need 40 tools in your AI agent—this new paper proves 1 bash tool wins.'",
+  "notes": "- Hugging Face daily paper 'Freehand: The Bitter Lesson Comes to Agent Harnesses'.\n- Strips out long behavioral prompts, fixed timeouts, and rigid compaction thresholds—giving frontier models self-editable history and direct bash control.\n- Huge builder lesson matching active user focus on agent engineering patterns.",
+  "actions": [
+   "Deep-read Freehand HF paper page; tagged as evergreen agent architecture MAKE SOON."
+  ],
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "6bfeac24dd52d913": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "EnvOpt introduces closed-loop synthetic environment tuning to boost recursive agent post-training without human labels.",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "2ee89f293e2af0cf": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "512f109b47c6cb83": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "7d271cfe71e17cd3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "ead414ddcd655454": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "50e0b88f7ac41aa7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "c93b3281f1802c82": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "c6332bd88809411e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Vercel Security Review adds automated deep multi-file vulnerability scans before deploying full-stack projects.",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "23002ee9a41a3923": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-05T07:55:28Z"
+ },
+ "9345145a22506977": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Krish Naik outlines 5 career-resilient engineering skills (system design, cloud, evals, security, domain depth) in the AI coding era. (No transcript available; based on the description.)",
+  "notes": "- Competitor Krish Naik video targeting Indian devs concerned about AI job displacement.\n- (No transcript available; based on the description.)",
+  "analyzed_at": "2026-12-05T07:57:48Z"
  }
 }
