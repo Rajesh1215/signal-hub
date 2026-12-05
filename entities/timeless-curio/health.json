@@ -3,11 +3,6 @@
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 10,
-    "new": 2
-   },
-   {
     "at": "2026-11-05T07:54:40Z",
     "found": 10,
     "new": 2
@@ -426,14 +421,19 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 10,
     "new": 5
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 10,
+    "new": 2
    }
   ],
   "state": {
-   "etag": "W/\"a188e068a512c2f81b598137ca20d894\"",
-   "last_modified": "Fri, 04 Dec 2026 20:09:29 GMT"
+   "etag": "W/\"adb2cf034169c3ae5738cf4b36c83b05\"",
+   "last_modified": "Sat, 05 Dec 2026 05:40:07 GMT"
   },
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "esa-science": {
   "consecutive_errors": 0,
@@ -842,21 +842,21 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "space-com": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 50,
-    "new": 6
-   },
-   {
     "at": "2026-11-05T07:54:40Z",
     "found": 50,
     "new": 0
@@ -1275,21 +1275,21 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 50,
     "new": 6
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 50,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "livescience": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 50,
-    "new": 3
-   },
-   {
     "at": "2026-11-05T07:54:40Z",
     "found": 50,
     "new": 0
@@ -1708,21 +1708,21 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 50,
     "new": 3
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 50,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "sciencedaily": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 0,
-    "new": 0
-   },
-   {
     "at": "2026-11-05T07:54:40Z",
     "found": 0,
     "new": 0
@@ -2141,23 +2141,23 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 60,
     "new": 4
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 60,
+    "new": 5
    }
   ],
   "state": {
-   "last_modified": "Fri, 04 Dec 2026 07:36:33 GMT"
+   "last_modified": "Fri, 04 Dec 2026 23:21:01 GMT"
   },
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "phys-org": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 30,
-    "new": 10
-   },
-   {
     "at": "2026-11-05T07:54:40Z",
     "found": 30,
     "new": 10
@@ -2574,23 +2574,23 @@
    },
    {
     "at": "2026-12-04T20:10:55Z",
+    "found": 30,
+    "new": 10
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
     "found": 30,
     "new": 10
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "smithsonian": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 10,
-    "new": 3
-   },
-   {
     "at": "2026-11-05T07:54:40Z",
     "found": 10,
     "new": 0
@@ -3009,23 +3009,23 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 10,
     "new": 6
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 10,
+    "new": 3
    }
   ],
   "state": {
-   "last_modified": "Fri, 04 Dec 2026 20:10:58 GMT"
+   "last_modified": "Sat, 05 Dec 2026 07:11:56 GMT"
   },
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "ars-science": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 20,
-    "new": 1
-   },
-   {
     "at": "2026-11-05T07:54:40Z",
     "found": 20,
     "new": 0
@@ -3444,23 +3444,23 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 20,
     "new": 3
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 20,
+    "new": 0
    }
   ],
   "state": {
-   "etag": "\"09a1736839074ccfd73809afa2b20b64\"",
-   "last_modified": "Fri, 04 Dec 2026 19:59:32 GMT"
+   "etag": "\"40eeb32a36f069a6480085c169d4260a\"",
+   "last_modified": "Fri, 04 Dec 2026 22:53:15 GMT"
   },
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "new-scientist": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 10,
-    "new": 2
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 10,
@@ -3880,23 +3880,23 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 10,
     "new": 10
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 10,
+    "new": 0
    }
   ],
   "state": {
    "etag": "W/\"cf100ec47aa7dcdbc1cd4ae7d548ff51\"",
    "last_modified": "Fri, 04 Dec 2026 18:31:09 GMT"
   },
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "quanta": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 5,
-    "new": 0
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 0,
@@ -4316,14 +4316,19 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 5,
     "new": 1
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 5,
+    "new": 0
    }
   ],
   "state": {
-   "etag": "\"10893e81c4cc353ba8a29966e5020678-gzip\"",
-   "last_modified": "Fri, 04 Dec 2026 15:17:44 GMT"
+   "etag": "\"c79d228f96a7bbfe20d0d6ba355d24d6-gzip\"",
+   "last_modified": "Fri, 04 Dec 2026 20:23:02 GMT"
   },
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "bbc-science": {
   "consecutive_errors": 0,
@@ -4622,11 +4627,6 @@
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 60,
-    "new": 3
-   },
-   {
     "at": "2026-11-05T07:54:40Z",
     "found": 60,
     "new": 0
@@ -5045,22 +5045,22 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 60,
     "new": 8
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 60,
+    "new": 4
    }
   ],
   "state": {
-   "last_modified": "Fri, 04 Dec 2026 13:56:28 GMT"
+   "last_modified": "Sat, 05 Dec 2026 07:10:50 GMT"
   },
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "atlas-obscura": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 27,
-    "new": 1
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 27,
@@ -5480,22 +5480,22 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 27,
     "new": 2
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 27,
+    "new": 1
    }
   ],
   "state": {
-   "etag": "W/\"ec1b5d031271368f545516c6b6f11d54\""
+   "etag": "W/\"2155d0ec7897b4e220ff34d109df373d\""
   },
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "on-this-day": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 3,
-    "new": 0
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 3,
@@ -5915,11 +5915,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 3,
     "new": 2
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 3,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "r-space": {
   "consecutive_errors": 0,
@@ -6260,11 +6265,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "yt-history-matters": {
   "consecutive_errors": 0,
@@ -6593,11 +6603,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "comp-kurz-yt": {
   "consecutive_errors": 0,
@@ -6941,11 +6956,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "comp-veritasium-yt": {
   "consecutive_errors": 0,
@@ -7289,11 +7309,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "comp-oversimplified-yt": {
   "consecutive_errors": 0,
@@ -7622,11 +7647,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "comp-rll-yt": {
   "consecutive_errors": 0,
@@ -7955,11 +7985,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "comp-vsauce-yt": {
   "consecutive_errors": 0,
@@ -8293,20 +8328,20 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "owid": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 10,
@@ -8726,20 +8761,22 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 0,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 10,
+    "new": 0
    }
   ],
-  "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "state": {
+   "etag": "W/\"99201571ac2fa83ef421b36437ac7268\""
+  },
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "gn-iea": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 15,
-    "new": 1
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 15,
@@ -9149,20 +9186,20 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 10,
     "new": 1
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 13,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "gn-imf-blog": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 0,
@@ -9572,20 +9609,20 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 2,
     "new": 1
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 2,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "gn-wef-stories": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 32,
-    "new": 3
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 35,
@@ -9995,20 +10032,20 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 16,
     "new": 3
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 17,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "gn-visual-capitalist": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 41,
-    "new": 3
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 43,
@@ -10418,20 +10455,20 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 42,
     "new": 3
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 100,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "noema": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 0,
@@ -10851,23 +10888,23 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 10,
     "new": 1
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 10,
+    "new": 0
    }
   ],
   "state": {
-   "etag": "W/\"18549dc60552615c13a7b229a0050916\"",
-   "last_modified": "Fri, 04 Dec 2026 16:54:19 GMT"
+   "etag": "W/\"98dcf7d54f8519eb13b9039e2531976d\"",
+   "last_modified": "Sat, 05 Dec 2026 00:00:18 GMT"
   },
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "big-think-tc": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 10,
-    "new": 0
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 10,
@@ -11287,23 +11324,23 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 10,
     "new": 2
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 10,
+    "new": 0
    }
   ],
   "state": {
-   "etag": "W/\"072aea4c2ae277560d058eb9e447bf35\"",
-   "last_modified": "Fri, 04 Dec 2026 20:08:35 GMT"
+   "etag": "W/\"0e1c947b9f05b3652c4d57a3ac405b90\"",
+   "last_modified": "Fri, 04 Dec 2026 23:16:40 GMT"
   },
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "xkcd-what-if": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 0,
@@ -11723,14 +11760,19 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 0,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 0,
+    "new": 0
    }
   ],
   "state": {
    "etag": "W/\"0-a2b6\""
   },
-  "last_ok": "2026-12-04T20:10:55Z",
+  "last_ok": "2026-12-05T07:21:53Z",
   "baselined": true,
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "yt-wendover": {
   "consecutive_errors": 0,
@@ -12064,11 +12106,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "yt-real-engineering": {
   "consecutive_errors": 0,
@@ -12397,11 +12444,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "yt-caspian-report": {
   "consecutive_errors": 0,
@@ -12735,11 +12787,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "yt-economics-explained": {
   "consecutive_errors": 0,
@@ -13073,11 +13130,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "comp-johnny-harris-yt": {
   "consecutive_errors": 0,
@@ -13406,11 +13468,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "comp-polymatter-yt": {
   "consecutive_errors": 0,
@@ -13734,11 +13801,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "comp-mark-rober-yt": {
   "consecutive_errors": 0,
@@ -14067,11 +14139,16 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "comp-infographics-show-yt": {
   "consecutive_errors": 0,
@@ -14395,20 +14472,20 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 15,
+    "new": 2
    }
   ],
   "state": {},
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  },
  "search-demand-curiosity": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-05T03:33:54Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-05T07:54:40Z",
     "found": 0,
@@ -14828,6 +14905,11 @@
     "at": "2026-12-04T20:10:55Z",
     "found": 20,
     "new": 15
+   },
+   {
+    "at": "2026-12-05T07:21:53Z",
+    "found": 0,
+    "new": 0
    }
   ],
   "state": {
@@ -17200,7 +17282,7 @@
    "last_run": "2026-12-04T20:12:04Z",
    "v": 3
   },
-  "last_ok": "2026-12-04T20:10:55Z",
-  "last_run": "2026-12-04T20:10:55Z"
+  "last_ok": "2026-12-05T07:21:53Z",
+  "last_run": "2026-12-05T07:21:53Z"
  }
 }
