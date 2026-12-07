@@ -12,3 +12,4 @@ Websites and accounts noticed during daily runs (news mentioned in videos, citat
 | 2026-12-02 | code-quantumn | Requesty Engineering Blog (`requesty.ai/blog`) & Astral/Mistral deep-dive tech posts | HN AI (`3b1285f3d99abab8`) / Mistral (`2b6fb3885c06d51d`) |
 | 2026-12-05 | code-quantumn | Google DeepMind Science / WeatherNext (`deepmind.google/science/`), `google-gemini/demolab`, `n8n` Nod GitHub (`github.com/n8n-io`) | Two Minute Papers (`405e95016825233e`), Paul J Lipsky (`1d2ee1f4b8c64697`), NetworkChuck (`70314558bef3ba4c`) |
 | 2026-12-05 | capital-kinetics | Financial Express Banking/Money (`financialexpress.com/money/`), Saur Energy (`saurenergy.com`), BSE Corporate Filings | Day Trader Telugu (`2319eb16bb297ba5`, `Nyzm_vwnIqM`, `c92bb42c50c8c15e`) |
+| 2026-12-07 | code-quantumn | Docker Sandboxes (`docker/sbx-kits-community` GitHub releases) | NetworkChuck video (`lOqIh3iZy6U`) |

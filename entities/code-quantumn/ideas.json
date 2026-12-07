@@ -1,6 +1,101 @@
 [
  {
   "status": "new",
+  "created_at": "2026-12-07T03:18:35Z",
+  "history": [],
+  "id": "2026-12-07-cq-openai-anthropic-cryptography-pqc-update",
+  "title": "OpenAI & Anthropic Issue Joint Cryptography Warning—Bitcoin Halves to $41K, and What NIST PQC Means for Devs",
+  "type": "evergreen",
+  "timing": "NOW",
+  "follows_idea": "2026-12-01-cq-post-quantum-encryption-galactic-algorithm",
+  "follow_up": "part 2",
+  "background": "On Dec 1, leaked AI-cryptography rumors triggered debate over galactic algorithms and post-quantum readiness.",
+  "angle": "OpenAI and Anthropic just confirmed their unreleased models found real math weaknesses in legacy internet crypto—while stressing NIST post-quantum standards remain safe.",
+  "outline": [
+   "What actually happened: OpenAI + Anthropic joint disclosure vs Martin Shkreli's denied P=BQP rumor.",
+   "Why Bitcoin plunged 50% below $41K and $1.2B moved out of dormant wallets.",
+   "What developers actually need to audit right now: TLS hybrid ML-KEM key exchange and how to test scanners.",
+   "Why hype ('AI melted RSA tomorrow') misses the real engineering migration timeline."
+  ],
+  "items": [
+   "205adfd744c8dc93",
+   "46b871e871f32854",
+   "b6e9aca7c05842df",
+   "4a2204b82836e41f"
+  ],
+  "updated_at": "2026-12-07T03:18:35Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-07T03:18:35Z",
+  "history": [],
+  "id": "2026-12-07-cq-local-ai-every-budget-qwen4-strata",
+  "title": "The Complete Local AI Hardware Guide ($0 to $22K): Qwen4 GSQ-RCO on 12GB VRAM, Strata & omlx",
+  "type": "evergreen",
+  "timing": "ANYTIME",
+  "follows_idea": "2026-12-05-cq-run-qwen4-35b-a3b-locally-ollama",
+  "follow_up": "part 2",
+  "background": "On Dec 5, we covered running Alibaba's new Qwen4-35B-A3B locally on Ollama.",
+  "angle": "With RTX 5090s hitting €7,500, ISTA-DASLab's GSQ-RCO quants, Strata, and omlx let you run Qwen4-35B-A3B on 12-16GB GPUs and Macs at full speed.",
+  "outline": [
+   "The 10-budget hardware breakdown ($0 laptop 8GB -> $500 used RTX 3060 -> Mac Studio M5 Ultra) with real tok/s numbers.",
+   "Why MoE changes everything: 35B Qwen4-A3B activates only 3B params (~160 tok/s vs 40 tok/s on 27B dense).",
+   "GSQ-RCO trick: keeping the 20.5B n-gram table in system RAM so active weights fit inside 11.9-15.1GB VRAM (99.1-99.6% retention).",
+   "Mac Apple Silicon bonus: `jundot/omlx` continuous batching + SSD KV-caching."
+  ],
+  "items": [
+   "03852d11e7cad5c4",
+   "3d597450925360f9",
+   "fbe00744f5eb489f",
+   "b4f080983e337c15"
+  ],
+  "updated_at": "2026-12-07T03:18:35Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-07T03:18:35Z",
+  "history": [],
+  "id": "2026-12-07-cq-series-learn-ai-fast-agent-verification-rule",
+  "title": "Why 70% of Your AI Coding Tokens Should Go to Verification (Learn AI as Fast as Possible)",
+  "type": "evergreen",
+  "timing": "ANYTIME",
+  "angle": "SpaceX Grokbot ships 11,000 PRs/month with a 0.5% revert rate—and Microsoft's Freehand paper beat bloated harnesses with a 200-word prompt and one bash tool.",
+  "outline": [
+   "The paradox: coding agents write 8x more code, yet teams only ship 30% faster because review/verification breaks.",
+   "Rule 1-2 from SpaceX Grokbot: 'Done means proven' + test like a real user (70% of daily tokens on verification).",
+   "Microsoft Freehand finding: stripping bloated tool schemas to 1 bash tool + editable history beat 1st-party harnesses by 5.1 pts at 49% lower cost.",
+   "Safety boundary for production: isolating agents in 1.3-second Docker Sandboxes (`sbx`) microVMs with token proxies & egress rules."
+  ],
+  "items": [
+   "f5577fbff501d5c9",
+   "6014163d5ee24e6f",
+   "d687effd463c4264",
+   "0285cf6c2fb258f3"
+  ],
+  "updated_at": "2026-12-07T03:18:35Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-07T03:18:35Z",
+  "history": [],
+  "id": "2026-12-07-cq-deepseek-open-weights-threshold",
+  "title": "DeepSeek Sets Its First Open-Weights Safety Gate: Is the Free Frontier Era Closing?",
+  "type": "months",
+  "timing": "NOW",
+  "angle": "DeepSeek just published a three-tier risk framework saying it may withhold future frontier weights if cyber/bio risks cross its threshold.",
+  "outline": [
+   "What DeepSeek's new risk-management policy actually says (3 capability levels, 4 risk areas).",
+   "The divergence: Qwen4-35B-A3B doubling down on Apache 2.0 vs DeepSeek preparing API-only gates for top tiers.",
+   "What this means for builders relying on self-hosted open weights."
+  ],
+  "items": [
+   "06d8c4f18c49aff1",
+   "00d3af3a6a63e83c"
+  ],
+  "updated_at": "2026-12-07T03:18:35Z"
+ },
+ {
+  "status": "new",
   "created_at": "2026-12-05T09:56:25Z",
   "history": [],
   "id": "2026-12-05-cq-ai-agents-run-real-businesses-mmm-bench",

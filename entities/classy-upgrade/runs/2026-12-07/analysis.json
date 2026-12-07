@@ -1,0 +1,316 @@
+{
+ "2c658f5c1c15716f": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "edcf95799b35fe7a": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "ANYTIME",
+  "evergreen": 5,
+  "reason": "new_study",
+  "flags": {
+   "category": "sleep_energy"
+  },
+  "summary": "McGill PNAS study (n=54, 30h awake): 20 min moderate-vigorous exercise matched a 90-min nap, boosting memory +22%. Hook: 'Why 20 minutes of movement rescues a sleepless brain.'",
+  "notes": "- Deep-read ScienceDaily / McGill University PNAS study:\n- Sample: 54 healthy young adults kept awake 30 hours in lab.\n- Groups: 20-min moderate-to-vigorous cycling vs 90-min nap vs no intervention.\n- Result: both 20-min exercise and 90-min nap improved memory test performance by ~22% vs control.\n- Practical framing for Indian students & professionals: actionable sleep-debt rescue protocol without wrecking nighttime sleep drive.",
+  "actions": [
+   "Deep-read ScienceDaily McGill PNAS study summary; tagged as MAKE ANYTIME for brain_science/sleep_energy."
+  ],
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "2fd7f03c060bd76e": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "personality_social"
+  },
+  "summary": "Psychology study finds social isolation takes a harsher mental toll on introverts often assumed to be fine alone.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "3d5b5723170be549": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "0d1522d040da52f2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "evergreen_idea",
+  "flags": {
+   "category": "mindset"
+  },
+  "summary": "Big Think explains how savoring and re-reading positive messages reactivates reward memory ('happy twice').",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "e2c7fcedee118243": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "new_study",
+  "flags": {
+   "category": "health_longevity"
+  },
+  "summary": "UC San Diego Cell Metabolism study shows centenarians share adaptive gut microbiome pathways preserving metabolic health.",
+  "notes": "- Deep-read UC San Diego Cell Metabolism (Nov 16, 2026) summary:\n- Reframes aging gut microbiome shifts as protective metabolic adaptations rather than pure decay.",
+  "actions": [
+   "Deep-read UC San Diego longevity gut-microbiome study."
+  ],
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "e571b212c0de2571": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "9f25644d5337e071": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "0d023065eb6d6785": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "afaa28450f842ddc": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "focus_productivity"
+  },
+  "summary": "Search demand on procrastination: how to stop laziness and start studying.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "189707eff37a4fa8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "motivation_discipline"
+  },
+  "summary": "Search demand on discipline: keeping discipline and focus in daily life/school.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "0ed654197305eec2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "motivation_discipline"
+  },
+  "summary": "Search demand on motivation: sustaining motivation with ADHD or low mood.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "672bc1c29d5a7f8e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "personality_social"
+  },
+  "summary": "Search demand on confidence: rebuilding self-confidence after setbacks.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "c9e8dd49467d0a35": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "emotional_control"
+  },
+  "summary": "Search demand on anger: immediate anger control and management techniques.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "7ff2443a1ef19d26": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "emotional_control"
+  },
+  "summary": "Search demand on overthinking: stopping anxiety and work overthinking.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "f8ab563b2f3db784": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "brain_science"
+  },
+  "summary": "Search demand on dopamine: breaking dopamine addiction and natural resets.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "1a7c83659b83234e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "focus_productivity"
+  },
+  "summary": "Search demand on focus: improving concentration and stopping distraction.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "446dddfe32362110": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "habits"
+  },
+  "summary": "Search demand on habits: atomic habits tips and building routines with ADHD.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "32f38539f4176ac7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "physique_fitness"
+  },
+  "summary": "Search demand on gym: improving gym performance and preventing cramps.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "2337e3f1431f310c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "skincare"
+  },
+  "summary": "Search demand on skincare: stopping product pilling and men's routines.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "e88b8ebf0f713c28": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "haircare"
+  },
+  "summary": "Search demand on hair fall: natural hair fall prevention queries.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "7dc52ac13649f279": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "style_impression"
+  },
+  "summary": "Search demand on how to dress: better everyday dressing tips.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "7a54ff2559b3e784": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "personality_social"
+  },
+  "summary": "Search demand on how to be confident: interview and speaking confidence.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "b645b3c2c7ed1182": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "emotional_control"
+  },
+  "summary": "Search demand on how to stop overthinking: post-setback rumination.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "43c811a07b0e90da": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "7d3ff9250cd419a9": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "9eea0c8936568e49": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "fee29f0968491875": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "fba42160009d0921": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "2312368be32d5b33": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "2af640f0cdbcb783": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "myth_busting",
+  "flags": {
+   "category": "brain_science"
+  },
+  "summary": "New research challenges blanket claims that social media drives teen depression and anxiety equally.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "c17dbdd94fbe2180": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "best_practice",
+  "flags": {
+   "category": "physique_fitness"
+  },
+  "summary": "Dr. Mike Israetel flags common ego-lifting mistakes in your 20s that create chronic joint wear by your 40s. (Based on title/description.)",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "cf6d9d95e9e774c7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "3a2154e0f000e7c3": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "81d795574862d159": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "best_practice",
+  "flags": {
+   "category": "fashion"
+  },
+  "summary": "r/malefashionadvice: why classic wool watch caps beat cheap baseball-strap docker hats for layered workwear.",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "aea9de2b10b33e80": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-07T02:22:32Z"
+ },
+ "29735015b63e6caf": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "best_practice",
+  "flags": {
+   "category": "physique_fitness"
+  },
+  "summary": "Jeff Nippard trained arms daily for 30 days (blinded ultrasound): +0.75 in relaxed, +4.7% muscle thickness (+8.3% triceps long head), +6 lbs with -0.6% body fat.",
+  "notes": "- Full transcript verified (UCUSDXJLTEM | 1.03M views):\n- Protocol: 1 biceps + 1 triceps move daily for 30 days; ramped 2 -> 3 -> 4 sets/day (28 sets/wk) in 5-10% caloric surplus.\n- Blinding: 2-wk baseline, henna marks, coded ultrasound scans, 2-wk post-maintenance to rule out swelling.\n- Results: Relaxed 13.92->14.67 in (+0.75 in), Flexed 15.15->15.78 in (+0.63 in), Ultrasound +4.7% total (+8.3% triceps long head, +3.3% biceps), body fat 11.9%->11.3%.\n- Only mild elbow irritation in final days; cites high-frequency training PubMed review.",
+  "actions": [
+   "Extracted Jeff Nippard 30-day arm experiment transcript & blinded ultrasound numbers."
+  ],
+  "analyzed_at": "2026-12-07T03:16:23Z"
+ }
+}

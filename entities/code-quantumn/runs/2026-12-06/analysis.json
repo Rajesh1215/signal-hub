@@ -1,0 +1,913 @@
+{
+ "205adfd744c8dc93": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "OpenAI & Anthropic issued a joint cryptography warning after unreleased models found math flaws in legacy internet encryption; NIST PQC unaffected. Hook: 'Why OpenAI and Anthropic just teamed up on an encryption warning.'",
+  "notes": "- Deep-read official OpenAI joint statement (openai.com/index/joint-statement-recent-advances-cryptography):\n- Both labs' unreleased models independently uncovered weaknesses in underlying math of some active internet cryptography.\n- Promptly disclosed to US government; both emphasize NIST post-quantum cryptography (PQC) standards are unaffected and urge accelerated migration.\n- Separate from hype: Bitcoin dropped <$41k on weekend fears, while Nathan Lambert/researchers urge precision on exact affected primitives.",
+  "actions": [
+   "Deep-read official OpenAI/Anthropic joint statement; tagged MAKE NOW imp=5 and paired with NIST PQC follow-up idea."
+  ],
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "a002ec8686909404": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "d78b87e28bdb4d32": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Black Forest Labs' slung/flung-8b trending on Hugging Face text-generation (184 upvotes).",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "35677cf624e091a0": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "5c087f55132b1524": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "6a647590d0152161": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Examines claims around Qe CPU inference engine running Qwen4-35B at 2x llama.cpp speed on 16GB laptops.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "a92ae348268dca1f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "ebcbe9e36d1c0963": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "450dd0c8879958fa": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "3779303f7176c3fc": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "69e9c41458fb7589": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "ca492f1c4d6e4a27": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "8da6c29b206b28ed": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "06d8c4f18c49aff1": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "policy_change",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "DeepSeek published its first open-weights safety threshold—may withhold future frontier models posing high-risk cyber capabilities.",
+  "notes": "- DeepSeek risk-management policy update:\n- Sets three-tier risk framework for future open-weight AI releases, signaling flagship models approaching frontier cyber/bio risks may stay API-only.\n- Major shift for the open-source AI ecosystem alongside Qwen4's Apache 2.0 release.",
+  "actions": [
+   "Consolidated 10+ DeepSeek policy re-reports; kept primary policy item imp=4."
+  ],
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "d2fd08824377eb80": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "ByteDance's Seed TTS 3.0 edged Qwen Audio 3.0 for #1 in a voice synthesis arena.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "51f4956b88971f17": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "fbe00744f5eb489f": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Alibaba open-sourced Qwen4-35B-A3B (3B active MoE, Apache 2.0, 1M context) running locally on consumer GPUs/laptops.",
+  "notes": "- Official Apache 2.0 release: 35B total parameters, only 3B active per token.\n- Supports up to 1M-token context and runs locally on 16-24GB memory (even smaller with GSQ-RCO 12-15GB quants).\n- Added to LMArena Agent Index and Code Arena: WebDev.",
+  "actions": [
+   "Consolidated Qwen4-35B-A3B launch coverage; paired with GSQ-RCO TEST item 3d597450925360f9 and omlx TEST."
+  ],
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "20e877b30a28d91f": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "0384923cc5341482": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "10cb33ed55ab950e": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Apple ML Research CoRe: jointly training unified contextual representations for image understanding and generation from scratch.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "8ea720a5ce6cdee2": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "5d38cc0cc47ea30a": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "1b7d6bf4b53c064e": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "543347862281128e": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "LMArena added Ernie 5.5 Flash Preview to Code Arena WebDev and Qwen4-35B-A3B to Agent & WebDev leaderboards.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "6c08b895a8889f5d": {
+  "label": "SKIP",
+  "reason": "opinion",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "098b6e070ea53360": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "00d4ddcf00fb44e0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "official_launch",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Eternal opened enterprise AI agent builder Ether to outside Indian organizations.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "e9537a92e58a4aa3": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "opinion",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "Sarvam AI proposes 'Universal Basic Intelligence' for every Indian to bridge regional-language AI access.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "dcbb65a205c89437": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "7a6c26a55137f125": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "99e057d1603a6c32": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "dd0964e27e67a8fa": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "22833c74d369ea48": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "e6565c5c706197e7": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "IndiaAI-backed Soket AI raised $27M seed and released open weights for its sovereign EKA-1 model.",
+  "notes": "- Indian sovereign AI milestone: $27M seed round paired with open-weight release of EKA-1.",
+  "actions": [
+   "Kept primary Soket AI $27M + EKA-1 open-weights item imp=4."
+  ],
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "5ab63d51270fb074": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "policy_change",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "YouTube is cutting off 'fully AI' music tracks from subscription payout pools without banning uploads.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "b2a318f0c0a0db84": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "5033e1cd7ef194d2": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Sakana AI & 4 universities introduce HilbNets, unifying GCNs, sheaf, and gauge networks via per-point function spaces.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "f8170815ad2a9b0d": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "c0b8017131a9b0b1": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "HN (170 pts): Mistral Vibe coding agent built specifically for large, multi-module repositories.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "2690cc9e983f26da": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "HN (86 pts): OpenAI released mcpfs, providing standardized MCP filesystem tools for agents.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "81050c3c65ec9be0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "33d191b813f3bb9a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "15d83b1998b9491c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "c0479bdb03a1dc86": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "HF paper explores adaptive small-large LLM routing where small models escalate only on hard reasoning steps.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "84454ae895c77f3f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "ad8d3f182e96c54c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "1a59489d6097b38b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "b6e9aca7c05842df": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "HF paper builds a ground-truth lab dataset testing whether TLS scanners accurately detect ML-KEM post-quantum key exchange.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "48508772d2330264": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Infisical/infisical (513★ today): open-source secrets, certificates, and AI agent access management platform.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "d1c83e458bc9b82c": {
+  "label": "TEST",
+  "importance": 4,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "unslothai/unsloth (175★ today): local UI to run and fine-tune Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4 & FLUX via GGUF/MLX.",
+  "notes": "- GitHub Trending: unslothai/unsloth (+175 stars/day) added local UI support for Qwen4, DeepSeek-V4.1, and Gemma 4.",
+  "actions": [
+   "Tagged unsloth local UI as TEST for beginner-friendly local AI tutorials."
+  ],
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "8115351819fd4c46": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "826b88e29788a078": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "VoltAgent/awesome-design-md (1,682★ today): curated DESIGN.md brand specs you drop into repos so coding agents match UI systems.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "a5dfd6f610b12c47": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "282708b337139175": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "129b4a1dcdcfbcd3": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Vercel added MiniMax M4 to its AI Gateway SDK.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "509d262288dde298": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "ByteByteGo EP235 compares Classic RAG, GraphRAG, and Agentic RAG architectural tradeoffs.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "078d78da5e60b181": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "4fbe6c1878851eb9": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "d7bfcb2775052f75": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "756617bf75136616": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "19b0dc0cb845c25e": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "45595b6bbdd36383": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Matthew Berman recaps the week's wildest AI stories (encryption warning, Qwen4, open-weights shifts; based on description).",
+  "notes": "- Competitor weekly news wrap (3.3k views) with Firecrawl sponsor integration.",
+  "actions": [
+   "Logged Matthew Berman weekly AI recap format."
+  ],
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "c706f23a08156b39": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "NetworkChuck demonstrates deepfaking himself in 20 minutes and why old spotting tricks fail (based on description).",
+  "notes": "- Competitor security-awareness hook (10.1k views): practical 20-min deepfake demo.",
+  "actions": [
+   "Logged NetworkChuck deepfake demo hook."
+  ],
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "681874fccb854104": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Simon Willison highlights the OpenAI-Anthropic joint warning urging NIST post-quantum cryptography migration.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "cf2e2edbd79c3133": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Search demand on ChatGPT (1 new: 'what is chatgpt roast'): free/Astra access & Claude comparisons.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "4af54a3eacd79998": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Search demand on Gemini: Jio/student free access and Gemini Notebook queries.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "33d5958a4cc9d58a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Search demand on Claude (2 new: 'what is claude skills and how to use it'): India student free access & Claude Code.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "92b6c40d8553d522": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Search demand on DeepSeek: 'deepseek harness' and V4 Pro free usage.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "dac061b1954b9627": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search demand on Copilot: Excel/Outlook/VS Code free Copilot usage.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "2724d823ba2c066d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search demand on Cursor AI: VS Code setup, student free plan, Cursor vs Claude Code.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "e3d1d07ac8caaf37": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Search demand on Perplexity: Airtel/student free Pro access.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "3f1a5116033f4ddd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Search demand on Grok: free video/image generation limits.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "f96cfcf6b3b2f10c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search demand on AI agent: how to use/build free AI agents and agentic AI.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "01f09be848d6316c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Search demand on vibe coding: VS Code vibe coding vs agentic coding.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "226201817a009ee0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search demand on Python: Python in VS Code/Excel and learning comparisons.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "776035e7ed2f23f2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Search demand on AI course: free Google AI courses and Hindi explainers.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "690b1bc684066019": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Search demand on full stack: FastAPI templates, Scrimba, Full Stack Open.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "443bc9288d0eb628": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Search demand on system design: free system design primers and courses.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "cd3c91ef6d277ba4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Search demand on Next.js: Next.js vs React vs Node.js.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "f7e6693d201cd31e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "OpenAI API Dec 4 changelog: Admin API keys can now read/update org service_tier and api_key settings.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "cf0c503abf496202": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "a2491b40365446fe": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "dc6cd1b6cf66576e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "d381a493d23f8fcc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "8b5cd8f35cd7da5a": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "32d74d35a88b6278": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "fcba3ca2ef806f5b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "389feaad582fc9fe": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "a3e5f61a465e1fcc": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "0d7547e608158169": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "model_release",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "MiniMax launched a domestic-chip-optimized model following DeepSeek's Huawei Ascend release.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "89fd19ab05e99905": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "c72ea8be1d30c2d8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Alibaba also released Qwen3.8-27B dense model with 1M context under Apache 2.0.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "abf30246ebb319b6": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "54e437c2f7baaed4": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "169133e45a73d9c3": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "GLM-5.4 vs Qwen 4 Max price-performance benchmark comparison.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "4dd49b3db8635b40": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "c27c33201d05efc7": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "7493ff56cac67272": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "funding_or_deal",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "Deep dive on Sarvam AI's compute, talent, and capital push to build India's frontier LLM.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "392be0de3aa1fb0f": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "c43c967d4d316256": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "c4ba9041c1847654": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "ff5c14f1afab08ee": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "fbf04e142b6c5c66": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "6b93761e0d8cfff1": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "62a2783b5ffc5c75": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Amazon released Apache 2.0 Chronos-3 (25M-1.5B) time-series foundation model with 32K context steered by plain text.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "f59c997b4929d329": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "1138a090028d41e7": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "f72c6da9b046141f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "bb2a4c8e8cd27627": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "9b6d0a012407665a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Product Hunt: PandaProbe agent observability/error-reduction tool.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "6f567d9dd26fb49d": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "best_practice",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "HN (290 pts): 'The bitter lesson for agent memory'—why simple file/retrieval architectures beat complex bespoke memory graphs.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "2a0f51604221b197": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "HN (173 pts): builder gave Claude control over a $100 programmable drone with natural-language instructions.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "ed60f01ba0d6c96f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "89654a1200c8289f": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "HF paper shows 89.6% of NAVSIMv1 driving test scenes lie within 4m of training data, inflating SOTA scores.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "c5374098095af7a5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "b89b0d8ccebeb029": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Simon Willison released Datasette Agent for conversational SQLite analysis (Datasette Advent Day 4).",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "e3289233a3582c85": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "datasette-llm 0.2a0 adds a `datasette llm` CLI subcommand.",
+  "analyzed_at": "2026-12-07T02:24:47Z"
+ },
+ "46b871e871f32854": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Wes Roth unpacks Martin Shkreli's P=BQP rumor, OpenAI's denial, Mark Chen's internal crypto memo, and Schneier's ECC P-256 alarm.",
+  "notes": "- Full transcript verified (uM1_BbokF6Y | 76k views, 9 chapters):\n- Covers Martin Shkreli's P=BQP claim + OpenAI denial; Mark Chen's alleged warning not to run crypto-breaking tests internally; Bruce Schneier's ECC P-256 warning; Satoshi's 5% BTC & YubiKey/BitLocker implications; Leopold Aschenbrenner Situational Awareness context.",
+  "actions": [
+   "Extracted Wes Roth transcript; cross-checked claims against OpenAI/Anthropic joint statement & Nathan Lambert critique."
+  ],
+  "analyzed_at": "2026-12-07T03:16:24Z"
+ },
+ "f5577fbff501d5c9": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Profiles SpaceX Grokbot (Lauren Tan): 3,000 PRs/mo personal, 11,000/mo team, 0.5% revert rate, and the 70%-token verification rule.",
+  "notes": "- Full transcript verified (M7DZS0WnrGA | 293k views):\n- 5 rules of building w/ AI: (1) Done = proven (2-3x quality); (2) Test like a real user (/verify, feature map); (3) Separate builder from judge (100-round test: builder lied 73 times, 2nd agent caught bugs); (4) One-way vs two-way doors (150k-email mistake); (5) Every correction -> deterministic test, not just CLAUDE.md.",
+  "actions": [
+   "Extracted SpaceX Grokbot 5-rules transcript; prime 'Learn AI as fast as possible' / agent engineering reference."
+  ],
+  "analyzed_at": "2026-12-07T03:16:24Z"
+ },
+ "0285cf6c2fb258f3": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "NetworkChuck demos Docker Sandboxes (`sbx`): 1.3-3s microVMs isolating Claude/Codex with fake token proxy and domain egress policies.",
+  "notes": "- Full transcript verified (lOqIh3iZy6U | 281k views | repo: github.com/docker/sbx-kits-community):\n- `sbx run claude .` boots isolated microVM kernel + Docker engine in 1.3-3s (vs 30-60s VM), safe for `--dangerously-skip-permissions`.\n- Injects dummy API token swapped by host proxy on egress; inspects/blocks domains via Open/Balanced/Locked policies (`sbx policy approval ls`).",
+  "actions": [
+   "Extracted NetworkChuck Docker Sandboxes CLI demo & repo link."
+  ],
+  "analyzed_at": "2026-12-07T03:16:24Z"
+ },
+ "bca4151b80313dba": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Theo demos aggressive 'Thanos snap' refactoring prompts on T3 Code: -260k LOC tests in <2h, -85% payloads, -68% warm-wake latency.",
+  "notes": "- Full transcript verified (DkNUoPbqdQ4 | 164k views):\n- T3 Code PRs: #2557 deleted 260k LOC unit tests in <2h; #24899 cut thread payload 85% (8.5MB->1.3MB); #49160 +90% tab speed; Neon 36k-LOC exploration distilled by Fable into 300 LOC cutting warm-wake >4s to <1.5s.",
+  "actions": [
+   "Extracted Theo T3 Code concrete PR metrics & workflow notes."
+  ],
+  "analyzed_at": "2026-12-07T03:16:24Z"
+ }
+}
