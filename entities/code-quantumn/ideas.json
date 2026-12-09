@@ -1,6 +1,98 @@
 [
  {
   "status": "new",
+  "created_at": "2026-12-09T07:55:18Z",
+  "history": [],
+  "id": "2026-12-09-cq-coding-agent-harness-matters-5x",
+  "type": "evergreen",
+  "title": "Why Your Coding Agent Harness Matters 5x More Than Your Model (HarnessTax + LoRA Adapters)",
+  "angle": "Combines UC Berkeley/Stanford's HarnessTax paper (5x cost variance), Hugging Face's LoRA harness adapters (56.2% -> 70.8%), Anthropic cutting 80% of Claude Code's prompt, and GPT-6.2 Sol's 61k-line PR loop.",
+  "outline": [
+   "The illusion: why the exact same model scores differently in Pi, Codex CLI, and Claude Code.",
+   "HarnessTax & Claude Code's 80% prompt cut: bloated system prompts and nitpick review loops (GPT-6.2 Sol's 61k-line PR) burn 5x more tokens.",
+   "The fix: Hugging Face's lightweight LoRA harness adapters (~200 on Hub) + strict loop bailouts in AGENTS.md."
+  ],
+  "items": [
+   "2a6b58338e7f8d59",
+   "8b8f3e27304569b3",
+   "ab629699ea3c5623",
+   "09afe3658b7ac3b9"
+  ],
+  "timing": "SOON",
+  "updated_at": "2026-12-09T07:55:18Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-09T07:55:18Z",
+  "history": [],
+  "id": "2026-12-09-cq-anthropic-crypto-ban-and-nsa-pqc",
+  "type": "months",
+  "title": "Anthropic Banned Claude From Breaking Encryption: Inside the Elliptic Curve Scare & Post-Quantum Shift",
+  "angle": "Explains why Anthropic, OpenAI, and Google paused crypto-attack research under NSA pressure, and what developers should do about post-quantum SSH/TLS.",
+  "outline": [
+   "What happened Dec 8: Anthropic blocks Mythos 5.2, Opus 5.5, and Fable 5.2 from researching attacks on standard encryption (even for Cyber Verification pros).",
+   "The trigger: Anthropic & OpenAI flagged an elliptic-curve cryptography vulnerability, following the Dec 2 NSA post-quantum warning.",
+   "Practical dev action: Hugging Face's post-quantum SSH rollout (mlkem768x25519-sha256) and what PQC migration means."
+  ],
+  "items": [
+   "2941a8dc0a1a4778",
+   "fd075cd391b63668",
+   "af926e2040e1ca80",
+   "4105f89a0dbfbc6c"
+  ],
+  "timing": "NOW",
+  "updated_at": "2026-12-09T07:55:18Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-09T07:55:18Z",
+  "history": [],
+  "id": "2026-12-09-cq-series-learn-ai-fast-free-local-stack",
+  "type": "evergreen",
+  "title": "Run Frontier Voice & Coding Models Locally for ₹0: Cohere Nano, Magnitude & Qwen4 Streaming (Learn AI as Fast as Possible)",
+  "angle": "Shows Indian students how to run #1 open voice transcription (Cohere Transcribe 2 Nano 450M) and 35B MoE coding models locally via Magnitude and llama.cpp MoE streaming without paying USD API bills.",
+  "outline": [
+   "Voice AI on-device: Cohere Transcribe 2 (beats ElevenLabs Scribe v3) + 450M Nano for local dictation apps like Earshot.",
+   "Local MoE breakthrough: llama.cpp MoE expert streaming (92 tok/s on 3090) and Magnitude (Apache 2.0) streaming across GPU, RAM & SSD.",
+   "Zero-cost cloud fallback: Muse Ember 1.1 free on Vercel AI Gateway for student side projects."
+  ],
+  "items": [
+   "99205bb09182f0ab",
+   "727fd0a96e5ff850",
+   "d6e13a8ea111533f",
+   "17261ac8666055b7"
+  ],
+  "timing": "SOON",
+  "updated_at": "2026-12-09T07:55:18Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-09T07:55:10Z",
+  "history": [
+   {
+    "at": "2026-12-09T07:55:18Z",
+    "event": "updated by agent"
+   }
+  ],
+  "id": "2026-12-09-cq-nano-banana-3-layers-and-physics",
+  "type": "hype",
+  "title": "Nano Banana 3 Hands-On: Editable Layers, Transparent PNGs & 8K Inside Gemini and AI Studio",
+  "angle": "Google DeepMind's Dec 8 Nano Banana 3 release brings object isolation, multi-layer editing, and physics-aware lighting—testable for free in AI Studio and Gemini.",
+  "outline": [
+   "What launched Dec 8: Nano Banana 3 across Gemini app, Google AI Studio, Flow, API, and Vercel AI Gateway.",
+   "Key developer features: tap-to-isolate object layers, transparent backgrounds, multi-turn character consistency, and 8K upscaling.",
+   "Real-world tests from Paul J Lipsky: dynamic lamp shadows, soda-can condensation text, and glass refraction."
+  ],
+  "items": [
+   "6341aa62ac7c8578",
+   "891fc17c530c7bfc",
+   "60b17d585b14026a"
+  ],
+  "timing": "NOW",
+  "updated_at": "2026-12-09T07:55:18Z"
+ },
+ {
+  "status": "new",
   "created_at": "2026-12-07T03:18:35Z",
   "history": [],
   "id": "2026-12-07-cq-openai-anthropic-cryptography-pqc-update",

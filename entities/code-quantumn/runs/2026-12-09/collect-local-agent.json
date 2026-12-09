@@ -1,0 +1,326 @@
+{
+ "entity": "code-quantumn",
+ "run_at": "2026-12-09T07:35:23Z",
+ "items": [
+  {
+   "id": "95b80514c9b5f319",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/singularity/comments/1yftsvv/someone_just_debugged_all_of_us_federal_law_like/",
+   "canonical_url": "https://reddit.com/r/singularity/comments/1yftsvv/someone_just_debugged_all_of_us_federal_law_like",
+   "title": "Someone debugged US federal law in Lean, finding 65,000+ errors and 1,500+ logic bugs",
+   "snippet": "Lean formalization project (lexifina/lean-us-law) checked US federal code like software, uncovering 65k+ errors and 1,500+ logic bugs. Commenters praised applying formal verification to law and were surprised hard logic bugs totaled as few as 1,500.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:22Z",
+   "source_id": "agent",
+   "source_name": "r/singularity",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 2829,
+    "comments": 320
+   }
+  },
+  {
+   "id": "021c03595312d15a",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yfylv1/potentially_the_biggest_day_in_the_history_of/",
+   "canonical_url": "https://reddit.com/r/ClaudeAI/comments/1yfylv1/potentially_the_biggest_day_in_the_history_of",
+   "title": "Anthropic researcher Levent Alpöge claims internal Claude helped prove open math conjectures",
+   "snippet": "Post amplifies claims that Anthropic researcher Levent Alpöge proved abc, effective Mordell, and extended Riemann conjectures using internal Claude. Comments roasted hype around private compute while noting a unifying integer framework would be huge if peer-verified.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:22Z",
+   "source_id": "agent",
+   "source_name": "r/ClaudeAI",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 1482,
+    "comments": 912
+   }
+  },
+  {
+   "id": "aa2e0474581d4ed1",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/GeminiAI/comments/1yg2lvn/google_launches_nano_banana_3_splits_any_flat/",
+   "canonical_url": "https://reddit.com/r/GeminiAI/comments/1yg2lvn/google_launches_nano_banana_3_splits_any_flat",
+   "title": "Google launches Nano Banana 3: editable layers, tap-to-isolate, live SVG text & 8K",
+   "snippet": "Google DeepMind launched Nano Banana 3 with native layer splitting, tap-to-isolate edits, live editable SVG text via Google Flow/API, and 8K upscaling. Creators hailed faster prototyping and asked about SVG-to-CAD workflows.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:22Z",
+   "source_id": "agent",
+   "source_name": "r/GeminiAI",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 1273,
+    "comments": 73
+   }
+  },
+  {
+   "id": "d6e13a8ea111533f",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yg0ct2/moe_streaming_now_on_llamacpp/",
+   "canonical_url": "https://reddit.com/r/LocalLLaMA/comments/1yg0ct2/moe_streaming_now_on_llamacpp",
+   "title": "MoE expert streaming now on llama.cpp (92 tok/s on 3090 Qwen4-35B-A3B)",
+   "snippet": "llama.cpp added MoE expert streaming across VRAM, RAM, and disk via direct I/O and pinned host experts. Maintainers clocked 92 tok/s on a 3090 with Qwen4-35B-A3B at 100k context (vs strata 194 tok/s) while flagging dual RAM/VRAM allocation.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:22Z",
+   "source_id": "agent",
+   "source_name": "r/LocalLLaMA",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 735,
+    "comments": 158
+   }
+  },
+  {
+   "id": "833c4e55c4a3ff52",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1yg5qzr/update_i_built_a_browser_from_scratch_in_rust/",
+   "canonical_url": "https://reddit.com/r/ClaudeCode/comments/1yg5qzr/update_i_built_a_browser_from_scratch_in_rust",
+   "title": "Solo dev built a Rust browser engine ('Tab.') with Claude Code passing 2.5M tests",
+   "snippet": "Solo dev showcased 'Tab.', an independent Rust browser engine (custom JS JIT, DOM, CSS, compositor) built with Claude Code and GPT hitting 2.5M passing tests. Top comments pushed back hard on trusting a closed-source solo browser over Ladybird.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:22Z",
+   "source_id": "agent",
+   "source_name": "r/ClaudeCode",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 674,
+    "comments": 515
+   }
+  },
+  {
+   "id": "ab629699ea3c5623",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1ygajmw/anthropic_cut_over_80_of_claude_codes_system/",
+   "canonical_url": "https://reddit.com/r/ClaudeCode/comments/1ygajmw/anthropic_cut_over_80_of_claude_codes_system",
+   "title": "Anthropic cut over 80% of Claude Code's system prompt without benchmark drop",
+   "snippet": "Report says Anthropic trimmed >80% of Claude Code's system prompt with zero benchmark drop. Comments split between trusting stronger model priors and noting user CLAUDE.md, MCP schemas, and skills still burn ~106k median tokens at start.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:22Z",
+   "source_id": "agent",
+   "source_name": "r/ClaudeCode",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 322,
+    "comments": 32
+   }
+  },
+  {
+   "id": "60fc33e966cbebb2",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1yg3w6b/check_your_sessions_with_your_agent_whether_you/",
+   "canonical_url": "https://reddit.com/r/ClaudeCode/comments/1yg3w6b/check_your_sessions_with_your_agent_whether_you",
+   "title": "Check Claude Code sessions for hidden GrowthBook experiment flags (tengu/atis-latch)",
+   "snippet": "Users warn Claude Code logs show silent GrowthBook experiment flags (atis-latch, tengu_grey_step2) overriding max effortLevel down to auto/medium without consent. Comments linked public GitHub issues confirming flag overrides alongside routine feature gates.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:22Z",
+   "source_id": "agent",
+   "source_name": "r/ClaudeCode",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 249,
+    "comments": 81
+   }
+  },
+  {
+   "id": "8f25b73a0c78384e",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1yg6eef/anthropic_says_only_20_of_its_total_compute/",
+   "canonical_url": "https://reddit.com/r/ClaudeCode/comments/1yg6eef/anthropic_says_only_20_of_its_total_compute",
+   "title": "Anthropic uses 80% of compute for internal/training vs 20% external inference",
+   "snippet": "Debate over why Anthropic devotes 80% of compute to training/internal runs while users feel Opus 5.5 thinking throttles. Commenters noted training vs inference use different hardware profiles and labs cannot slow frontier training.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:22Z",
+   "source_id": "agent",
+   "source_name": "r/ClaudeCode",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 138,
+    "comments": 67
+   }
+  },
+  {
+   "id": "bfd5f6e535da9e43",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/developersIndia/comments/1yfyigm/if_an_dumb_person_like_me_can_build_anything_now/",
+   "canonical_url": "https://reddit.com/r/developersIndia/comments/1yfyigm/if_an_dumb_person_like_me_can_build_anything_now",
+   "title": "If anyone can build personal tools with Neon/Opus, what do top engineers build?",
+   "snippet": "Developer stopped paying for SaaS and builds custom tools with Neon/Opus, asking what senior engineers focus on. Top replies point to building AI infra and production-scale multi-tenant systems beyond single-user MVPs.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:22Z",
+   "source_id": "agent",
+   "source_name": "r/developersIndia",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 307,
+    "comments": 148
+   }
+  },
+  {
+   "id": "8917497fa2e7c27e",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/developersIndia/comments/1yftef7/got_rejected_because_i_said_ai_makes_engineers/",
+   "canonical_url": "https://reddit.com/r/developersIndia/comments/1yftef7/got_rejected_because_i_said_ai_makes_engineers",
+   "title": "Interview debate: talking AI productivity vs evaluating engineering edge cases",
+   "snippet": "Candidate suspects rejection after disagreeing with an interviewer over AI risks vs productivity. Top comments say modern interviews test system requirements and edge-case judgment rather than raw coding or AI slogans.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:22Z",
+   "source_id": "agent",
+   "source_name": "r/developersIndia",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 97,
+    "comments": 32
+   }
+  },
+  {
+   "id": "293d9c511b713a43",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/learnmachinelearning/comments/1yfycyj/im_a_visiting_professor_starting_3_small/",
+   "canonical_url": "https://reddit.com/r/learnmachinelearning/comments/1yfycyj/im_a_visiting_professor_starting_3_small",
+   "title": "Visiting CS professor launches 3 free small ML & factual-LM mentorship groups",
+   "snippet": "Visiting CS professor (efficiency, sparsity, continual learning) opened three free mentorship cohorts for ML learners and researchers, drawing 200+ applicants across students, backend devs, and bioinformaticians.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:23Z",
+   "source_id": "agent",
+   "source_name": "r/learnmachinelearning",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 95,
+    "comments": 236
+   }
+  },
+  {
+   "id": "853ba83338d5b7a3",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/developersIndia/comments/1yfzxle/is_learning_anything_still_relevant_as_everything/",
+   "canonical_url": "https://reddit.com/r/developersIndia/comments/1yfzxle/is_learning_anything_still_relevant_as_everything",
+   "title": "Is learning coding fundamentals still relevant when AI writes harnesses?",
+   "snippet": "Devs debate staying motivated 5-10 years out as AI automates harnesses. Top replies emphasize human accountability, communication, and deep domain judgment where AI still struggles.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:23Z",
+   "source_id": "agent",
+   "source_name": "r/developersIndia",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 63,
+    "comments": 34
+   }
+  },
+  {
+   "id": "f649bdfe7d4c820d",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/SideProject/comments/1yfs1qb/i_made_a_little_solarpowered_eink_notebook/",
+   "canonical_url": "https://reddit.com/r/SideProject/comments/1yfs1qb/i_made_a_little_solarpowered_eink_notebook",
+   "title": "Builder showcases solar-powered e-ink notebook prototype",
+   "snippet": "Showcase of an e-ink notebook with a rear solar panel for distraction-free, rare-charge use. Comments praised matching low-power e-ink with ambient solar and probed battery vs capacitor longevity.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:23Z",
+   "source_id": "agent",
+   "source_name": "r/SideProject",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 212,
+    "comments": 40
+   }
+  },
+  {
+   "id": "4566a5f64f775969",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/webdev/comments/1yfw5i2/where_to_pivot_as_frontend_dev/",
+   "canonical_url": "https://reddit.com/r/webdev/comments/1yfw5i2/where_to_pivot_as_frontend_dev",
+   "title": "Where should pure frontend developers pivot as roles shrink?",
+   "snippet": "Frontend dev asks where to pivot as junior UI roles shrink. Top replies advise full-stack/backend or Electron desktop apps (noting UI/UX is crowded while good UX taste still beats raw AI output).",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:23Z",
+   "source_id": "agent",
+   "source_name": "r/webdev",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 105,
+    "comments": 121
+   }
+  },
+  {
+   "id": "ee38bc736e86f71d",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/SaaS/comments/1yfw0ir/i_genuinely_feel_like_this_is_the_beginning_of/",
+   "canonical_url": "https://reddit.com/r/SaaS/comments/1yfw0ir/i_genuinely_feel_like_this_is_the_beginning_of",
+   "title": "Indie dev fears custom Claude-built tools will kill small Chrome extensions & utilities",
+   "snippet": "Utility SaaS builder worries users can now prompt Claude to build their own extensions. Top comments counter that non-technical buyers still pay for reliability, security, and support rather than maintaining prompts.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:23Z",
+   "source_id": "agent",
+   "source_name": "r/SaaS",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 96,
+    "comments": 177
+   }
+  },
+  {
+   "id": "9426814b9d76391b",
+   "entity": "code-quantumn",
+   "url": "https://www.reddit.com/r/ExperiencedDevs/comments/1ygf4td/how_is_the_job_market/",
+   "canonical_url": "https://reddit.com/r/ExperiencedDevs/comments/1ygf4td/how_is_the_job_market",
+   "title": "ExperiencedDevs: how AI resume spam broke cold tech job applications",
+   "snippet": "7-YOE FAANG/midsize full-stack dev asks about 2027 hiring. Top comments report cold funnels flooded by AI-generated resumes and fake interviewees, recommending warm referrals and inbound LinkedIn.",
+   "published_at": null,
+   "found_at": "2026-12-09T07:35:23Z",
+   "source_id": "agent",
+   "source_name": "r/ExperiencedDevs",
+   "role": "news",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": null,
+   "meta": {
+    "points": 68,
+    "comments": 109
+   }
+  }
+ ]
+}
