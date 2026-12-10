@@ -1,6 +1,91 @@
 [
  {
   "status": "new",
+  "created_at": "2026-12-10T06:50:13Z",
+  "history": [],
+  "id": "2026-12-10-learn-ai-fast-agent-harness-cleanup",
+  "type": "months",
+  "timing": "NOW",
+  "title": "Learn AI as Fast as Possible: Why Anthropic Deleted 80% of Claude's Prompt (And Spotify Cut Tokens 90%)",
+  "angle": "Show developers how bloated CLAUDE.md/AGENTS.md files and MCP junk actively hurt coding agents—and how to audit them.",
+  "outline": [
+   "Hook: Anthropic deleted 80% of Claude Code's system prompt and performance stayed strong—meanwhile 'double check your work' wastes 23% more tokens",
+   "Why harness bloat hurts newer models (Opus 4.5/5, Gemini 4): micromanagement vs clear goal + budget",
+   "How Spotify Portal cut Claude Code token spend by 90% with curated repo context",
+   "Actionable checklist: audit your AGENTS.md/CLAUDE.md every 90 days and trim unused MCP servers"
+  ],
+  "items": [
+   "c8ffc9f23dbc7ae7",
+   "69d9b84301637ad2",
+   "2b0355a430432f7f"
+  ],
+  "updated_at": "2026-12-10T06:50:13Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-10T06:50:13Z",
+  "history": [],
+  "id": "2026-12-10-gemini-4-live-and-neon-devs",
+  "type": "hype",
+  "timing": "NOW",
+  "title": "Gemini 4 Live (0.39s Voice) & Gemini 4 Neon: Why Devs Are Switching Their Coding Loops",
+  "angle": "Combine Google's sub-400ms Gemini 4 Live benchmark with real developer workflows on Gemini 4 Neon.",
+  "outline": [
+   "Gemini 4 Live numbers: 0.39s voice latency, 84.7 Speech Index, 70+ languages Live Translate",
+   "Why Gemini 4 Neon is winning long autonomous coding & optimization loops (Suhail Doshi / Theo)",
+   "Using Google AI Ultra ($200/mo) directly inside eligible coding agents",
+   "Where local models (Qwen4 35B, MiniMax MFlashKV 53.8k tok/s) still win on cost & privacy"
+  ],
+  "items": [
+   "0aeb8a0a9f35c75d",
+   "18ce3a655dec3daf",
+   "d43d766083b9a1ca"
+  ],
+  "updated_at": "2026-12-10T06:50:13Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-10T06:50:13Z",
+  "history": [],
+  "id": "2026-12-10-cloudflare-security-audit-skill",
+  "type": "evergreen",
+  "timing": "SOON",
+  "title": "Cloudflare Open-Sourced Its 80k-Star Security Audit Skill — How to Run It on Your Repo",
+  "angle": "Practical walkthrough of using Cloudflare's open-source security-audit skill to catch real bugs before shipping AI-written code.",
+  "outline": [
+   "Why AI-written PRs need automated security review (FBI <3h breach & IBM agentic-attack warnings)",
+   "Inside Cloudflare's open-source security-audit skill (80k+ GitHub stars, built from real prod bugs)",
+   "Demo: running the skill on a real codebase and triaging true positives",
+   "Combining security skills with Zero Trust & secrets vaults"
+  ],
+  "items": [
+   "3e42986f3c103053",
+   "d4d96659b2ec9994"
+  ],
+  "updated_at": "2026-12-10T06:50:13Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-10T06:50:13Z",
+  "history": [],
+  "id": "2026-12-10-ai-prompt-energy-water-033wh",
+  "type": "evergreen",
+  "timing": "ANYTIME",
+  "title": "0.33 Wh Per Prompt: OpenAI Finally Published the Real Energy & Water Cost of AI",
+  "angle": "Separate viral AI water/power myths from OpenAI's new direct+indirect disclosure.",
+  "outline": [
+   "Hook: OpenAI released direct + indirect water and electricity numbers—0.33 Wh median per query",
+   "What direct vs indirect (cooling + training amortization) actually measures",
+   "Comparing one AI prompt to everyday tasks (LED bulb, streaming, boiling water) and total data-center scale",
+   "Why inference efficiency (MoE, SSD KV-cache) matters as usage scales to billions"
+  ],
+  "items": [
+   "883430f9bbae8c6b"
+  ],
+  "updated_at": "2026-12-10T06:50:13Z"
+ },
+ {
+  "status": "new",
   "created_at": "2026-12-09T07:55:18Z",
   "history": [],
   "id": "2026-12-09-cq-coding-agent-harness-matters-5x",

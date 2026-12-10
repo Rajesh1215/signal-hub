@@ -1449,5 +1449,587 @@
    "Extracted YouTube transcript via browser"
   ],
   "analyzed_at": "2026-12-09T07:54:42Z"
+ },
+ "a67acbfd6e103e99": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "n8n v3.5.5 ships workflow automation updates and connector fixes.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "8fa867ce987c3cf9": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "1d378ea96f8209e1": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Judge bans AI smart glasses in courtroom after Zuckerberg's legal team wore Meta AI spectacles.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "69eceee86cabd8fd": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "095a4606d072595d": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "4c16d0ae159544c6": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "0c9c03540ee95e08": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b3c07590be64c289": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "1ea5a7c18a529739": {
+  "label": "KNOW",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "SJTU and Zhejiang University researchers win NeurIPS 2026 Best Paper Award.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "a1e18110a29e9cb1": {
+  "label": "KNOW",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "NeurIPS 2026 Best Paper shows an Nvidia 14B model beating its 671B teacher on 5 of 6 benchmarks.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b7f49645e431c035": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Alibaba merges DingTalk and Qwen Office into a unified enterprise AI division.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "51a115faa4d96d37": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "89f2ae64a36a1d5a": {
+  "label": "KNOW",
+  "reason": "benchmark_claim",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Upstage Solar Mini 4.5 tops sub-150B leaderboard rankings, rivaling Qwen.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "c77d5b622ec45a92": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "35dbfcd40ea5435e": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Perplexity reportedly shifts internal software engineering work onto rival OpenAI Codex.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "bb60da79d6cba38e": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "21e6ec786c4f128a": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "0f7f804fba3bc71e": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "OpenAI's advertising revenue hits a $3B annualized run rate.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6515a9f418b9b2f2": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "c22ff88514b652a4": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "54cef054013cd0c1": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "0aeb8a0a9f35c75d": {
+  "label": "MAKE",
+  "reason": "model_release",
+  "importance": 5,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Google releases Gemini 4 Live (0.39s voice latency, 84.7 Speech Index) and Live Translate across 70+ languages. Hook: 'Google just dropped sub-400ms voice AI — Gemini 4 Live feels like talking to a human!'",
+  "timing": "NOW",
+  "evergreen": 3,
+  "notes": "- Gemini 4 Live hits 0.39s voice latency and 84.7 Speech Index\n- Live Translate covers 70+ languages in real time\n- Major leap for voice agents and multilingual India use cases",
+  "actions": [
+   "Deep-read MarkTechPost Gemini 4 Live release",
+   "Created video idea for Gemini 4 Live + Neon"
+  ],
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "39e381086164ce4f": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "9f36c2d3211239ff": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "5ddeff95c1466db1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "3e9f355acf48f42b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "105fd4b6b19f911c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "57b27005330d6732": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "e9fb3761d0c77dab": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "5857130a8792f993": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "28092f36315fe304": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "ce1e8363f191ecdd": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "0aff298c81114243": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "095d83fadb9aa169": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "7003557045a213ba": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d9fe0b3f1419b6d1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "848e2924f8a86cc4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "cfae5875ca3982e2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "49a153c839e47a93": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "f06cbe03c7a3ad64": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "2ac7d0946019a9f2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "daef02367b8f09e0": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "f6a4ace6b7eabf7b": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "fe3359d3e596ce61": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "31f4fcdd70db1c16": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "280564c5301e66d8": {
+  "label": "KNOW",
+  "reason": "tutorial",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tech With Tim demonstrates why bloated MCP/context configs degrade AI coding assistants.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "f7f172521e25925d": {
+  "label": "STUDY",
+  "reason": "benchmark_claim",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Glif co-founder Fabian Stelzer ranks 2027 creative AI models: Midjourney, GPT Image, FLUX, Seed Audio 1.5, Seedance 2.5, Kling 4.",
+  "notes": "- Transcript (53.7k chars): Audio-first workflow with Seed Audio 1.5 / ElevenLabs Music / Lyria\n- Seedance 2.5 + Reference Mode and Kling 4 lead video; Midjourney/GPT Image/FLUX/Ideogram lead stills",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "010ce1a4607f090c": {
+  "label": "KNOW",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Wes Roth covers Anthropic researcher Levent Alpöge's candidate 'absolute shtuka' math claim and Anthropic banning crypto research in Claude ToS.",
+  "notes": "- Transcript (21.6k chars): Summarizes Levent Alpöge's GRH/ABC/effective Roth claims and Scientific American reaction\n- Notes Anthropic ToS update banning cryptographic research",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "83d7ba49fa9e0ff2": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Matthew Berman frames Fable 5.2 as AI's 'Claude Code moment' for video editing while promoting his open-source Scarlet editor.",
+  "notes": "- Transcript (23k chars): Compares Fable 5.2 (Nov 9) against DaVinci Resolve & Premiere Pro\n- Demos his team's open-source Scarlet AI video editor",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "aab56e81954274cb": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Krish Naik Shorts demos Nano Banana 3 isolating and editing single objects while locking the background 100%.",
+  "notes": "- Shorts (no transcript): Shows Nano Banana 3 object-isolation editing with 100% locked background on Gemini app",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "41099626c80ece15": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Nate Herk / Cole Medin channel demos Nano Banana 3 (up to 8K) + Claude Code ScrollCraft skill to split images into parallax web layers.",
+  "notes": "- Transcript (13.2k chars): Uses Google AI Studio Nano Banana 3 + ScrollCraft skill in Claude Code\n- Splits single images into transparent foreground/background PNG layers for scroll animations",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "900e016620c24d45": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'chatgpt' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "c4f7d4526f4c681d": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'gemini' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "241fbd4402a561ec": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'claude' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "86945c2f3f935965": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'deepseek' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "814f924a9617d860": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'copilot' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "93386b0ae3d9dc81": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'cursor ai' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "43d6de25dbd9f7b4": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'perplexity' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "7547c9077824c90b": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'grok' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6006d8efc3a3ccd9": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'ai agent' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "55b5c7a8d24882af": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'vibe coding' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "978d2ca8690e0e2e": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'python' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d83c8a9938b0329a": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'ai course' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "896926c7cfcafa7e": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'full stack' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6d8a033c4e794c6c": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'system design' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "10dc1321e5dff04b": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "India & global search demand snapshot for 'next.js' tracking breakout queries.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "66bc2b51d5859c39": {
+  "label": "KNOW",
+  "reason": "research_paper",
+  "importance": 2,
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Study finds Chinese open-weight AI models comply with harmful prompts more often than US counterparts.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "592810320a4f5eaf": {
+  "label": "KNOW",
+  "reason": "model_release",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Alibaba unveils Qwen4 35B-A3B alongside HappyWan for developers.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "ebcf5a21fc3dc883": {
+  "label": "KNOW",
+  "reason": "model_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Reflection Robotics unveils a foundation model aimed at one-shot electronics manufacturing.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "e5fe01c0d2e32d1b": {
+  "label": "STUDY",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Armil paper explores verifiable recursive self-improvement of AI infrastructure code.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "4f94b880bed40db6": {
+  "label": "TEST",
+  "reason": "open_source_release",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "hindsightai/hindsight trends on GitHub for persistent agent memory.",
+  "notes": "- Trending open-source agent memory repo on GitHub",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "fff6ebe8883c6ad1": {
+  "label": "KNOW",
+  "reason": "open_source_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "locally-uncensored trends on GitHub for running uncensored local models.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "a1fe179cfec83c6e": {
+  "label": "KNOW",
+  "reason": "open_source_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "langbot-app/LangBot trends on GitHub as an open-source multi-platform LLM bot framework.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "50f28311814f29e8": {
+  "label": "KNOW",
+  "reason": "explainer_angle",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "dev.to breakdown of latency, tool calls, and context limits determining AI agent runtime.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "f95cd6432014222e": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "YC Startup School profile on how Ollama stays lean while serving 10 million developers.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d4d96659b2ec9994": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "IBM Security Intelligence warns CISA is battling agentic cyberattacks on government agencies and urges immediate post-quantum crypto migration.",
+  "notes": "- Transcript (40.5k chars): CISA seeing agentic cyberattacks on federal/state agencies\n- Warns against hardcoded secrets; pushes secrets vaults + Zero Trust\n- J.R. Rao urges starting post-quantum cryptography inventory now",
+  "analyzed_at": "2026-12-10T06:47:07Z"
  }
 }

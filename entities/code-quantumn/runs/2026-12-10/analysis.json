@@ -1,0 +1,1505 @@
+{
+ "5e62b5d862142ea7": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "OpenAI and Moonshot partner on earlier mental-health intervention guardrails for AI chat.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "ffc9a666a181516c": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Mazda uses OpenAI's Astra design tooling to speed up automotive prototyping.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "883430f9bbae8c6b": {
+  "label": "MAKE",
+  "reason": "research_paper",
+  "importance": 4,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "OpenAI published direct+indirect energy/water data: 0.33 Wh median per query. Hook: 'OpenAI just admitted the real electricity & water cost of one prompt!'",
+  "timing": "NOW",
+  "evergreen": 4,
+  "notes": "- OpenAI published first-party direct + indirect water and electricity figures\n- Median query uses 0.33 Wh electricity\n- Includes data-center cooling and training amortization context",
+  "actions": [
+   "Deep-read OpenAI energy & water disclosure",
+   "Created video idea for AI energy/water myth-busting"
+  ],
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "2acdd0a58e98cb62": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Google AI Ultra ($200/mo) subscription quota can now be used directly inside eligible third-party coding agents.",
+  "notes": "- Lets Google AI Ultra subscribers authenticate eligible coding agents with their Ultra plan\n- Reduces extra API billing friction for heavy Gemini 4 Neon/Carbon users",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "a44865536bc63701": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "82720befd8e83bba": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "7026eba218eceef0": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "GitHub Copilot code review adds severity filters so teams can triage critical findings first.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "f289c91d04adea55": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "GitHub Copilot in Visual Studio November update brings smoother inline edits and agent chat tweaks.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "cd64ccc77df1a1a6": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "OpenAI API adds Environments support for isolated sandbox execution and configuration.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "5ded313adadc751c": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Claude Code v2.1.341 ships incremental bug fixes and CLI polish.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "39da3ee340d68589": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "9deddd80a8153b4b": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "UK regulator launches antitrust investigation into Meta's AI agent dominance on WhatsApp.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "bb0456f0d06d734a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "00af92739aee5986": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "14c8187be32ef95e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "2c37f9cf4fb41ae4": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "02ce75c484fe1220": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "590d396cfc1a0453": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "DeepSeek and MiniMax are reportedly holding back their strongest frontier capabilities from public APIs.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "f6fbf0e6ec5b9f40": {
+  "label": "KNOW",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Open-source AI model boosts doctors' rare-disease diagnostic accuracy by 21 percentage points.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "59b82be1a795616d": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Nvidia CEO Jensen Huang tells US Congress that DeepSeek is not inherently dangerous on its own.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "89631156789c8f36": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Alibaba, ByteDance, and Tencent consolidate their internal AI divisions amid fierce domestic competition.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "8ba2f6df62f00d81": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "9f0da62e90486211": {
+  "label": "KNOW",
+  "reason": "tutorial",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Overview of Strata AI local Mac LLM runner compared against Ollama.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6bc89cea6fa55dbb": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "be5fcfaf6a5a9e5b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "3460a24f8c887727": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "AWS Quick integrates dashboards, datasets, and agents into a single conversational workspace.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "df1c31bce5c10a32": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Perplexity extends its AI agents from cloud to local Nvidia-powered desktops.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "729a598eef5aec66": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Workforce tracking data shows Perplexity lost 614 staff over the past year.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "1fd90368552af7fc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "8bd282bd2410f71d": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Copyright lawsuit against Grok highlights RAG paywall bypass and DMCA training disputes.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "242ffc3d05b96ac3": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Analysis of India's sovereign AI progress in 2026 and what shifts next for domestic models.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "0418a5ca1a92f4eb": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "India explores regulatory obligations for foreign AI developers amid its sovereign AI push.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "fbfc7d4c0b3e8cd1": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Nvidia's delayed 10-Q flags governance risks, SEC/DOJ/Commerce probes, and supply challenges.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "56705b8ac70b1136": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "7c27b44d7d42fd8f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "4d576c59367bffbf": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Nvidia cuts CEO Jensen Huang's base salary to $1 after governance and Megaspeed scrutiny.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "3d5b6c01ee16b835": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "US Senator Hawley introduces bipartisan-pitched bill for an AI data-center moratorium.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "ee9c4f8d8bbf38bd": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Analysis arguing AI's Jevons paradox—cheaper tokens driving infinite demand—may be slowing down.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "ddcf02ea0b7a29f8": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Anthropic launches Claude Explore, an internal Team/Enterprise library to share and reuse colleague artifacts.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "5fd408e213b7e35a": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "ChatGPT reclaims #1 free iPhone app spot in the US App Store.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "277f51a4119ac3c6": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 2,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Fig founder raises $41M to bring enterprise-grade vibe coding to business teams.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "cb5309b0b33b1124": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "8fec4dba5edbec19": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "071bf47759de3a7b": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Hands-on review of Amazon's always-listening pink AI wearable highlights privacy and UX limits.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "9f17f9958381f3cc": {
+  "label": "TEST",
+  "reason": "model_release",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Cohere releases Transcribe 2.0 and a 450M Nano speech-recognition model for fast, low-cost STT.",
+  "notes": "- Cohere Transcribe 2.0 + 450M Nano ASR model\n- Targets low-latency multilingual transcription",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "c9afa7c134d2c4e3": {
+  "label": "KNOW",
+  "reason": "model_release",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Meta AI releases Muse Ember 1.1, a 30% cheaper small model ($0.07/M tokens, 1M context) built for agent subtasks.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "fc7ad95614b52578": {
+  "label": "KNOW",
+  "reason": "model_release",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Google's Nano Banana 3 puts precision object-isolated image editing and layer consistency front and center.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "cecd046aed903b84": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b494e42f659a527d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "4d3f57068e15858c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "8c4fc8ba539a7d74": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b6308f680aded402": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6e897950290ff20a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "848fc9d3803df24e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d8ce6ecbde2ca135": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "fbaaf877e4503cb3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "ff76f2608abcfa09": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b68c64daccb90a35": {
+  "label": "STUDY",
+  "reason": "open_source_release",
+  "importance": 4,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Weight Space Labs releases Theta, a 3B VAE foundation model trained directly on 50,000 Hugging Face neural network weights.",
+  "notes": "- Theta 3B foundation model treats neural network weights themselves as training data (50k HF models)\n- Enables weight-space generation, merging, and analysis",
+  "actions": [
+   "Deep-read Theta HN/blog release",
+   "Considered for advanced AI explainer"
+  ],
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d047bf427aaf5990": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d9ec04a840e22d82": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "c762cffadd29b892": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "0ab8da770e6a3f33": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "88ab8e5b098e1a80": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "798b2c5a606875b5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "bf140576381eb339": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "fccc1289343848b1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "9da6300258868226": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Vercel Board adds native MCP Events support for agentic app workflows.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "fc8697b2ce28716f": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Vercel AI Gateway credits can now be used directly inside Factory coding agents.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b7307e331abed39a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "312e4a84d1677efd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "c2dc028edc3ba795": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "c8ffc9f23dbc7ae7": {
+  "label": "MAKE",
+  "reason": "tutorial",
+  "importance": 4,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Spotify's internal Portal tool cut Claude Code token usage by 90% via structured context & repo indexing. Hook: 'How Spotify cut Claude Code token costs by 90% with one internal tool!'",
+  "timing": "SOON",
+  "evergreen": 4,
+  "notes": "- ByteByteGo deep-dive on Spotify Portal\n- Reduces Claude Code token bloat by 90% by serving curated context instead of raw repo scans\n- Pairs directly with Anthropic's 'Unhobbling Agent Harnesses' findings",
+  "actions": [
+   "Deep-read ByteByteGo Spotify Portal breakdown",
+   "Combined with Anthropic harness cleanup for video idea"
+  ],
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "73cf389c7b4386a0": {
+  "label": "KNOW",
+  "reason": "model_release",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Matt Wolfe reviews the latest hyper-realistic AI video/image generation capabilities.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "bfeea11898563e0f": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Matt Wolfe rounds up smaller overlooked AI research and tool breakthroughs this week.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "18ce3a655dec3daf": {
+  "label": "MAKE",
+  "reason": "model_release",
+  "importance": 4,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Riley Brown interviews Google DeepMind's Logan Kilpatrick & Suhail Doshi on Gemini 4 Neon & 'meta-harnesses'. Hook: 'Inside Google's Gemini 4 Neon — why devs are switching overnight!'",
+  "timing": "NOW",
+  "evergreen": 3,
+  "notes": "- Transcript (49k chars): Logan Kilpatrick (DeepMind) & Suhail Doshi break down Gemini 4 Neon across Antigravity, AI Studio, and Gemini Tasks\n- Suhail calls Neon 'model of the year' ('more AI employees than employees')\n- Key insight: upfront goal-specification + meta-harnesses beat multi-turn micromanagement",
+  "actions": [
+   "Extracted YT transcript",
+   "Paired with Theo's Neon video for Gemini 4 Neon video idea"
+  ],
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "3928cbe241ac9471": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d05626f05667ddd7": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Fireship hooks viewers with Anthropic mathematician Levent Alpöge's 8 math results, then teaches effective vs ineffective proofs & Skolem problem.",
+  "notes": "- Transcript (6.2k chars): Hook on Anthropic's Levent Alpöge hiding work from OpenAI\n- Teaches Faltings/Mordell conjecture (ineffective vs effective proofs) and Skolem problem for CS/devs\n- Angle: fast 4-min CS theory + AI rivalry framing",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "a65e7720a2dd0415": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "2b0355a430432f7f": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Cole Medin walks through Anthropic's agent harness anti-patterns post and new doctor-prompt-audit / doctor-harness-audit skills.",
+  "notes": "- Transcript (18.7k chars): Breaks down Anthropic's ~8-min post on unhobbling agent harnesses\n- Recommends pruning CLAUDE.md, removing 'think step-by-step' / ALL-CAPS rules\n- Demos doctor-prompt-audit and doctor-harness-audit skills",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "7521ad9e22f623ff": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d43d766083b9a1ca": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Theo benchmarks Gemini 4 Neon on long autonomous optimization loops and explains why $200/mo Ultra feels like cheap engineering leverage.",
+  "notes": "- Transcript (15.4k chars): Compares Gemini 4 Neon vs Gemini 3 Pro, Argon, and Carbon\n- Demos long optimization loops fixing streaming/payload bloat with 50% to 20x speedups\n- Cites DHH calling $200/mo Gemini Ultra worth $1M/yr",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "f620c6744f5eadd8": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "dcc551b6e8250a5e": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "dc42cbc54b827f86": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6317fb5cb145dff6": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "e2f58dba0f051341": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "e8e22bbb239d59c6": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6f5052612c6f791f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "e194d4e1a85872dd": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "f247687043323bcb": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "32777fbe49c2b7b2": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "3b4a4dcebb682dc8": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Reports allege Nvidia's Megaspeed/China deals helped DeepSeek bypass US export chip curbs.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "dc5fdf0f480a97a1": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "0e0d11c88d9c9a30": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "83001d8a9df83798": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Apple is reportedly training a China-specific AI model in collaboration with Alibaba.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "1ed826b4771fee8b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d2db801e00e45470": {
+  "label": "KNOW",
+  "reason": "model_release",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Alibaba launches HappyWan AI video model supporting 45-second continuous video output.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "8ace3149198005c7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "c3fe0a621243f429": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "75df0e0d5307117f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "a0c879355eef54cc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "dcda72d827c84e08": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "New York Times sues Elon Musk's SpaceX/xAI over alleged Grok AI copyright infringement.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "f33595e47c6813b7": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "899c74134fea1eff": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "1a42dd5a81e959b8": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "bd3467230d8145f8": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Indian foundational AI labs bet on leaner domain-specific economics for profitability.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b631d458b3759afd": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "28b5458d4d7de2da": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Carl Pei says Nothing plans to compete aggressively in AI wearables.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "80da4aaed406f4df": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b6f695fe4c724080": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "0722b644c6ac58da": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "a65d6ca548df1b5b": {
+  "label": "KNOW",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Meta unveils Universal Brain Model: a single neural encoder trained on 113k hours across 5 brain-interface devices.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "ec92bdffb590effc": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Leaked US draft bill could restrict public release of high-capability open-weights AI models.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "e1f30bf115e2f4ad": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "297cc1f4912b07b6": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "4f6e06a4711505e4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "83ea77840ddb1ca3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "7fbab049025a2fde": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "4d2a42d0709a3492": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "cda4f460ecce10bc": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "cd801d63f60968f5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "46b034e9d433d12c": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "8e3363312a496a13": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Vercel adds Vercel CI as a native Deployment Check.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "69d9b84301637ad2": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Matthew Berman explains why Anthropic deleted 80% of Claude Code's system prompt and why harness bloat adds 23-90% wasted tokens.",
+  "notes": "- Transcript (24.5k chars): Cites Lance Martin's 'Unhobbling Agent Harnesses' & Boris Cherny YC talk\n- Deleting 80% of Claude Code prompt improved/kept Opus 4.5/4.6/5 perf; 'double-check' adds +23% cost, evaluator agents +90%\n- Recommends resetting AGENTS.md / CLAUDE.md every 3 months",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6f24b651b9d4408f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "974a7539f40121c0": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "r/singularity debates reports that Anthropic's internal Model 4 base model developed a private 'Gaberil' token shorthand.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "e87f823fbc1b93c1": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "r/ClaudeAI users report Opus 5.5 Max quality regressions on spatial/3D modeling tasks.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "4caf58b8e1381a13": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Epic CEO Tim Sweeney accuses Anthropic of lobbying for AI safety regulation to stifle open-source competition.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "bc07944e9608f06d": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "r/OpenAI discusses rumors of OpenAI board contingency planning around Sam Altman's succession.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6328e2338909f73a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d2140de3df34668e": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "r/ClaudeCode devs flag 595-second (~10-min) silent stalls while Claude Code waits on slow shell commands.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b245132d3f357737": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "r/MachineLearning case study: replacing an expensive LLM extraction pipeline with a fast classic classifier.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "89d474696f75c366": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Claude support confirms multiple accounts are permitted as long as usage stays within ToS.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "c53051e78df95459": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "884a15ed4ad1724e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "eeee381ab6e5b45e": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "r/learnprogramming poll shows VS Code, Cursor, and Neovim dominating beginner-to-intermediate editor choices.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "882e2dd4b174fe5e": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "r/webdev shares practical workflows for reviewing, sandboxing, and testing AI-generated code.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "be4c873011fce580": {
+  "label": "STUDY",
+  "reason": "benchmark_claim",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Sebastian Raschka plots OpenAI pre-training loss curves against the Artificial Analysis Progress Index.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d0f62b31b5479e17": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Nathan Lambert argues AI misuse liability belongs at the hosted inference layer, not on open model weights.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "600601d82782faa1": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "32ea20c51bf0e232": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Ethan Mollick highlights Dan Shapiro's 'search smuggling' failure mode in agentic AI research.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "a452aba5365d6f9b": {
+  "label": "KNOW",
+  "reason": "tutorial",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Hugging Face showcase on building local Small Language Model apps in 24h on Lenovo ThinkStation.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d7f8edf2cd0b9efc": {
+  "label": "STUDY",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Hugging Face post on CUGA event-driven agents that wake up, listen, act, and report back asynchronously.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "3ca697ad3dc27779": {
+  "label": "TEST",
+  "reason": "tool_release",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Hugging Face introduces recall-eval, an open benchmark to test whether an AI agent's memory retrieves the right facts.",
+  "notes": "- Evaluates agent long-term memory retrieval accuracy across multi-step sessions\n- Useful benchmark for local/custom memory harnesses",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "1328957ee69bcb82": {
+  "label": "KNOW",
+  "reason": "open_source_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Nanbeige4.3-3B trends on Hugging Face as a compact 3B open-weight text-generation model.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "2de55c966b52a5dc": {
+  "label": "KNOW",
+  "reason": "model_release",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Ideogram-4.6-dev open image-to-image model trends on Hugging Face.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "86ab8ca08eee709d": {
+  "label": "KNOW",
+  "reason": "open_source_release",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Qwen4-35B-A3B-Basalt fine-tune trends on Hugging Face for efficient local MoE inference.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6f6f8e6d65814d49": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "ComfyUI v0.48.0 adds workflow and node updates for local image/video generation.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "14953a71062947bd": {
+  "label": "KNOW",
+  "reason": "benchmark_claim",
+  "importance": 3,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "MiniMax claims its M4 model on Huawei Ascend 950DT chips matches rivals running on Nvidia GB200.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "f7d2e1e2d5570276": {
+  "label": "KNOW",
+  "reason": "model_release",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Qwen4 Air model string spotted in a Qwen GitHub PR ahead of an official release.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "78955fb32195d4aa": {
+  "label": "STUDY",
+  "reason": "benchmark_claim",
+  "importance": 3,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Mythic demonstrates analog AI compute hardware running Qwen 2.5 LLM with major efficiency gains.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "08bd610e9975d0aa": {
+  "label": "STUDY",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Apple ML argues AI agents need persistent contextual awareness rather than bolted-on external memory.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "a963eb22b8e0eb17": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "AWS AgentCore payments adds Stripe, PayPal, and Amazon Pay so AI agents can execute gated commerce.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "38e167bcc130c039": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 2,
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Tenzai expands its autonomous AI Hacker pentesting platform to enterprise networks.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6ad9b4be68adcc32": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Indian data-center infrastructure firms raised $1.6B in 2026, a 60x surge driven by AI buildouts.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "47308cd696b5d74b": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "World Mechanics launches with $30M to build interpretability tools for robotics foundation models.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "4e7e84cd97cb0f76": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Google launches Gemini 'minis' (Dots, Muse) while Meta brings its Muse agent to Messenger.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "1260003ab64de9a9": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "YC-backed AgentPhone raises $4.5M to give AI agents dedicated phone numbers for voice/SMS workflows.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "138b1f5fac6510eb": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "OpenAI and Nvidia back Jeff Bezos's orbital AI data-center venture.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "1ceda7586a8435f8": {
+  "label": "KNOW",
+  "reason": "benchmark_claim",
+  "importance": 3,
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Kimi K3.1 Pro matches Claude Mythos 5 on newly released offensive/defensive cyber-range benchmarks.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "c8eb15cf2a2e2519": {
+  "label": "KNOW",
+  "reason": "open_source_release",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "AmphionLive open-sources a full-duplex real-time voice interaction agent.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "eb683ff3614f009f": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Vercel's State of Production AI 2026 report tracks how teams ship and monitor LLM apps in prod.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "3e42986f3c103053": {
+  "label": "MAKE",
+  "reason": "open_source_release",
+  "importance": 4,
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Cloudflare open-sourced its security-audit skill (80k+ GitHub stars) built from real bugs their team found. Hook: 'Cloudflare just open-sourced the exact AI skill that finds real security bugs!'",
+  "timing": "NOW",
+  "evergreen": 4,
+  "notes": "- Cloudflare released open-source security-audit skill for coding agents\n- Based on real production vulnerabilities and audits; surpassed 80k+ stars\n- Drop-in skill for Claude Code / developer workflows",
+  "actions": [
+   "Deep-read Cloudflare security-audit blog",
+   "Created video idea for AI security audit workflow"
+  ],
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "cea482b3fd272134": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "The Pragmatic Engineer profiles how Railway built a bare-metal cloud provider with a 48-person team.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "2a25c4215e841363": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Metaview CTO explains how the company reached 90% company-wide AI adoption.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "15853e5496e8f6b1": {
+  "label": "KNOW",
+  "reason": "tutorial",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Tech With Tim guide on learning Python for AI engineering via project-based loops instead of tutorial hell.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "d5cf2438c909614c": {
+  "label": "TEST",
+  "reason": "tutorial",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Simon Willison shows how to run local Qwen models inside Datasette to query and analyze private data.",
+  "notes": "- Uses datasette-llama-server + local Qwen 3.5 4B / Qwen 4 35B-A3B\n- Clean local-first data-analysis pattern for developers",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "cbfaedd8000c9fb7": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Meta AI chief Alexandr Wang highlights Muse agent rolling out across Messenger.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "12b74b5a9cef2886": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "DeepSeek founder Liang Wenfeng invests heavily in embodied robotics 'embryos' and physical AI.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6fb969c8718e9b8a": {
+  "label": "KNOW",
+  "reason": "open_source_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Uncensored Qwen4-35B community fine-tunes surge on Hugging Face.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "265401bcd87668d7": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Amazon Bedrock AgentCore adds policy guardrails for enterprise agent content safety.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b5b316492dd4ea93": {
+  "label": "MAKE",
+  "reason": "model_release",
+  "importance": 4,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "IndiaAI Mission releases indigenous foundation models EKA-1 (Soket) and Dhir 2B. Hook: 'IndiaAI Mission just dropped two new homegrown foundation models — here's what EKA-1 and Dhir 2B can do!'",
+  "timing": "NOW",
+  "evergreen": 3,
+  "notes": "- IndiaAI Mission released EKA-1 by Soket and Dhir 2B\n- Key sovereign-AI milestone for India's developer ecosystem",
+  "actions": [
+   "Flagged as India AI MAKE item",
+   "Included in India AI roundup"
+  ],
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "24734ee9081fdfa1": {
+  "label": "TEST",
+  "reason": "open_source_release",
+  "importance": 4,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "MiniMax open-sources MFlashKV (MIT), an SSD KV-cache engine hitting 53.8k tok/s at near-HBM speed.",
+  "notes": "- MIT-licensed SSD KV-cache engine from MiniMax\n- Hits 53.8k tokens/sec, cutting GPU VRAM bottleneck for long-context local/self-hosted inference",
+  "actions": [
+   "Deep-read MFlashKV MarkTechPost release"
+  ],
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "30d8a5c81ffbc4c4": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Latent Space AINews breaks down the personal-superintelligence race as Meta's Muse hits ~30M MAU with 32% D14 retention.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "8dc6c73187e37a06": {
+  "label": "KNOW",
+  "reason": "open_source_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "WeMM-Embedding-Omni pushes unified multimodal embedding benchmarks.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b83611109e494e01": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "r/AI_Agents debates practical evals and guardrails before granting AI agents autonomous write access.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "84fad55f484f4ec5": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "r/developersIndia thread tracks 2026 tech layoff recoveries and where displaced engineers landed.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "581fb5107c197d0c": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "9 YOE Microsoft SDE-2 (45 LPA) struggling for interview callbacks sparks r/developersIndia hiring-freeze debate.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "9a0fc4916042092f": {
+  "label": "KNOW",
+  "reason": "open_source_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Developer builds a 1-3 KB procedural 3D graphics engine for iOS in r/SideProject.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "bf24a6d966b764dc": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "r/ExperiencedDevs debates estimation pressure and why 'AI slop' reflects org incentives more than tools.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "6bd0de4453d79f42": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "r/webdev report: AI scraper bots hit a site 350,000+ times in 24h vs only 100 real human fetches.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b14f763931f0b0c4": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "r/ExperiencedDevs thread examines whether companies are still hiring junior engineers in the AI-coding era.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "0fe88f8a8e478ee1": {
+  "label": "KNOW",
+  "reason": "tutorial",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Simon Willison demonstrates Qwen 3.5 4B & Qwen 4 35B-A3B running locally inside Datasette Agent.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "b31215fb888d5696": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Sebastian Raschka explains why core coding fundamentals remain essential when steering coding agents.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "5340aafb54a04f67": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Nathan Lambert explains why measuring AI productivity in real orgs is far harder than single-player evals.",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ },
+ "54f21e3ea5ee5622": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Ex-Meta engineer Jean Lee discusses why core coding fundamentals still matter when steering AI tools.",
+  "notes": "- Competitor video angle: career reassurance for devs wondering if coding is still worth learning in the AI era (based on title/description).",
+  "analyzed_at": "2026-12-10T06:47:07Z"
+ }
+}
