@@ -1,6 +1,74 @@
 [
  {
   "status": "new",
+  "created_at": "2026-12-11T06:56:54Z",
+  "history": [],
+  "id": "2026-12-11-learn-ai-fast-programmatic-tool-calling-t3",
+  "type": "months",
+  "timing": "NOW",
+  "title": "Learn AI as Fast as Possible: Programmatic Tool Calling & Running Claude, Codex + Gemini Together",
+  "angle": "Show developers how GitHub Copilot's JS `run_program` loop and T3 Code's multi-agent handoff eliminate round-trip waste.",
+  "outline": [
+   "Hook: Instead of burning 10 LLM round-trips per task, GitHub Copilot now lets the model write one JS loop (`run_program`) to batch & filter tool calls",
+   "How T3 Code orchestrates Claude Opus 5.5, Codex, and Gemini 4 Neon in one open-source workspace with 1%-limit auto-handoff",
+   "Why subscription arbitrage ($1.1k/mo subs burning $8k/mo API value) is peaking—and what Google's $200 3P cap signals",
+   "Practical workflow: prompt rules to stop agents guessing before you approve the plan"
+  ],
+  "items": [
+   "0da1feeede5df020",
+   "9416038a69ee1cb0",
+   "0bf0e25fe5e46e42",
+   "9cd804d45010533a"
+  ],
+  "updated_at": "2026-12-11T06:56:54Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-11T06:56:54Z",
+  "history": [],
+  "id": "2026-12-11-indic-shift-and-qwen-svg-open-source",
+  "type": "months",
+  "timing": "NOW",
+  "title": "Indic Shift Cuts Tokens Across 22 Indian Languages + Alibaba Qwen-SVG Unifies Media as Code",
+  "angle": "Spotlight two high-utility open-source releases: Chariot's Indic Shift for Indian devs and Qwen-SVG for multimodal code generation.",
+  "outline": [
+   "India dev problem: regional-language prompts (Hindi, Telugu, Tamil) inflate token bills 2-4x",
+   "How Chariot's open-source Indic Shift compresses token usage across 22 Indian languages",
+   "Alibaba Qwen-SVG: generating images, video, text, and audio as editable code (1,704 GitHub stars)",
+   "Plus: Qwen 4 offloading 20B parameters to SSD/RAM and Cloudflare Artifacts scaling to 40M free Git repos"
+  ],
+  "items": [
+   "3a7b0ec122a36844",
+   "1fd2b36c9cab570d",
+   "2476f10516461c30",
+   "cc1f504dfca4894f"
+  ],
+  "updated_at": "2026-12-11T06:56:54Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-11T06:56:54Z",
+  "history": [],
+  "id": "2026-12-11-gemini-transcribe-1-and-open-weight-trace-bill",
+  "type": "hype",
+  "timing": "NOW",
+  "title": "Google Drops Gemini Transcribe 1 — While US 'TRACE' Bill Targets Open-Weight AI Models",
+  "angle": "Contrast Google's real-world STT launch with the leaked US bill & Pragmatic Engineer report on closed labs lobbying against open weights.",
+  "outline": [
+   "What launched: Gemini Transcribe 1 (459 HN pts) for noisy real-world audio alongside QVAC's offline <1B VisionPsy2",
+   "The policy clash: US draft TRACE bill proposing KYC and limits on capable open-weight AI downloads",
+   "Why open-weight teams (Ai2 Olmo 72.6B, Nathan Lambert, Sebastian Raschka) are pushing back",
+   "What Indian devs & startups should watch if closed-lab regulation tightens"
+  ],
+  "items": [
+   "251b32a444fe1b03",
+   "64acd284559a8e92",
+   "fbabdba35943df31"
+  ],
+  "updated_at": "2026-12-11T06:56:54Z"
+ },
+ {
+  "status": "new",
   "created_at": "2026-12-10T06:50:13Z",
   "history": [],
   "id": "2026-12-10-learn-ai-fast-agent-harness-cleanup",

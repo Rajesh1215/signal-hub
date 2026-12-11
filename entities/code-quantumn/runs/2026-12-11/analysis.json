@@ -1,0 +1,1365 @@
+{
+ "b3ca976157447bbd": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "4d4a9c4ef0622181": {
+  "label": "STUDY",
+  "reason": "research_paper",
+  "importance": 4,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "OpenAI & Ligo Biosciences launch CryoAnalysisBench (100 cryo-EM tasks), showing GPT-6.2 Astra matches expert molecular reconstruction on simpler structures.",
+  "notes": "- Deep-read OpenAI research post (Dec 10, 2026): CryoAnalysisBench evaluates agentic cryo-EM reconstruction\n- GPT-6.2 Astra matches human experts on simpler structures, highlighting real scientific-agent progress",
+  "actions": [
+   "Deep-read OpenAI CryoAnalysisBench announcement"
+  ],
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "ef0f5ccfc880b70c": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Google updates SynthID Detector to verify C2PA Content Credentials and launches the Verify AI API.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "571cd911b9da0f3c": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Google Playground expands no-code browser game building to 30+ countries and 40+ languages.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "40510348a3359fa2": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Google Search Live adds synchronized visual responses alongside voice conversations.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "4d5a86f472e60def": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "a7e595712c782932": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "90d048fbfe4eab32": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Anthropic publishes updated frontier AI risk report evaluations.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "00167c8d563fb101": {
+  "label": "STUDY",
+  "reason": "open_source_release",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Hugging Face details the open training datasets powering Nvidia's Nemotron models.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "0d5b2dc93275f430": {
+  "label": "TEST",
+  "reason": "open_source_release",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Phonon TTS open-weights speech model adds support for 15 languages.",
+  "notes": "- Multilingual open-weight TTS covering 15 languages; worth testing for voice-agent pipelines",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "b1cb4a6f4e5a545f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "2edfcfd376bf9a07": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "18a50e9add677b25": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "bdfc08617ec9f4cd": {
+  "label": "KNOW",
+  "reason": "research_paper",
+  "importance": 2,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Microsoft Research highlights its NeurIPS 2026 papers and engineering work.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "c0e89333e876983a": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "0da1feeede5df020": {
+  "label": "MAKE",
+  "reason": "feature_update",
+  "importance": 4,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "GitHub Copilot adds Programmatic Tool Calling (public preview across CLI, VS Code, SDK): models write a sandboxed JS program (`run_program`) to chain/filter tool calls in one turn. Hook: 'GitHub Copilot just cut agent round-trips by letting models write JS tool-calling loops!'",
+  "timing": "NOW",
+  "evergreen": 4,
+  "notes": "- Deep-read GitHub Changelog (Dec 10, 2026): public preview in Copilot CLI (v1.0.123+), app (v1.7.0+), VS Code (v1.150.0+), SDK (v2.0.11+)\n- Instead of returning after every tool call, model runs a restricted JS loop (`run_program`) to batch calls, loop, and filter outputs\n- Cuts round-trips, context noise, and token spend",
+  "actions": [
+   "Deep-read GitHub Changelog programmatic tool calling",
+   "Created coding-agent efficiency video idea"
+  ],
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "4d5f81b0c72d5382": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "GitHub Issue Artifacts reach GA so devs can attach agent plans and research directly to issues.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "e5dac2714ddd4af1": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "0441d2ff2f0b6d51": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "GitHub Desktop 4.0 ships with per-account commit authorship and Copilot-assisted multi-commit grouping.",
+  "notes": "- Deep-read GitHub Changelog (Dec 10, 2026): fixes work/personal email mix-ups and auto-groups changes into focused commits",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "6948b6fabfcf94c9": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Image generation inside GitHub Copilot chat reaches general availability.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "14e4cb322cf2fb07": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "OpenAI API changelog adds Training updates alongside Decisions API and GPT-Live docs.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "934109e6f263a4a3": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Claude Code v2.1.345 lets users resume failed/stopped `/workflows` (press `p`) without re-running finished agents.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "c3e5894073d7fc5f": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Ollama v0.40.22 expires unused MLX KV-cache disk checkpoints after 24 hours by default.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "457c7bfdc9ea325d": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "b170726dec30f473": {
+  "label": "KNOW",
+  "reason": "open_source_release",
+  "importance": 2,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Ideogram-4.6-dev-Comfy trends on Hugging Face for ComfyUI image-to-image workflows.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "4b48ee1cd38ee715": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "9eacd5032315a87b": {
+  "label": "STUDY",
+  "reason": "security_incident",
+  "importance": 3,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Meta Engineering explains how Oblivious HTTP (OHTTP) shields WhatsApp and Messenger metadata privacy.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "11b3b6cf0c35c76d": {
+  "label": "KNOW",
+  "reason": "security_incident",
+  "importance": 2,
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Security researchers warn Meta's Muse agent expands consumer phishing and cybercrime attack surfaces.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "36be2da01d4b02e5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "8e70b71cdeb2e84f": {
+  "label": "KNOW",
+  "reason": "benchmark_claim",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Benchmark tracks 36 hosted million-token models with Llama 4 Scout leading at 1.3M tokens.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "d9071b082e619b37": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "60b4195a601af4f7": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "b329b1fa6c047090": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "47bedc6079044d14": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "NetEase Youdao launches LobsterAI 3.0 on DeepSeek's harness with 64% faster mobile agent runs.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "9f4a3f0207792290": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "e859277ef2f55bc5": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "DeepSeek reportedly weighs a $250B IPO valuation targeting an early-February Shanghai filing.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "c7f5fbed5ce26f13": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "1fd2b36c9cab570d": {
+  "label": "MAKE",
+  "reason": "model_release",
+  "importance": 4,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Alibaba introduces Qwen-SVG, unifying image, video, text, and audio generation through pure editable code (1,704 GitHub stars). Hook: 'Alibaba's Qwen-SVG generates images, video & audio as pure editable code!'",
+  "timing": "NOW",
+  "evergreen": 3,
+  "notes": "- Qwen-SVG unifies multimodal generation (image, video, text, audio) as structured code/SVG representations\n- Paired HF Daily Paper already hit 1,704 GitHub stars",
+  "actions": [
+   "Flagged Qwen-SVG as MAKE",
+   "Included in open-source AI roundup"
+  ],
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "2476f10516461c30": {
+  "label": "TEST",
+  "reason": "open_source_release",
+  "importance": 4,
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Alibaba Qwen 4 adds offloading of 20B parameters to SSD or system RAM to slash GPU VRAM requirements.",
+  "notes": "- Lets local/self-hosted Qwen 4 deployments offload 20B params to RAM/SSD, making large MoE/dense models runnable on consumer hardware",
+  "actions": [
+   "Flagged Qwen 4 SSD/RAM offload as TEST"
+  ],
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "0876c44fe925eca1": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "0e0610a220b8b6e1": {
+  "label": "KNOW",
+  "reason": "benchmark_claim",
+  "importance": 2,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Comparison of Qwen-SVG's editable code paths against Krea 3's fast raster edits.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "0e4b3cdb97f234a8": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "01f2c5bad10d9585": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "104d2379d4b2c57a": {
+  "label": "STUDY",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Apple ML introduces Knack for sample-efficient on-the-job learning on fixed-option/ranking tasks with small models.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "a956fdc174c7ec43": {
+  "label": "STUDY",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Apple ML introduces ASTRA-bench to evaluate multi-step tool-use agents with personal user context.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "34d55119fe997fe5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "96e047b1d4ecf19d": {
+  "label": "KNOW",
+  "reason": "tutorial",
+  "importance": 2,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "AWS guide to building low-latency WebRTC voice agents using Amazon IVS and Nova 2.5 Sonic.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "caa2e3677a9156af": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "520e0b79ab6f3c25": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Amazon Bedrock AgentCore adds continuous insights to cluster recurring agent failure modes.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "f286778a73d1bc1f": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Perplexity adds full Chromium browser control to its Agent API.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "2353a942afb55168": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 2,
+  "flags": {
+   "category": "product"
+  },
+  "summary": "OtterlyAI launches analytics tracking referral traffic from ChatGPT, Gemini, Claude, and Perplexity.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "56506d83c81cdfe7": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "63fb39e1450ad509": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "b03b03b23e590cc9": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "90c7edff3a3fe4a0": {
+  "label": "KNOW",
+  "reason": "benchmark_claim",
+  "importance": 4,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Claude Opus 5.5 (Max) takes #1 on Arena WebDev coding (Elo 1817) ahead of Claude Fable 5.2 (xHigh).",
+  "notes": "- LMArena WebDev leaderboard update: Claude Opus 5.5 (Max) #1 (Elo 1817, 6,167 votes), #1 in image-to-webdev",
+  "actions": [
+   "Noted LMArena WebDev #1 ranking"
+  ],
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "d8a21d1d1c56aba6": {
+  "label": "KNOW",
+  "reason": "benchmark_claim",
+  "importance": 2,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Claude Fable 5.1 (Max) enters the Arena WebDev top 10 at #10 (Elo 1742).",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "4c4f5772784d8691": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Agent Arena adds a Multimodal Index ranking agents on image and document workflows.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "ea85bed22734a8db": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "b4c14c02f87ecf59": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Sarvam AI co-founder Pratyush Kumar says India must build sovereign models and domestic token factories to retain economic value.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "21bc96903a4d2e7b": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Review of how multilingual Indian Voice AI matured across sectors in 2026.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "0b63c77ed3364dd9": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "45850a50683499c4": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "New repository highlights India's emergence as an AI services and solutions export hub for the Global South.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "b62657300617a3c4": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "NITI Aayog flags Nvidia's 85-90% GPU share as a strategic bottleneck for India's sovereign AI goals.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "d9a378bc576c4b81": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "India plans graded AI governance rules and risk checks instead of blanket licensing.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "4551df193028304c": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Nvidia stock erases its entire post-Huang-reinstatement rally amid export and governance pressures.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "c3320e49fa33a664": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Jensen Huang tells Congress Nvidia will retain ownership of overseas cloud systems and run physical inspections to stop chip diversion.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "a4f26ee769fa0742": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "14-year Google engineer Jeff Klingner resigns publicly over military AI weapons shift and 'reckless pace.'",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "8315b0a38bbbae5d": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Gemini in Chrome now auto-applies saved AI skills and lets users attach reference files to instructions.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "fd904289b2ca96bd": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Instinct brings its AI assistant natively into Google Messages via RCS with no app download.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "a90af792e6c88433": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Meta's Muse AI agent adds integrations with Adobe, HubSpot, Airtable, Xero, and Zendesk.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "feebad7c11b26cef": {
+  "label": "KNOW",
+  "reason": "tool_release",
+  "importance": 2,
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Sunflower raises $4.2M seed for an AI email client that drafts replies in your own voice.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "9445941ead89c8d2": {
+  "label": "TEST",
+  "reason": "open_source_release",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Sakana AI open-sources AutoSim, turning physical data into readable executable physics simulation code.",
+  "notes": "- Lowest final-step error on 9 of 20 physics benchmarks; turns raw physical measurements into clean Python simulators",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "9a1d660291fe494a": {
+  "label": "STUDY",
+  "reason": "security_incident",
+  "importance": 3,
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Mend.io 2026 AppSec report (500 practitioners): AI accelerates code output, but dependency sprawl and security backlogs are outpacing AppSec teams.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "4cebd8172f58bf5a": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Latent Space x Syntax.fm deep-dive on how Lovable engineered its $13B vibe-coding architecture.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "3479fd57344a229f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "ef669926a6bdf484": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "986bb0c3c57ba2b6": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "c767910ccbc32187": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "f342071f7d6b5f58": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "712340e4b9484c8a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "e9b8987bebfc4946": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "abd7302af751705b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "f8fde1cb7b7a2049": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "7d13ab61b3b26c57": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "251b32a444fe1b03": {
+  "label": "MAKE",
+  "reason": "model_release",
+  "importance": 4,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Google launches Gemini Transcribe 1, a dedicated high-accuracy speech-to-text model (459 HN pts). Hook: 'Google just dropped Gemini Transcribe 1—and Hacker News is buzzing about it!'",
+  "timing": "NOW",
+  "evergreen": 3,
+  "notes": "- Dedicated speech-to-text model from Google DeepMind built for noisy real-world audio\n- Top Hacker News discussion (459 pts, 254 comments)",
+  "actions": [
+   "Flagged Gemini Transcribe 1 as MAKE"
+  ],
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "64acd284559a8e92": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 4,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Draft US 'TRACE' bill backed by closed labs would impose KYC and restrict powerful open-weight AI models (218 HN pts).",
+  "notes": "- Deep-read Pragmatic Engineer + HN discussion: proposed TRACE bill aims to restrict capable open-weight releases via KYC/thresholds",
+  "actions": [
+   "Deep-read Pragmatic Engineer Pulse on TRACE bill"
+  ],
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "143cab4b368ac08c": {
+  "label": "KNOW",
+  "reason": "open_source_release",
+  "importance": 3,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Grafana introduces open-weight AI models purpose-built for observability logs and metrics (207 HN pts).",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "3a36b71480e626d7": {
+  "label": "KNOW",
+  "reason": "research_paper",
+  "importance": 2,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Object Anchor generates photorealistic video from coarse 3D renders with tight spatial control.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "de19ef5e53501f28": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "00b0b788b72d2dcf": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "0bf6e3f032736502": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "c9855056c83146d0": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "2f6ea217094070cb": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "ec241e46b707399e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "9f744a07f876939a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "2d5bb6a315583eb8": {
+  "label": "TEST",
+  "reason": "open_source_release",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "koala73/worldmonitor trends on GitHub (+239 stars/day) as an open-source global intel dashboard + MCP server.",
+  "notes": "- Open-source REST API + MCP server tracking live geopolitics, shipping chokepoints, and country risk",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "9e02704eb963ff5d": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "d38458d3d490134c": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "43fb7fe6d066fed4": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "4c9b608396988fd3": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "HappyWan and HappyWan Prime video models are now live on Vercel AI Gateway.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "68bf3f728c723e99": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "753d19b767b504b7": {
+  "label": "STUDY",
+  "reason": "tutorial",
+  "importance": 3,
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "ByteByteGo visual guide to the full spectrum of distributed data consistency models.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "f635b9165a9b1886": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "7d437d74a4f38376": {
+  "label": "KNOW",
+  "reason": "explainer_angle",
+  "importance": 2,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "3Blue1Brown reflects on fractal intricacy emerging from simple mathematical expressions.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "30a3f3c9bbc24548": {
+  "label": "KNOW",
+  "reason": "tutorial",
+  "importance": 2,
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "IBM Technology short on why hardcoded credentials remain a top security breach vector.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "96f6c08669de153b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "721d4e5fe1f311ef": {
+  "label": "KNOW",
+  "reason": "tutorial",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Simon Willison demos repeatable SQLite schema migrations in sqlite-utils 4.3.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "89ed90488dee81d6": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "b863de4b81423700": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "768ea1cac30103f1": {
+  "label": "SKIP",
+  "reason": "rumor",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "0ac7606b39e3c4ba": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "484ba74e5e5ae2b1": {
+  "label": "KNOW",
+  "reason": "feature_update",
+  "importance": 2,
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Coverage of Meta's Muse booking/email integrations and India rollout timeline questions.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "e9971c874ec19d48": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "edc3edaaa589fc2c": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "b1792bd934b53e16": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "9e69d571533a9205": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "77787c6beda82237": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "c4479f753d3d9d83": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "7ea18599f8829608": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "4af7753133a5e9b2": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "1a48c12440bc9ce9": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "3b9e330cc760c43f": {
+  "label": "KNOW",
+  "reason": "tutorial",
+  "importance": 2,
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Guide to running Alibaba Qwen 4 locally on Apple Silicon Mac Studio M4 Max.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "334c509906caa59d": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "43927f21dea7bff8": {
+  "label": "KNOW",
+  "reason": "security_incident",
+  "importance": 3,
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Warning that website 'Ask AI' buttons can silently inject persistent memory prompts into chatbots.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "7bcdaa9ebcdb3743": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "fa3c6d51a1c7e8a4": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "6123753b17aa34ad": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "c5be0c47d12dd14b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "b870f88683b257e5": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "4e0be7c65f19e91f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "1ef021863aa445ec": {
+  "label": "KNOW",
+  "reason": "open_source_release",
+  "importance": 2,
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Artex open-source autonomous penetration testing agent draws 98 HN points.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "82405021c26b4988": {
+  "label": "STUDY",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Multi-LoRA training paper removes inter-GPU sync stalls for concurrent multi-tenant fine-tuning.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "b460d695194afbbc": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "a8eeeb8e76530035": {
+  "label": "STUDY",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Search-Engine Bench tests whether coding agents can autonomously build performant search engines.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "3c674188a26033ca": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "7e269eaac785f719": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "041394d49d482a4d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "7580d6e060b98fb2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "5e9ce1319e66b75b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "b6982fa22226c5e7": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "r/ClaudeAI pushes back on sensational 'Gaberil' secret-language headlines, noting early RL CoT drift is routinely trained out.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "8d1999c068b109ba": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "'Claudomorphization' thread (1,281 pts): Claude increasingly answers humans like another LLM due to synthetic/agent training.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "b130fe22d349214c": {
+  "label": "KNOW",
+  "reason": "open_source_release",
+  "importance": 3,
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Ai2 clarifies 72.6B / 4.1B active MoE trained on 3,072 TPUs is the next fully open multimodal Olmo model.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "15fff54eb4553c1b": {
+  "label": "KNOW",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Swiss Re 220.7M-mile study finds Waymo cut bodily injury liability by 95.2% vs human drivers.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "13e1a7435e4105b2": {
+  "label": "KNOW",
+  "reason": "research_paper",
+  "importance": 3,
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Anthropic paper models superhuman AI by late 2028 in 69% of scenarios, split 44%-94% by compute elasticity.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "eb0278c013aa1a3d": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Woodworking beginner built a €3,500 terrace roof with Claude Code (2,933 pts), verified by a civil engineer in comments.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "1f171ecfd692558f": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "r/MachineLearning warns applicants about Ataraxis AI requiring unpaid 5-page bespoke research proposals.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "03c091818a0daac7": {
+  "label": "STUDY",
+  "reason": "benchmark_claim",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "500-run OSS benchmark shows small tasks are cheapest on Opus, while Haiku coding + 1 Opus review cuts cost 61%.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "c5216cf650ec4193": {
+  "label": "STUDY",
+  "reason": "tutorial",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "CLI tool (tx) searching raw Claude session transcripts with FILE:LINE citations beats RAG/agentic memory files.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "f673dbd010782f1b": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "r/AI_Agents builders warn strict per-step dollar budgets without accuracy penalties make agents skip verification.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "f21cff7197e89630": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "r/developersIndia debates firms replacing external AI coding tools with internal agents as cost-cutting vs security.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "87cf81f73d8001c2": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "r/developersIndia pushes back on startup recruiter's 2-minute resume screening rules and CTC anchoring.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "1d4a58660cad46b4": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Senior SWEs advise students to prioritize CUDA, Triton, math, and algorithms over chasing frameworks.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "3ef5ffa4b6b1994d": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "r/developersIndia warns 2.5x AI PR mandates shift bottlenecks to merge conflicts and human review queues.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "c846231fcafa691d": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "r/csMajors debates school prestige: Big Tech hires broadly, while quant and elite teams still filter by school/GPA.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "bb45c355c10fb9d7": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "r/ExperiencedDevs thread diagnoses silent Slack channels and skipped 1:1s as quiet organizational disengagement.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "a1831fb29b724945": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "r/webdev agencies note non-tech clients now invoke 'Claude Code' as an excuse to lowball dev rates.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "3c949cd019fe123d": {
+  "label": "KNOW",
+  "reason": "security_incident",
+  "importance": 3,
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Solo SaaS hit by 100+ Stripe card-testing bots in 1h; devs share email-verify-before-checkout defenses.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "45a2c8a67aaf5e01": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "PostPeer API scaled $34 to $8,675 MRR in 8 months via comparison SEO, LLM citations, and MCP integrations.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "947a8c20cb480152": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 2,
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "OSS founder audited 1,668 public GitHub forks and found 1,210 had zero commits, sparking clone-risk debate.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "47a404f1ec364e6f": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "5af7322577caac37": {
+  "label": "STUDY",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Simon Willison highlights why AI agents must expose every search query so users catch 'search smuggling.'",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "7e814a1d41c905ca": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "fbabdba35943df31": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Nathan Lambert publishes Interconnects essay opposing US restrictions and KYC on open-source AI.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "574aac4d1f2f09a6": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "6712c4a48e808f41": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Ethan Mollick notes personal agents like Dot and Duet preview how autonomous agents will work across orgs.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "7dc43bf45ab53e91": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "a2a94376931a0258": {
+  "label": "KNOW",
+  "reason": "trending_discussion",
+  "importance": 3,
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Sarvam founder Pratyush Kumar says India can offer a people-centric AI alternative if it builds sovereign models.",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "72bd7b371a80e964": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "aafb6b0a76bade3a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-11T06:38:17Z"
+ },
+ "9416038a69ee1cb0": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "NOW",
+  "evergreen": 3,
+  "flags": {
+   "category": "tool"
+  },
+  "reason": "tool_release",
+  "summary": "Riley Brown demos free open-source T3 Code running Claude Opus 5.5, Codex & Gemini 4 Neon together with auto-handoff & headless video editing. Hook: 'One free open-source app lets Claude, Codex & Gemini work together!'",
+  "notes": "- Transcript (37k chars): Free open-source T3 Code bridges existing ChatGPT/Claude/Antigravity/Cursor subs\n- Only ~10% coding: demos cross-agent research, headless video editing (Gemini 4 Neon best at cutting, Claude best visual taste), and 1%-limit auto-handoff\n- Warns on subscription arbitrage (~$8k/mo API value on $1.1k/mo subs)",
+  "actions": [
+   "Extracted 37k transcript via browser",
+   "Created multi-agent T3 Code video idea"
+  ],
+  "analyzed_at": "2026-12-11T06:56:04Z"
+ },
+ "8bb7b9e05e9e461c": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Matthew Berman demos QVAC's Apache-2.0 VisionPsy2 (850M params) running offline visual Q&A on iPhone in <4s.",
+  "notes": "- Transcript extracted: <1B models (850M outscores 4.5B peers), Apache 2.0 on HF, <4s offline iPhone inference in airplane mode",
+  "analyzed_at": "2026-12-11T06:56:04Z"
+ },
+ "86c67143d0542f6b": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Nate Herk breaks down Anthropic's newly GA Claude Duet ($500/wk promo credits, Opus 5.5, 4Cs framework) including live Macy's checkout via Link.",
+  "notes": "- Transcript (31.3k chars): Off waitlist Dec 10 (not EU/UK/CH); covers Everything, Tasks, Make, Channels, Sessions, Cloud Browser\n- Tested autonomous Link checkout ($1,000 cap, 15% promo applied on Macy's); frames Duet as EA vs Claude Code as co-founder",
+  "analyzed_at": "2026-12-11T06:56:04Z"
+ },
+ "0bf0e25fe5e46e42": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Theo exposes Google AI Ultra's 30-day third-party harness pilot cap ($200/mo API bucket vs $10.4k-$12k normal sub value).",
+  "notes": "- Transcript (22.8k chars): 30-day pilot (until Jan 9) supports AMP, FX, Hermes Agent, Pi, OpenClaw, Open Code\n- Cites SemiAnalysis sub value ($12k Claude Ultra, $10.4k Gemini Ultra) vs $200 3P cap",
+  "analyzed_at": "2026-12-11T06:56:04Z"
+ }
+}
