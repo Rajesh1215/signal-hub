@@ -1,0 +1,809 @@
+{
+ "c5f6737cbcc47105": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "weightspacelabs/theta-3B is trending on Hugging Face; lightweight 3B open-weight model.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "858417cc64c93db5": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "59a96408ddf72e9c": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "505451aba23c7e55": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3bca6b2e5c015e03": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Comparison of Ollama, LM Studio, and vLLM local runtimes from $0-$500 setups.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "400e79fa41279f16": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c72330506511903a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "17ad5f49f788a5c4": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "MiniMax self-hosted DeepSeek-V4.1-Flash in-house, cutting subscription token costs by 70%—shows open-weight inference economics.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "12f910bf7636f2cd": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "4e151977414a9c17": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Kimi, MiniMax, and Chinese AI labs adopt Huawei Ascend chips alongside DeepSeek.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "91289287c03dffe6": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "8a1822c0ffdce54d": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "ANYTIME",
+  "evergreen": 4,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "A developer booted Alibaba's Qwen AI directly off a 16 GB USB stick on an RTX 3090 at 105 tok/s with no OS or CUDA installed. Hook: 'No Windows, no Linux, no CUDA—just a 16GB USB stick running Qwen at 105 tokens/sec.'",
+  "notes": "- Demonstrates bare-metal local LLM inference without OS/CUDA overhead\n- Great hook for local-AI students.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "836c7d0f82428f4f": {
+  "label": "TEST",
+  "importance": 4,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Alibaba announced Qwen-SVG, generating images, animations, text, and audio as a single editable SVG code file.",
+  "notes": "- Testable code-as-media generation workflow (SVG + animation + audio)\n- Huge potential for motion graphics and web developers.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "bd1729f75d99f65b": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c3b3726b08ece742": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "e525ada8a14abcc7": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Qwen captured 26% of new Ollama pulls this year vs Meta's 13%, showing open-weight developer shift.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a2134834a5292c31": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a0c77b86e0a4447f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ac83377903601805": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a9887808d160cf7d": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "1b10fc4786f1c290": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "d2e3a2b053a5bbfd": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "5b8a5d4c51883f5c": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "49d0633e2d60674d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "RTX 5090 benchmarks show 8% to 37% gains over RTX 4090.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "b69bd36cd23c273b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c4bcc4b23da239a7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "TechCrunch: Apple's 2027 roadmap includes smart glasses and expanded iPhone lineup.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "e7a59856b5761d53": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "43ae986bc4b727b3": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3a2b50a4cdffb8d0": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Aleph Alpha released Bienenelfe-Mini, an Apache 2.0 English-German MoE with 11.9B total and 0.65B active params.",
+  "notes": "- Deep-read MarkTechPost: Apache 2.0 license, 11.9B total / 0.65B active MoE params.",
+  "actions": [
+   "Deep-read MarkTechPost release"
+  ],
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "871d35eb1d47f922": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "AI agent extracted leaked HDMI HDCP 2.x keys across 303 monitor firmwares (leaked keys, not a crypto break).",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ce735128cc4220c5": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "HN discussion: AI systems now generate the text volume of the public internet roughly every 15 days.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "fac406aca0a2e5ee": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Deterministic BitTorrent infohashes for verifying and distributing open-weight models.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c037688ac11e1474": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "cf86e19eb167e07b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "d46fdc56e0532c48": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "8fa1a9e96a3dc1d5": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "ByteByteGo free workshop on evaluating AI agents systematically.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "41993c9176399387": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Latent Space episode with Jessy Huang on reward hacking in modern RL and evals.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "b721b5d2a7f911e7": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Matthew Berman argues developers overcomplicate prompts—good beginner 'Learn AI' simplification angle.",
+  "notes": "- Angle: clear specs + examples beat bloated system prompts.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "fcdcb9f95859a59b": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Cole Medin shares 15 practical Claude workflows for 2027—useful reference for student/dev productivity.",
+  "notes": "- Angle: pick 3-4 free/reproducible workflows for Indian devs.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "42e49bbb958582cd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Simon Willison's shot-scraper video CLI lets coding agents record video demos of web apps they build.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "58bf08b82d8995c6": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Simon Willison highlights GPT-6.3 Astra's leap in programmatic video creation and 3D modeling.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "cdc292d543022ee7": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3407c07d99258e88": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "91b84976d8012960": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Meta AI reconstructs rough visual scenes from human fMRI brain scans.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "96a6ff19193cd05b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Anthropic CEO Dario Amodei warns chip/social execs underestimate AI unpredictability.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "1cd7f1211595c5ed": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "eb14e99b442f6162": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Clarifying what is verified vs rumored on Pentagon DeepSeek restrictions for US defense contractors.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "919a156c17ce4ee9": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ab167a65a2b575f5": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "31937b60f0b7089b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "DeepSeek outlines a three-step roadmap toward embodied intelligence/robotics.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "d9696287d797011f": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "5512b45263d680e6": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Nvidia SoloSpec speeds up Qwen 27B inference 3.65x without needing a separate draft model.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "f1a1924a494bff41": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "e248942a27f25d72": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "cabc0b41aa849bab": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Analysis notes Opus 5.5 accounts for 3% of token traffic yet leads enterprise spend.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "e94893658482196c": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "GPT-6.3 Astra (Max) debuted at #1 on the Arena WebDev coding leaderboard.",
+  "notes": "- Official LMArena ranking milestone (403 on direct fetch; verified via OpenAI launch & HN).",
+  "actions": [
+   "Attempted Arena fetch (403); verified via OpenAI launch"
+  ],
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "6128b788b0d6ec0d": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Industry debate on how junior developers become senior engineers when AI handles boilerplate coding.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "234fcc364dd18554": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3d5735762d401905": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "805e208edaf350bd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Huawei shipped 1M+ Ascend AI chips in 2026 and targets 10x scale by 2031.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "bb0b5e76816b12ae": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "b170f01ef1d22b31": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Opinion on scaling India's AI mission globally.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "4784b6e6da1c9518": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "Analysis of India's AI compute and R&D funding gap.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "9e360846a82bfd53": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "HN thread: younger viewers are actively tuning out generic AI-generated video slop.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "783c95b5d45b80ab": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "4e90f25bcea2c82d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "828a1be902f3d888": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "4864db909dadfcb0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "bf293430cab59d9e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0beacb62109c27f4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AnyTool-Agent paper: execution-grounded policy optimization for API tool use in data-scarce setups.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "8f0e53b6d33f672c": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "HF Daily Paper analyzing when transformers can be linearized without retraining via random feature approximations.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "695a35e09337c38c": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Qwen-Image-2.1 paper: fast, open foundation model for general image generation.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "458451a91a169666": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "dev.to guide on observability and guardrails for multi-agent coding teams.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "550e9b9799d6c7b3": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "d2525d15d1a6d1aa": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "r/GeminiAI: Artificial Analysis Omniscience benchmark flags GPT-6.3 Astra at 64% hallucination rate vs Gemini 4 Neon's 14%—important caveat.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "007a373504d9e96a": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "319e815ec7c7b97d": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "OpenAI preprint 'Arithmetic Tensor Geometry' outlines a formal approach to the Extended Riemann Hypothesis, abc, and Schanuel conjectures.",
+  "notes": "- Pairs with Lean 4 formal verification check in `c90aceebd1855c57`.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "f4f097c1f4227641": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Physicist spent under $100 in AI vision tokens to audit 86,000 figures across 14,000 Alzheimer's papers for image duplication.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "dc29bdd3913f7876": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Qwen4-35B-A3B-Unbound v1.4 boosts local tool calling to 91.7% while cutting reasoning token overhead by 13%.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "498f1556d99b7a60": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "r/ClaudeCode developers compare Codex running GPT-6.3 Astra against Claude Code Opus 5.5 on real repos.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "6660a31a6b48855c": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "7 overlooked Claude Code CLI features: /skill-doctor, /diff, plugin eval, /fork, and Remote Control.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "584538e0ccafb119": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "r/ClaudeCode debates coding agents silently adding unrequested autonomy rules into project config files.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0ef705290ad302f9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "r/AI_Agents thread sharing practical always-on background agent workflows.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "afa2794ddd0b1d98": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Churro Document Studio: open-source OCR GUI delivering 2.6x speedup at 42 tokens/s.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3960060e6ee525e0": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "r/developersIndia hit by weekend on-call alerts during another global Microsoft Azure outage.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0d1d27e86dfbb555": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "r/csMajors: Big Tech new-grad hiring increasingly relies on intern return offers—key signal for Indian CS students.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0c4d0d68c4e11fcd": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "r/learnprogramming: why most coding tutorials fail beginners ('curse of knowledge') vs structured project-based paths like mooc.fi.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "28246ea0c784f209": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "r/developersIndia compares Copilot struggles on legacy codebases vs Claude Code on greenfield weekend apps.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "539ac1144b5f5e8e": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "r/developersIndia: junior devs pushed to 'prompt Claude without thinking' on migrations—risks skill hollowing.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "e5b8119c3129e072": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "r/webdev consensus on how Big-O matters in real production work vs interview trivia.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "662e84553382224b": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "r/SaaS case study: scaling 3k CSR pages to 25k SSR pages spiked impressions, sparking SEO spam-penalty debate.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "841ad6cd938245fd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "r/SideProject discussion on overcoming 'Shiny Idea Syndrome' to finish the last 30% and ship.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "bd49ef2252d2c69f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "r/indiehackers: MailMoose Resend alternative reached 400 users and $67 MRR in 6 weeks.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "7b6645584d9075f8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "4b2c66b6ffebc6bc": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "bb65292f9e0ea4c0": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "04b9800db0bc8fac": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Sebastian Raschka's open-weight LLM lineage chart contrasting US, Chinese, and European model families.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ba367f598b3ff144": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Ethan Mollick demonstrates GPT-6.3 Astra annotating construction drone video with inset zooms for safety checks.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "2e8d63cece067d57": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Ethan Mollick's Industrial Atlas experiment uses GPT-6.3 Astra to map AI impact across 1,012 NAICS industries.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "1521a534bae7098d": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Researchers showed game lures like Tetris delay autonomous AI cyberattackers by 45+ minutes and cut success by 21%.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "6d2e137faf18411b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0fb3cc64ebdd2dd9": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Matthew Berman reports Anthropic's internal Model 7 crossed RSP automated R&D thresholds and critiques Dario Amodei's public safety warnings vs continued scaling.",
+  "notes": "- Unreleased Model 7: 99% internal evals, 4x longer tasks, recurrent looped transformer without CoT\n- Cites Claude Mythos 5.2 pre-safety-training trace and Dwarkesh Patel RSI critique\n- Angle: separate verifiable AI architecture shifts from CEO safety theater.",
+  "actions": [
+   "Extracted full English transcript via YouTube browser view"
+  ],
+  "analyzed_at": "2026-12-14T06:13:08Z"
+ }
+}

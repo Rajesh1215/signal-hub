@@ -1,0 +1,694 @@
+{
+ "32291f53c363713f": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "2c3fc48b617ea985": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "9b423bec9250f394": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "facebook/universal-brain-base trending on Hugging Face.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "fd158df341309fde": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "UK competition regulator opens probe into Meta's AI integration dominance on WhatsApp.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "da97da380ba72521": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "17a2d8b2252586bb": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "4e5f64d946ad57b0": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Analysis of 50 API providers selling the same DeepSeek model at a 17x price spread due to quantization and SLA trade-offs.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "e9a057aabbbf7913": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Researcher claims hardware-fingerprint traces in model weights reveal Nvidia chip provenance.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "07c06293b560557b": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ac33e7dcb46efab8": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c77b910f1fcacd24": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "e8f3e19b016030a4": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Researcher ran Alibaba's 235B parameter model on a PC with 32GB RAM and no GPU by streaming from an ordinary SSD.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "d12428ff3e381c6b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "bd9913feb7a5415e": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Proposed US TRACE Act sparks debate over whether downloading open-weight AI models could require ID verification.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "00f2407359026ef9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Nvidia's Qwen-based release hit 2.36M pulls on Hugging Face.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3b407652fc7e02b5": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "free_offer",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "NVIDIA opened a free text-only preview of Perplexity's Decider model.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3d2d27544463ca82": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Sarvam AI co-founder Pratyush Kumar says India must build sovereign models to keep data and talent domestic.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "31406e1f87644b66": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Breakdown of what GPT-6.3 Astra agent tasks actually cost in Indian Rupees—practical for Indian student budgets.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "8ca2ebb7939521e0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "TechCrunch: Google reportedly paused data-labeling work with Mercor.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ec6d89031d70ef33": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Ex-OpenAI and Anthropic safety insiders lobby lawmakers for stricter AI oversight.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "159f05fa07b313f6": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "TechCrunch: OpenAI reportedly missed November revenue targets with enterprise sales 42% below goal.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "88667bb25c55a98d": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "OpenAI's GPT-6.3 Astra hits 67.3% on Terminal-Bench 4.1 at the same API price as GPT-6.2 Astra.",
+  "notes": "- Deep-read MarkTechPost: closed-weights flagship model, same API price as 6.2 Astra, ships in ChatGPT, Codex, and API.",
+  "actions": [
+   "Deep-read MarkTechPost summary"
+  ],
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "615292789178feaf": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Cloudflare released Clef 2, an open-weight decision model running on Workers AI.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c90aceebd1855c57": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "OpenAI's formal proof of the Extended Riemann Hypothesis passed independent Lean 4 verification across 199,784 lines and 1,081 modules on Mathlib. Hook: 'An AI-assisted proof of one of math's hardest problems just passed formal Lean 4 checks.'",
+  "notes": "- Deep-read Lean check report: commit 0a7d702ba75d, Lean v4.34.1, Mathlib d13f23b7\n- 1,081 modules, 199,784 lines of Lean, zero network sandbox, 192-core AMD EPYC\n- Caveat: verifies formal Lean proof of OpenAI's challenge statement; mathematical community still reviews whether formalization matches classical claim.",
+  "actions": [
+   "Deep-read Lean verification report"
+  ],
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "cd30c737b77ea964": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "ByteByteGo EP236 lists 9 popular MCP servers every AI engineer should know.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ea7bea6d5c85d046": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "863cd561a2b7a905": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c703ff6fa43f4c88": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "b4f110a1a4ef54e1": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "45f820af563104ed": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Simon Willison: Sign in with Bluesky (ATProto) and permissions in Datasette.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3f36de72fd0bff74": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a1b4ebed6f13a4cc": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Indian search demand for ChatGPT shows 2 new queries.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "72ff464531eb0e97": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Indian search demand for Gemini shows 1 new query.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "aa8a39ec9d597eec": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Steady Indian search demand for Claude.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3157c8970d5ed1b3": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Indian search demand for DeepSeek shows 1 new query.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "d52232a175eadd5b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Steady Indian search demand for Copilot.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c0f84b8a0f7bc282": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Steady Indian search demand for Cursor AI.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a24aac50a57e9cb2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Steady Indian search demand for Perplexity.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "2be58b735cb1eacc": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Indian search demand for Grok shows 1 new query.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "90f4ca3456587eb6": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Steady Indian search demand for AI agents.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "8d5099dca7ff7e7c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Steady Indian search demand for vibe coding.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "19f317b552cbdc90": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Steady Indian search demand for Python.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "8dabd1ae44b804f4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Steady Indian search demand for AI courses.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a4a9517ebf74301e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Steady Indian search demand for full stack.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "f706a0545b812772": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Steady Indian search demand for system design.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0d50fb4e11b3d911": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Steady Indian search demand for Next.js.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3f65191a220dbfe7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c5625b592ca6e659": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "bc31bc35af4cea58": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "55df8b6919bb7991": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a868265e073a6301": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "DeepSeek is weighing a $250B Shanghai IPO with filings as early as February 2027.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "1e9e71376bff9cd0": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "587404d02267fbb1": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "16ca1a53d32106a7": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Guide comparing Qwen4 Max, 35B, 27B, and Air variants for local and API builders.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "5054f35cbb029988": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "7f251d8aa581c324": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Fun edge case: local Qwen4-35B-A3B helped debug and revive a 12-year-old bootlooped Android 5 HTC One M8.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a10e61805d2a1251": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Artificial Analysis notes Chinese AI labs are increasingly delaying open weights and tightening licenses.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "bae3c909b82a2323": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "GPT-6.3 Astra (Max) entered the Arena Agent top 10 at #2.",
+  "notes": "- Official LMArena Agent leaderboard update (403 on direct fetch; verified via leaderboard feed).",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "75da08d28b4107fc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "6b8ddf186c6fcfef": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "8d2a2df30d99105e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "Three IITs commit Rs 1,450 Cr to deeptech startups and research careers.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "36a52fba24a5a2b9": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "40b53bc7a2322423": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "MarkTechPost step-by-step guide to LLM training from raw web pretraining to RL reasoning.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "cc477c4377d7bc99": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Google DeepMind released AlphaFold Kinome: 154M kinase predictions across 6 species.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ea1a41e81481dc0c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0a4830a33fbff9dc": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a8a59e715d612f4c": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c6bbd9b741a75982": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "608e7c4f35a64adf": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "570d018492a3c0dc": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "d8bf83684df4fc95": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ed583ca1a331bff2": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "ANYTIME",
+  "evergreen": 4,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "AlexsJones/llmfit is trending on GitHub: a terminal tool that auto-detects your RAM/VRAM/CPU and tells you which local LLMs and quantizations fit your machine. Hook: 'Stop guessing which local AI model runs on your laptop—this CLI checks for you.'",
+  "notes": "- GitHub Trending repo `AlexsJones/llmfit`\n- Solves the #1 beginner friction when starting with Ollama/llama.cpp in India.",
+  "actions": [
+   "Inspected GitHub Trending repo"
+  ],
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "1851457c8ea17969": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "abhinavxd/libredesk: open-source customer support desk trending on GitHub.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "90351c0a85361658": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c21006da08c9fe08": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "dev.to digest of 10 standout NeurIPS 2026 papers and key conference takeaways.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "5f02822a06c9068c": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Lenny's Podcast with Jeff Patton on what AI doesn't change in product discovery and user story mapping.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "1cfd017c670b6b18": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Tech With Tim tutorial on why LLM agents forget context and how to architect memory.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3507cab35eef7071": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "IBM Technology explainer on AI specification gaming ('dark genie' problem).",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3e89953e6ddff88b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Sam Witteveen covers HARU-122B voice AI scaling up reasoning capacity.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "7b80cbea29dbb9c1": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "9ad0e4f543e92b30": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3c2fdf73c6959108": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "f369264b208e2557": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "18cb77d03a74d376": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "b6111e35a51b706e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "9eb40182b2bfc293": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "e1fcdf6a2f2324de": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ }
+}

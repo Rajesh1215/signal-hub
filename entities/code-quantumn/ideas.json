@@ -1,6 +1,93 @@
 [
  {
   "status": "new",
+  "created_at": "2026-12-14T06:11:34Z",
+  "history": [],
+  "id": "2026-12-14-gpt63-astra-persistent-mode",
+  "type": "hype",
+  "timing": "NOW",
+  "title": "GPT-6.3 Astra just dropped with Persistent Mode — what actually changed for builders",
+  "angle": "OpenAI's GPT-6.3 Astra hits #1 on Arena WebDev and Terminal-Bench 4.1 at the same API price, adding Persistent Mode and 3D/video coding.",
+  "outline": [
+   "What launched: GPT-6.3 Astra in ChatGPT, Codex, GitHub Copilot, and Vercel AI Gateway",
+   "The real benchmarks: Terminal-Bench 4.1 & Arena WebDev #1 at 1/10th Claude Fable's cost/task",
+   "What Persistent Mode unlocks for overnight refactors (70 subagents, multi-hour tasks)",
+   "The catch: AA-Omniscience flags 64% hallucination rate vs Gemini 4 Neon's 14%—verify outputs"
+  ],
+  "items": [
+   "802de4926d9ccdd1",
+   "e94893658482196c",
+   "216e7dad97c2a87a",
+   "d2525d15d1a6d1aa"
+  ],
+  "updated_at": "2026-12-14T06:11:34Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-14T06:11:34Z",
+  "history": [],
+  "id": "2026-12-14-openai-erh-lean4-proof",
+  "type": "months",
+  "timing": "NOW",
+  "title": "An AI-assisted proof of the Extended Riemann Hypothesis just passed Lean 4 checks",
+  "angle": "OpenAI's formalization spans 199,784 lines of Lean 4 across 1,081 Mathlib modules—showing how formal proof checkers are transforming math and code verification.",
+  "outline": [
+   "What the Extended Riemann Hypothesis is and why it matters to math and cryptography",
+   "What 'passes Lean 4 check' actually means (1,081 modules, 199,784 lines, zero-network sandbox)",
+   "The crucial caveat: Lean verifies the formal statement matches the proof, mathematicians still audit the statement",
+   "Why formal verification + AI is a superpower for bug-free systems"
+  ],
+  "items": [
+   "c90aceebd1855c57",
+   "319e815ec7c7b97d"
+  ],
+  "updated_at": "2026-12-14T06:11:34Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-14T06:11:34Z",
+  "history": [],
+  "id": "2026-12-14-series-learn-ai-local-llms-llmfit",
+  "type": "evergreen",
+  "timing": "ANYTIME",
+  "title": "How to run local AI on ANY laptop without guessing (Learn AI as Fast as Possible)",
+  "angle": "Students struggle to know which open-weight model fits their RAM/VRAM—tools like `llmfit`, MoE (`35B-A3B`), and 10GB fine-tuning solve that.",
+  "outline": [
+   "Why students burn time downloading models that OOM on 8GB/16GB laptops",
+   "How `llmfit` auto-detects RAM/VRAM and picks the right model + quantization",
+   "What `35B-A3B` means: why Mixture-of-Experts runs fast on normal laptops",
+   "Bonus: how KTransformers fine-tunes 671B models on 10GB VRAM and booting Qwen from USB"
+  ],
+  "items": [
+   "ed583ca1a331bff2",
+   "8a1822c0ffdce54d",
+   "038241e2733e1a66",
+   "fc6c31fc537a663f"
+  ],
+  "updated_at": "2026-12-14T06:11:34Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-14T06:11:34Z",
+  "history": [],
+  "id": "2026-12-14-qwen-svg-code-as-media",
+  "type": "months",
+  "timing": "SOON",
+  "title": "Qwen-SVG generates images, animations, and audio inside a SINGLE SVG code file",
+  "angle": "Instead of opaque raster pixels, Alibaba's Qwen-SVG outputs editable code for motion graphics—a huge workflow shift for frontend and video devs.",
+  "outline": [
+   "Raster AI (pixels) vs Vector/Code AI (editable paths, CSS/JS animation)",
+   "How Qwen-SVG packs visuals, motion, text, and audio into one SVG file",
+   "Where it fits for web developers, UI icons, and programmatic motion graphics",
+   "What we'll test hands-on next: complex layouts vs clean SVGs"
+  ],
+  "items": [
+   "836c7d0f82428f4f"
+  ],
+  "updated_at": "2026-12-14T06:11:34Z"
+ },
+ {
+  "status": "new",
   "created_at": "2026-12-11T06:56:54Z",
   "history": [],
   "id": "2026-12-11-learn-ai-fast-programmatic-tool-calling-t3",

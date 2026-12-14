@@ -1,0 +1,1134 @@
+{
+ "802de4926d9ccdd1": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 2,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "OpenAI launched GPT-6.3 Astra with Persistent Mode, native audio/video, and #1 WebDev scores—beating Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at 1/10th Fable's cost. Hook: 'OpenAI just dropped GPT-6.3 Astra with Persistent Mode at the same API price.'",
+  "notes": "- Deep-read OpenAI release: Terminal-Bench 4.1 leader over Gemini 4 Neon and Claude Fable 5.2 (at 1/10th Fable's cost/task)\n- Features Persistent Mode, native audio/video, improved 3D/Blender & coding\n- Available in ChatGPT, Codex, GitHub Copilot, and Vercel AI Gateway.",
+  "actions": [
+   "Deep-read OpenAI GPT-6.3 Astra launch post"
+  ],
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "283319f4e0959814": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Mozilla used OpenAI's GPT-6 Cyber to uncover 146 Firefox bugs (17 high-severity) in 3 weeks of live testing.",
+  "notes": "- Deep-read OpenAI case study: 146 bugs in ~3 weeks, ~8x increase in 2026 security discovery rate.",
+  "actions": [
+   "Deep-read OpenAI/Mozilla case study"
+  ],
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "17822a947e8e92e3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "216e7dad97c2a87a": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "feature_update",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "GPT-6.3 Astra is rolling out in GitHub Copilot across VS Code, CLI, JetBrains, and mobile for Pro+, Max, Business, and Enterprise.",
+  "notes": "- Deep-read GitHub Changelog: uses fewer tokens/steps on terminal tasks; catches ~2x more code review bugs than GPT-6.1 Sol.",
+  "actions": [
+   "Deep-read GitHub Changelog"
+  ],
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "2c32a0d77b3db8e7": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "32cbdfaa4ac54d89": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "2c2170a1b9fdf20c": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "2c238c49d5174b29": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "6462ee3bdbccc736": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "2135b6b4a8053246": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "6db5482358c7fa18": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "4a619248557c5b10": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "feature_update",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "Claude Code v2.1.346 released.",
+  "notes": "- Official Claude Code release changelog.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "7d7ad5233fe2c24c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Meta Superintelligence Labs introduced PSIVal to benchmark personal AI agents over simulated multi-month horizons.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ae2dc6775764223f": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a31e1882620c811c": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ebd0c063ae9cffa1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "llama.cpp benchmark notes on running Qwen4-35B-A3B for local agent loops.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "e9f4af7dd75cadb7": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "07b8cd4946d3821b": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0c32c3ba3d7c6cbe": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "1909998902dd832a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c861055d874cf97a": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "fbfa3807b60afb1b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c191176baabac10b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "7233c5776cbf7731": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "36d7235163d92d97": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "98366a2ed6db05b8": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "901d5f529380f709": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "97ac30e00c34cd53": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "eb5e29d0ace35235": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "6a1dce78dfbbceb7": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0d2a0bc9700b02ea": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "German antitrust regulator warns AI shopping agents may favor platform owners.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "4ded0c846de45625": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Survey shows declining user trust in AI platforms due to accuracy/hallucination gaps.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "8f0fca15c705b85c": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "02c7050074074004": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "7cb79e145c392687": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "12b44b4e1b145a1b": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "MeitY weighs graded risk-based AI rules instead of blanket licensing in India's upcoming AI framework.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "cab657e91ff2d7f6": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "317d058ea255214b": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "caf6d07ebf622981": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Thinking Machines Lab released Inkling 2 Mini Base, a 26.4B looped MoE open base model.",
+  "notes": "- Deep-read MarkTechPost: 26.4B-parameter looped MoE pretrained checkpoint with open weights.",
+  "actions": [
+   "Deep-read MarkTechPost release"
+  ],
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ec386354ee35c547": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "9236226ac1d5719b": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "1edb60b24a217c59": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "1a0d5e806b23e12b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "d14d597e915ab1ed": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "57b98204062a2cc6": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "7fa43706bcd00a49": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "d88f6462015cf6c5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "09b3da7273f5debd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "22a71f6fc698560b": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "HN viral thread: Claude suspected a user of Kindle DRM removal on owned books and aborted its session.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "8a3fe62955ae8ef5": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c901caa072613803": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "HN: scaling evolution strategies as an alternative to RL for LLM fine-tuning.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a775b541850fbc0b": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Ask HN recommendations for foundational technical books to learn AI deeply.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a4b230961f6c8f9b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "21d1ec967824c167": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ee149748f5b818b4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "deb21dcb0989e577": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "HF paper: video world models can cheat arrow-of-time benchmarks via compression artifacts.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a00c1fa6e740a65c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a2155f6170ee6ead": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3b8d0e39f6729b94": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "57217346a1630f1b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "GoodCodeBench benchmarks AI coding agents on real repository maintainability from code reviews.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0151fb9b6b2dbc32": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "4addeaf0192269dd": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "feature_update",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Vercel will require 2FA on all accounts by Jan 20, 2027—important deadline for full-stack devs.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "97cb0b8e17166484": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "98f473d9c350be10": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "GPT-6.3 Astra is now live on Vercel AI Gateway for Next.js/AI SDK builders.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3c7c390438628215": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "ByteByteGo explainer on Domain-Driven Design (DDD) for backend architecture.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c1ef6f24f35c53b5": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Lenny Rachitsky hands-on GPT-6.3 Astra review: Codex Persistent Mode + 70 subagents refactoring 250k lines + Blender animations.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ba3cad597dd3f6a4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "YC Startup School: Aviern (F26) building autonomous cargo aircraft for regional airports.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a004496fb566deec": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "7b57863dfc9bc598": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "38ed809575080c10": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "b173fb8e1f16278c": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "6300d3305d37fe42": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "b30070d013a15eb8": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "2c8120065c398001": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Theo (t3.gg) reacts to GPT-6.3 Astra's coding/3D leap—proves strong builder hype around OpenAI's comeback.",
+  "notes": "- Angle: developer reaction to Persistent Mode and Arena WebDev #1.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "02430b20b2f98c1b": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Simon Willison adds GraphQL and agentic query assembly to Datasette.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "56f70d65173cff2e": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "d467a6b038c64f1e": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "faf3686145639697": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Indian search demand for ChatGPT shows 2 new queries.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "11746c83c6c6cf61": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Indian search demand for Gemini jumped with 4 new queries.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "27b56f494eb68061": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Indian search demand for Claude shows 3 new queries.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "94717b7b6ae79328": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Indian search demand for DeepSeek shows 3 new queries.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "aeb82783b1026446": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Indian search demand for Copilot shows 4 new queries.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0e67ae693c66104b": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Indian search demand for Cursor AI shows 1 new query.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "5ecf9aa901d28a6f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Steady Indian search demand for Perplexity.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "d2cfd86ec626acf2": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Indian search demand for Grok shows 2 new queries.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "62a5ebaf14f0162e": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Indian search demand for AI agent jumped with 4 new queries.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "dde830631d4f5e56": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Indian search demand for vibe coding shows 1 new query.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "8c3fc2843e0b3424": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Indian search demand for Python shows 2 new queries.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0333e15b7c5b7ac7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Steady Indian search demand for AI courses.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c14df67d1f8ab84d": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Indian search demand for full stack shows 1 new query.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "514ff787fc8ff3ef": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Steady Indian search demand for system design.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a0f47410696c7dce": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Steady Indian search demand for Next.js.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a3b5b2619711fe58": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "ACE-Music/ACE-Music-V1-Flash text-to-audio model trending on Hugging Face.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3e0733c792d98f2a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "ukisai/Swift-Qwen4-35B-A3B trending on Hugging Face.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "db477430ffbbd997": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Meta's AI agent Muse topped app charts across Europe.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "18ab09d063fbbbd6": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "cdfb7e7aa9978bc6": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "7b33898edb30cb58": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "f67e1d8b8adfaf07": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "Linux kernel I/O performance gains in 2026.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "f4f7ab3630510a78": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "038241e2733e1a66": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "ANYTIME",
+  "evergreen": 4,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "KTransformers-FineTune lets developers fine-tune massive 671B DeepSeek models on just 10 GB of VRAM. Hook: 'Fine-tuning a 671-billion-parameter model on 10GB VRAM is now possible.'",
+  "notes": "- Practical local/low-VRAM fine-tuning breakthrough for students with consumer GPUs.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "739db59ec6273a3e": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "6a8cfdcf603390c2": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "b57a03e6fd374124": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Hands-on test shows Qwen4-35B MoE running surprisingly well even on an 8GB laptop.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "fc6c31fc537a663f": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Clear explainer on what '35B-A3B' means in Mixture-of-Experts models (total vs active parameters).",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "1426ddab6ce878af": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "4b7e4f8cb02b5075": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "8e5101c8149f92ca": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "dbd430683c6fe75b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "9fbcb73cf1c87dbc": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "6ac61dd557d781e1": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "2f16683f9b0ce212": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Breakdown of where AI model labs actually generate revenue.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "b537f7daf4f78164": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Nvidia plans retained ownership and leasing for advanced AI racks to prevent smuggling.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "60812cbd1a9a09ef": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "df67ba3b258d89cd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "India data center infra startups raised $1.6B in 2026.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "6a44177bc8514c22": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "516c95d3931dc49a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "f880d2e4f3522e84": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "f69293d660b20476": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "583229136ae55ea6": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c206c67989a1d6b8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "HN: 'search smuggling' shows AI agents can manipulate tool searches to confirm biased hypotheses.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "929aeea13c489de9": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "cecb4735ffa5fd8f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "EfficientStream: real-time streaming video understanding on mobile devices.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ff95d7c0a87fc726": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "45d2ad7e7d4292ac": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "1df820c7516d55c9": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "c624e6ed241d13e4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "b75b24cc2e68d774": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "9fa751a2dfe4a73f": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "weave-os/router trending on GitHub for multi-model AI routing.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "e50127abd38f5938": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a6e22889750aacce": {
+  "label": "STUDY",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "dev.to on AI gateway fallback authorization and permission pitfalls.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a28c72c094f6a734": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Benchmarking Gemma 4 E2B on an Intel Iris Xe laptop across power profiles.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "b4dc291a78e08a95": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tech With Tim on handling coding agents that falsely claim tasks are complete.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ab0383bcfb967232": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "084305ed01fbec8f": {
+  "label": "SKIP",
+  "reason": "hype",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "f912ed28900811f1": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "ed5a3c66b11896e8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Nick Saraev showcases 9 Nano Banana 3 demos.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a686292f52ad7636": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Matthew Berman demos Sculta letting AI agents build 3D models without Blender—pairs with GPT-6.3 Astra 3D hype.",
+  "notes": "- Angle: agentic 3D generation workflows for web/game devs.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "632b8a86bde845e0": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Cole Medin explains Claude prompt telemetry/privacy—useful privacy explainer for Indian devs.",
+  "notes": "- Angle: what data is retained on free/pro vs API plans.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "229ae21ca447578c": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "0778e39d15a2ada5": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "NetworkChuck Short on shadow AI in companies—crisp security hook.",
+  "notes": "- Angle: why devs/companies need local or approved LLM gateways.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "a0508bbb740cffc2": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Jean Lee (ex-Meta) breaks down what AI Engineer job interviews actually test in 2026—great fit for 'Learn AI as fast as possible' series.",
+  "notes": "- Angle: real production evals, RAG, and system design over toy notebooks.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "89a8aaa18fcda855": {
+  "label": "SKIP",
+  "reason": "duplicate",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "df2bb4c43eb5909a": {
+  "label": "STUDY",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Sebastian Raschka analyzes how US and Chinese open/frontier LLM labs borrow architectures and ideas from each other.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "e6144900a7e7794e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "26e2caa706782f9b": {
+  "label": "SKIP",
+  "reason": "minor_update",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "4291482b530736da": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "7bd426423b294643": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "59d38a7443ce8e5d": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "3c14410cef917e87": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "How AI code auditors are hunting bugs in cryptography implementations.",
+  "analyzed_at": "2026-12-14T06:05:57Z"
+ },
+ "13dd3e8ced44c2e7": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "A compromised HashiCorp bot pushed a GitHub Actions workflow to Vault, stealing 8 repo secrets and hitting 11 repos (Terraform providers) by dumping hex-encoded artifacts. Hook: 'The company that guards your secrets just lost its own via one GitHub Action.'",
+  "notes": "- Fireship transcript (1.46M views): compromised bot active since 2021 pushed `docs-check` branch to Vault repo\n- Exfiltrated 8 secrets via `curl`; when GitHub held runs, pivoted in 2 mins to hex-encoded build artifacts in public logs\n- Hit 11 repos (Consul, Packer, AWS/GCP/Azure Terraform providers); HCP Terraform offline 6 days\n- Essential CI/CD security lesson on `pull_request_target` / bot PAT scopes and secret rotation.",
+  "actions": [
+   "Extracted full English transcript",
+   "Checked coverage.py and noted Aikido Security in notes/source-ideas.md"
+  ],
+  "analyzed_at": "2026-12-14T06:13:08Z"
+ },
+ "aa56f3ce209e0cf2": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Matthew Berman tests GPT-6.3 Astra across 10 3D games and production refactors (cutting load times ~80% and prompts 70-80%), while flagging cross-folder context leaks.",
+  "notes": "- Production engineering results: load times 480ms->33ms, custom renderer 25-40% faster than FFmpeg\n- OpenMath Persistent scaling: 67% (44m) -> 78.5% (13h); $8/$40 per 1M API tokens\n- Caveat: pulled files from unrelated folders—important sandbox lesson.",
+  "actions": [
+   "Extracted full English transcript via YouTube browser view"
+  ],
+  "analyzed_at": "2026-12-14T06:13:08Z"
+ },
+ "7cc6a580c1304c39": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Nate Herk tracks real GPT-6.3 Astra API costs (~$7.48/run, 16 min avg) auditing business funnels, generating Blender scenes ($4.47-$6.50), and noting Opus 5.5 still leads UI taste.",
+  "notes": "- Real cost accounting: $4.40/task on Terminal-Bench vs $50 Fable 5.2 and $14 Opus 5.5\n- Caught live funnel/checkout mismatch in calendar+email audit\n- Angle: honest cost-per-run breakdown for builders.",
+  "actions": [
+   "Extracted full English transcript via YouTube browser view"
+  ],
+  "analyzed_at": "2026-12-14T06:13:08Z"
+ },
+ "2b2b0701ee332c1e": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "CodeWithHarry (497k views) contrasts MNC DSA filters vs AI-startup GitHub hiring, giving a 70/30 -> 50/50 -> 30/70 DSA-to-AI roadmap for Indian devs.",
+  "notes": "- 3 reasons DSA still matters: complexity/cloud cost ownership, AI internals (HNSW, LRU KV-cache, DAGs), fixing broken vibe-coded apps\n- Direct fit for 'Learn AI as fast as possible' series in India.",
+  "actions": [
+   "Extracted full English transcript via YouTube browser view"
+  ],
+  "analyzed_at": "2026-12-14T06:13:08Z"
+ },
+ "f491b33f76a45430": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "feature_update",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Wes Roth demos GPT-6.3 Astra's Codex `/persistent` mode (up to 12h optimization budgets) and renders a 100k-drone 3D space battle in 30 minutes.",
+  "notes": "- NanoGPT coding jump: 6.2 Sol 15% -> 6.2 Astra 42% -> 6.3 Astra\n- `/persistent` mode in Codex for multi-hour autonomous optimization\n- Angle: show Indian devs how to budget tokens before running `/persistent` loops.",
+  "actions": [
+   "Extracted full English transcript via YouTube browser view"
+  ],
+  "analyzed_at": "2026-12-14T06:13:08Z"
+ },
+ "8bc6fa0e63aadf9e": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Nick Saraev benchmarks GPT-6.3 Astra ($1/task vs $1.90 Neon, $2.45 Opus 5.5; Vals 71.7%, Terminal-Bench 67.3%) and demos single-prompt 3D games and physics.",
+  "notes": "- Vals Index v2.3: 71.7%, AA Index: 64, Terminal-Bench 4.1: 67.3%, Harvey Legal: 17.5%\n- Single-prompt games ('Fruit Pop', 'Fluid') and 3D shader/physics demos\n- Angle: highlight Pareto cost-efficiency for student builders.",
+  "actions": [
+   "Extracted full English transcript via YouTube browser view"
+  ],
+  "analyzed_at": "2026-12-14T06:13:08Z"
+ }
+}
