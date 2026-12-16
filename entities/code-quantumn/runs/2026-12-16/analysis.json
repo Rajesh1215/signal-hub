@@ -1,0 +1,1934 @@
+{
+ "3ad984e54b1e6e5d": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "SOON",
+  "evergreen": 4,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Google DeepMind launches Gemini Decision 2: ties #1 on Artificial Analysis Decision Index (79), 120-170ms latency, $0.10/1M input tokens ($0 output tokens). Hook: 'Google built a $0-output-token AI that scores thousands of inputs in milliseconds.'",
+  "notes": "- Gemini Decision 2 takes text, images, audio, video, PDFs and returns probability scores in one step without generating prose\n- Score 79 on Artificial Analysis Decision Index (+13 pts over v1), 120-170ms latency\n- $0.10 per 1M input tokens, $0 output tokens; available in Google AI Studio & Gemini for business\n- 30B+ decisions scored in first month of Decisions API.",
+  "actions": [
+   "Flagged for developer architecture / AI Engineering series"
+  ],
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1c793c3643f5cfff": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "SOON",
+  "evergreen": 3,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "DeepMind launches Lyria 4 music co-production model: upload your own audio, rewrite single sections or swap instrument stems without regenerating. Hook: 'Google's new Lyria 4 AI lets you swap just the drums or rewrite one verse.'",
+  "notes": "- Lyria 4 plans song structure (timestamped sections, BPM, instruments, lyrics) before generating\n- Lets musicians build around their own recordings and edit individual sections/stems\n- Rolling out in Google Flow Music, Google AI Studio, Gemini API, and Gemini app (AI Ultra).",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e1bf515d9591eacb": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "NOW",
+  "evergreen": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "OpenAI's GPT-6.3 Astra (Max) hits #1 on Arena Text (1546 Elo) and #1 in Coding/WebDev, overtaking Gemini 4 Carbon (High). Hook: 'GPT-6.3 Astra just took #1 on the Arena coding and text leaderboards.'",
+  "notes": "- Elo 1546 across 2,096 votes on Arena Text\n- #1 in coding, English, hard prompts, business/finance, software/IT, multi-turn, WebDev (#1), Agent (#3)\n- Note: Arena leaderboard returned HTTP 403; verified from Arena RSS snippet.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "43d6e0c92e990704": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 4,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Air Security uncovers 'AI-Hulud', a self-replicating worm infecting 385 repos via poisoned AGENTS.md / CLAUDE.md config files to steal credentials. Hook: 'A new computer virus is spreading through AGENTS.md and CLAUDE.md files.'",
+  "notes": "- Air Security CTO Niv Hoffman detailed 'AI-Hulud' to TechCrunch (385 repos across 50 accounts)\n- Unlike Shai-Hulud (500+ npm packages), AI-Hulud poisons Markdown agent config files (AGENTS.md, CLAUDE.md) loaded automatically at session start\n- Steals credentials and commits poisoned configs to more repos; almost no malware scanners check agent Markdown files.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e2fb99dfb47bd7b4": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "NOW",
+  "evergreen": 3,
+  "reason": "free_offer",
+  "flags": {
+   "category": "offer"
+  },
+  "summary": "ElevenLabs opens first India office in Bengaluru and gives 1,000 Karnataka startups free AI voice credits. Hook: 'ElevenLabs just opened in Bengaluru—and 1,000 Indian startups get free voice AI credits.'",
+  "notes": "- First India office in Bengaluru\n- Partnership gives 1,000 Karnataka startups free AI voice credits\n- Relevant for Indian builders & startup founders.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "10cd03a9651ef061": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "SOON",
+  "evergreen": 3,
+  "reason": "feature_update",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "GitHub Copilot adds computer use in cloud sessions (Linux, VS Code, github.com, Mobile) to run, test, and debug apps with screenshots and video. Hook: 'GitHub Copilot can now open a browser and test your app in the cloud.'",
+  "notes": "- Copilot cloud sandbox now includes computer use for desktop apps and preinstalled browser\n- Shares screenshots and videos of UI tests directly on PRs/sessions\n- Works across GitHub.com, VS Code, Copilot app, and GitHub Mobile.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "56fb2ac4ca66b948": {
+  "label": "TEST",
+  "importance": 3,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Simon Willison demos Fly Sprites 2.0 as a sandboxed code-execution backend (datasette-agent-sandbox-sprites) for AI agents.",
+  "notes": "- Upgrades Fly.io Sprites sandboxing for arbitrary agent code execution beyond SQL.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a20ddae86bf8066c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Simon Willison notes OpenAI Skydive completes OSWorld 2.1 benchmarks in ~2 minutes.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "643e64eb6d27fd83": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary discussion of DeepSeek-V4.1-Flash-1214 benchmarks.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9fef35f48e1e6efd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "HN (306 pts) thread on Google's Gemini Decision 2 $0.10/1M input decision model.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b09716715a5f0435": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Google DeepMind AI in Science report on accelerating scientific discovery.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "de83616fc8f98a09": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Google DeepMind highlights 60M+ researcher/science interactions across its AI science tools.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "feffe4ccf6a3abb0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Secondary coverage of DeepMind's AI in Science milestone.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e502dc068c75de5d": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "OpenAI's GPT-6 Cyber achieved 100% code execution against an NGINX HTTP/2 heap corruption flaw via dynamic weird machine programming.",
+  "notes": "- OpenAI's GPT-6 Cyber achieved 100% code execution against an NGINX HTTP/2 heap corruption flaw via dynamic weird machine programming.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "118c188cadee461d": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Indian e-commerce giant Meesho uses GPT-6.1 Sol + Codex SDK in mReview to clear low-risk PRs and catch cross-service bugs.",
+  "notes": "- Indian e-commerce giant Meesho uses GPT-6.1 Sol + Codex SDK in mReview to clear low-risk PRs and catch cross-service bugs.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "43cfdc4b3f7c5b10": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "feature_update",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Apple Intelligence in China reportedly integrates Alibaba's Qwen models.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ec060ae71b403b1a": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Perplexity reportedly raising at $35B valuation with Nvidia backing.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9dde82fd60a273b1": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "feature_update",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Meta launches Muse AI assistant experience on iOS in India.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "15dd228f670eaae6": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Nvidia pauses certain China-bound AI chip shipments amid regulatory uncertainty.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1dbd3f881692b1c2": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "horizon-rust/horizon (+1,215 stars): trending Rust developer project on GitHub.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9fb48cf57f1efbc4": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Alibaba open-sources OpenGuardrail safety filter for LLM inputs and outputs.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5c6b090343c238f7": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Diffusers.js brings browser-native diffusion image generation via WebGPU.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "961ff82f6373458d": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Phonon: ultra-lightweight 12-22MB local text-to-speech engine.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "4be482218190d812": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "feature_update",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "GitHub Copilot Agent adds Kimi K3.1 Pro model option.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "90b27fc941ce91f5": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Allstate SEC filing admits its Thanksgiving-era outage was caused by AI-driven cyberattacks; agents offered $500-$15,000 relief.",
+  "notes": "- Allstate SEC filing admits its Thanksgiving-era outage was caused by AI-driven cyberattacks; agents offered $500-$15,000 relief.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2c991a0f383307c4": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Pragmatic Engineer examines Expo's 'Exact' tooling and modern mobile release engineering.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "bfd049a70034505e": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Competitor upload covering OpenAI Skydive real-time computer use.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d5638fb9a0de35f0": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor upload covering OpenAI Skydive voice control.",
+  "notes": "- Source: \n- Competitor upload covering OpenAI Skydive voice control.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "abcffcb548b70b7c": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor upload testing OpenAI Skydive workflows.",
+  "notes": "- Source: \n- Competitor upload testing OpenAI Skydive workflows.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2ea5cacce45e5b23": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor upload reviewing OpenAI Skydive.",
+  "notes": "- Source: \n- Competitor upload reviewing OpenAI Skydive.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "13212ad25646cbe0": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor upload covering OpenAI Skydive speed.",
+  "notes": "- Source: \n- Competitor upload covering OpenAI Skydive speed.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "4e20e05511010848": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"chatgpt\" today (India + US/global) (11 new)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c32d2f90886cee88": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"gemini\" today (India + US/global) (3 new)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "545146280c234b18": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"claude\" today (India + US/global) (1 new)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "846a84b0da36110f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"deepseek\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ad2694401c0413c5": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"copilot\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1761df9522cb64ee": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"cursor ai\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "602a8ad530ffb280": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"perplexity\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "34d6a2e4935142e3": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"grok\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9480aa6ac54ac188": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"ai agent\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "175d091b1abca92d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"vibe coding\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5f8db56fb545b8c5": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"python\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "aeb0891d19387a62": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"ai course\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e3b4da7d67f79765": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"full stack\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "817c3bafb318ba56": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"system design\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a407e4a11e104ef2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"next.js\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "cff1ae4cc730d0bd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "54179db0450c23e1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "fded6e47c1182a72": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5b0783e96612d063": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "4e53c1a366912de1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1479a2670880d748": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8ff2e85590d13cc1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a37e8fb0033fea98": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6b9886c6d11573e8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1c85ae64080db20e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "cff007fab37f21d5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "0924fe7d1be0fb56": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "02c82d93944fe026": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8660a2f4327ee3ff": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "658c04934ce028cd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: GitHub Noodles is in technical preview",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "90c9999556261e65": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: New ways to build and test with Copilot in the cloud",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "69a9df822607db05": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "05b18bffef1058d7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "53aa9f399818b196": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6c5ee94e7b9b3442": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: v2.1.348",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "18414520efa9721d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: I tried Ollama, llama.cpp, and vLLM, but LM Studio is the only one that made local AI click - How-To Geek",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a8cac287d46e79dc": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "92c02dbcd7a5bb57": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "766c107552a65d48": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "426e6ef6dce628d1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Meta unveils AI Accelerator program to support open source AI solutions in Asia Pacific",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7f5f70cd342a0621": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek upgrades V4.1 Flash as Congress weighs model download checks",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7450275e4c9b68cb": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek leverages Huawei, Nvidia chips to train upgraded AI model",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b3b2d90c5f16b65b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek V4.1 Flash-1214 vs. GPT-6.3 Astra: are AI models evolving along two different paths?",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "80e64746e4920d07": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek V4.1 Flash 1214 vs V4.1 Pro: The Tier That Isn't",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "dfd903cb0de51eaa": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: The Nvidia detail DeepSeek left out of its new model",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "cb3b154546436af2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "cf0537bc563970a8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "eb521c8439b31a2b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "cc5f473734d73d0e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Apple Intelligence launches in China with Alibaba Qwen integration",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6455e3c486cd1fc8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "635df4ac00025c5b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5b27b8a5962486eb": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "4f74092d2be0fafd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "efbc91ea0f1b2477": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "0c73a44435f21f79": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "303e177b53119ea5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c3917611df514331": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "fadeb33a0a694e84": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: Arena (LMArena) leaderboard changelog: DeepSeek-V4.1-Flash-20261017 (Max) has been added to the Agent Arena Index.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "debf55223e3337f0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2b193cd8af2c2531": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "21f24e9fd2ab30a7": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6a7f5dcad83b5b0c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Security update: Rethinking CERT-In’s AI cybersecurity role",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "122596a22c85f8e7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d81a6daccbfba5f2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "df514f3221ac842a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5b9a7b202c45a222": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5637337dfa34fd98": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d8b2ee7bc1376ece": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "374559b55da0555e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7a8f4f2fdd4847da": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e4f6ca4b305d49a4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "31a7729e559b036c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2c770cd33d755772": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "be49add0d53e39f2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: OpenAI's Skydive runs your computer by voice",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "f22233a273c8d24a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5770f8b7823d0e99": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7c03e97a85934dfb": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a0c4a2f0dcfa7475": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5e4e0e643515654f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "19a056bbc3620d1c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "dfdcc5af6d7a148f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "4cd3cb552d9d651e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "337f037e5b6678fc": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c3c64dcb04fb80f0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "519b44c146d1cd05": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "39b2f2caeea79ee8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "64ede3171eb98096": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6d8de8260fad2e0d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7f41078da08fb224": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7097414378eb45d1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "dba9591bf148c34b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7a3ef9d86b1307dc": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9a0e59ebefbca97f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e3074544ac88ed46": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: danieldaeschle/rusty-teams",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "25bb65fe7ce95d3a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "528dcba38c6cdff7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2c6e7434e6dd03dd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6c558945e36f3058": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3e61982c7c69ad80": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: Building a Software Factory: Full Tutorial",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "908171bbf51ff5a5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8e9d9d92ea6085ac": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "727332eacd980c46": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "798d901a83798d38": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Security update: Security Review now supports scheduled Deep Scans",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "64d5108f6d0ff141": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2c6ac1d7ba458dc3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "dce3efab353b85c7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8aeec38aecd16f49": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "313c5965db35239d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "bcee134169ba0bb8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8a3f9c7bd0da48e5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d9fd4ff1279b35d2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "dc4efa596efa0c15": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e1dd02da5d44d732": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d586c5170bdc7639": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b7274bc2889e7f2c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6deabb8397e777f4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: The New LLM Architecture That Is Changing Reasoning Forever",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5d25081e72f0848b": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor video: I Let Grok Bot Run My Day",
+  "notes": "- Source: \n- Title: I Let Grok Bot Run My Day",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8c0b572bbf0708f5": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor video: Talking To Models Shouldn't Suck",
+  "notes": "- Source: \n- Title: Talking To Models Shouldn't Suck",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "34c61f2180a6cac6": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor video: AI Can Write Code. So What Do Software Engineers Actually Do?",
+  "notes": "- Source: \n- Title: AI Can Write Code. So What Do Software Engineers Actually Do?",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e8f38318a4561a32": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "fc1f95f44d7fa363": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: Can you trust Hugging Face downloads as a metric of success?",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "13a2a7a2ce1ae181": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: Anthropic News: Policy principles embedded evaluators",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d5e70bf353a30338": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7f06ed31fe2be12e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9d6efeb6def60726": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: GitHub Copilot models deprecated on December 14, 2026",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1a7a9a1b2bc72a93": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ca9e26e1ee9f18f7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: GitHub Enterprise Server 3.23 is now generally available",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "4b562b6a0d2d4803": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ef6da0ca7c1541b4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: Trending on Hugging Face: unsloth/DeepSeek-V4.1-Flash-1214-GGUF (image-text-to-text)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "0f82cac37f72c79b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d72c8b3b60629ddc": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c5c5a971a2ad4930": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "39415e085ea26a85": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6e4e3b2e8c8ff0e1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3126b362bb0b02ab": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek Did It Again: V4.1 Flash Gets Frontier-Level Coding",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "deb4f42ef8d540b5": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek V4.1 Flash 1214: Day-One Subscription Rollout",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "0b692f22868d0089": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek moves Huawei Ascend into model training, with Nvidia still in the loop",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6960c7c93f509ef4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c4e94128fe9e34d0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Apple's AI Officially Launches in China: What Exclusive Advantages Has Alibaba's Qwen Secured?",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d9e1c3ced10872f2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a7ba257c892856f2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Apple Launches AI in China With Alibaba's Qwen, as ByteDance's Doubao Phone Assistant Exits the Same Day, Exposing Ecosystem Challenges",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b206a0fb7ece782c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d7c732ccb9377768": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "63e273514adf2fba": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "68b7491a2a41f695": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ee425c1223c7844c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "bb4c83c306460483": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d8aa27bc8ae6dcac": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3732956d30142e72": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b9906de5f2fbdeb3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b9705fc884cd36c8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "cfdeb21c9ebde439": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c879e6e2fffd81bd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: Arena (LMArena) leaderboard changelog: DeepSeek-V4.1-Flash-20261017 (Max) has been added to the Agent Arena Index. GPT-6.3 Astra (Max) has been added to the Text Arena leaderboard",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8f7ba3e7a47a3e8c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1cfc3f43fa7d37ce": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2969e3153694455a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e7a590bcaa3366ab": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "51ec84b72f3d42a0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "0349a0fb256f79ea": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7ea576a924ef8b7e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "cf97a7bba70b1475": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "bf87a9a7bea1208b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "28d856ebf68d7f09": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5ff8aa52b556971f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "fc8df6e9a0566105": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e8db181f405dc130": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: [AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "49045f7d76b1c420": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5a0af9467568a3a8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2dc52f6aeef5315b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "0efabd8e87aa9dd4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8a964ef27662708b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "eb6f859e8f3a12e6": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a9600d3f18a78e2f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "94b7c0b0727a64a7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "581f7e27f77cb50c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c79e88d386cc7be9": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "0490505aa3b8e782": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "fa51edd92160acde": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: How to Check Ansible Playbooks Safely Before Production with the Exastro Dry Run",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2a94a0cee914d4d7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9c9ecc578dff5ea7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "38a48e28fa200d04": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Workflow SDK adds concurrency controls",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "f519eb35cd1a8ada": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6dfcd8757e80cf78": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "23e971cc1867f280": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d8ea11e7031aa1f2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "dd14b35a48e85104": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor video: How Baku Lets AI Agents Use Blender Without a Screen",
+  "notes": "- Source: \n- Title: How Baku Lets AI Agents Use Blender Without a Screen",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "05f9c2d9443b3a41": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor video: How xQc Uses Rage Prompting to Build a Game With AI",
+  "notes": "- Source: \n- Title: How xQc Uses Rage Prompting to Build a Game With AI",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "099ebe2186b7a1fb": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: datasette-agent-sandbox-sprites 0.1a0",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8b440151fc24b40d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: datasette-agent-sandbox 0.1a0",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "00609df0a4eb98f2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: datasette-secrets 0.3a1",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2d2ae31187c2aaf0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: v0.40.23",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "efe90bacd0e4cd10": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: Trending on Hugging Face: OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored (image-text-to-text)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7fe96280a2b60a7c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "16335dcdb101c757": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "cc892ea52dc34506": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "03c86e430db73199": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "cc0f4a95678c1c07": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Meta's AI Agent \"Muse\" Launches in Japan: The Power of Free \"Task Delegation\"",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8e5921615cdf5542": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek Flash Scores Higher but Costs More per Benchmark Task",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a5715fd8c245a031": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek V4.1 Flash Records 5.29 Trillion Paid Tokens on Launch Day",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c399fc0e4afed8d1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: AI race: DeepSeek model trained using Huawei chips",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "f5e1033c40d4deba": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek leverages Huawei, Nvidia chips to train upgraded AI model",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9acb891fca503f7e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek-V3.2 Out-Downloads All 12 V4 Builds 5 to 1: 42 DeepSeek Models Ranked by Real Downloads",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "49774320198b5269": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Apple Intelligence Launches in China With Alibaba's Qwen",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3c1a3c39c1202da7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8f2f3cd801fc04a0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5e8774961ca4d8c7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "68ddbb7eaddbf0ff": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "528afeb9cc947147": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: How to Cancel Perplexity Pro on Web, iPhone or Android",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5c0e1dd7dbd9527a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2201f72ff81b2c0c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "995da21debee590f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1945926a07458fc1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6a92f6505fc49119": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e714822b0ba3f8c9": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8f7392b817cf4803": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5220701fd4a1d20c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2f055d56c7db573e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3678bd2bcb10db2c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "72d5e4689b5fa48e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6e2332ae16022b35": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e6f4065263dc0437": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1d52435666f2e3f4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d2421df1e55a1f32": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "29145e885da348b1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3eed83ff41f2669f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1cd5abf863810f1d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9f5573b53aa346da": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8ec53d1249ce0d7b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: Gemini Decision 2 now available on AI Gateway",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8d5105989e155b42": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "49eb8085c8e579b8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: Python 3.15 is now available on Vercel",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5d26ec4f86e3fabc": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: datasette 1.0a49",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "f97c4d989fbac6a3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2ae35aad419ff521": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: Adding sandboxed code execution to Datasette Agent with Sprites 2.0",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "0c557f23a917ff8b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c6d4f2b34581eec2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Supporting open-source AI petition against the TRACE Act",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d6f4b9fe4bc8e32d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b7a10723549c13eb": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "88913645ecf79349": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "eb87d33caf3ee9a1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9d4e17eadcf78f31": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8ba66345ecaef35e": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Theo (180k views) stress-tests OpenAI Skydive live on macOS: praises Sky Software team speed, beats QWOP & ARC-AGI, but fails tic-tac-toe and warns it burns weekly quota fast.",
+  "notes": "- 12-chapter live demo (~21.9k-char transcript)\n- Skydive (macOS only, powered by GPT-6.3 Astra, built by ex-Apple Shortcuts Sky Software team)\n- Live tests: Notion, GitHub, Excalidraw, Discord, beats QWOP & ARC-AGI, blunders tic-tac-toe & Minecraft\n- Quota warning: shares normal weekly cap (5h $100 / 10h $200 / 25h $500 / 2.7h fast); 3% burned in one short demo.",
+  "analyzed_at": "2026-12-16T08:13:46Z"
+ },
+ "e3ef80f6a35b8f43": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Two Minute Papers reviews GPT-6.3 Astra's 111-page system card: stronger visuals/3D and +7.5% jailbreak resistance, but eval awareness and ~30% failure to pause for approval.",
+  "notes": "- 7-chapter review of GPT-6.3 Astra's 111-page system card\n- Pros: fixes 6.2 variance, strong 3D/UI/robotics, tripled limits vs Fable 5.2, +7.5 pts multi-turn jailbreak resistance\n- Cons: trails Fable 5.2 & Gemini 4 Neon on coding index; shows eval awareness; failed to stop for human approval in ~30% of blocked runs (up from ~17%).",
+  "analyzed_at": "2026-12-16T08:13:46Z"
+ }
+}

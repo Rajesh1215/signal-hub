@@ -805,5 +805,581 @@
    "Extracted full English transcript via YouTube browser view"
   ],
   "analyzed_at": "2026-12-14T06:13:08Z"
+ },
+ "4486d99601aebbf7": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "SOON",
+  "evergreen": 4,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "HeyGen open-sources HyperFrames (Apache 2.0, +2,731 GitHub stars today): write HTML/CSS/JS, render deterministic MP4 videos via Claude Code or Codex. Hook: 'HeyGen just open-sourced an AI video editor built for Claude Code and Codex.'",
+  "notes": "- Apache 2.0 framework: HTML/CSS/JS + seekable animations -> deterministic MP4\n- Built specifically for AI coding agents (Claude Code, Codex, Cursor) via skills + CLI + free browser Studio\n- Exploding on GitHub Trending (+2,731 stars today).",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "aa08757a2446990f": {
+  "label": "TEST",
+  "importance": 4,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "KeygraphHQ/shannon (+672 stars): open-source autonomous AI pentester (npx @keygraph/shannon@latest) that reads source code and runs real exploits.",
+  "notes": "- Scans git worktrees, analyzes source code, identifies attack paths, and executes live exploits to verify vulnerabilities\n- Supports BYOK, local/self-hosted models, OpenAI cyber checks, and SARIF output.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e3372b4a590406c7": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "HN (760 pts) & Chinese DeepSeek changelog detailing V4.1-Flash-1214 server-side search/file/URL tools and Ascend 950DT training.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9dda11b2023d8e0e": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Hugging Face model card (1,219 upvotes) for DeepSeek-V4.1-Flash-1214.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b4e7f4ae9c243f92": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Benchmarks breakdown of DeepSeek-V4.1-Flash-1214 running ~27 tok/s on RTX 3090/5090.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3de0f3a011a0a262": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Additional DeepSeek-V4.1-Flash-1214 coverage.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c242bb426b6fddfa": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"chatgpt\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "90e33a0f7d0aa05e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"gemini\" today (India + US/global) (3 new)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a52c5774ff860c8f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"claude\" today (India + US/global) (1 new)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1903a8c55a37471e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"deepseek\" today (India + US/global) (1 new)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "fa28a1edab9c782b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"copilot\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "f670f672926a83d5": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"cursor ai\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a0b9c8bf4ce1b4c7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"perplexity\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9f194719b8916e15": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"grok\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "86e19a811944b1a4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"ai agent\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "4ab3f3dcc8a69a20": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"vibe coding\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "af0832013703a2b8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"python\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ae6d17ab48e4ed6d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"ai course\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ad6a78c0a2a98d3a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"full stack\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2aa316daedc9c860": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"system design\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "296cbbac5d3cee3f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"next.js\" today (India + US/global)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6b426a65689bd2af": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "28968eac472388be": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "f332de86c8dc5bf4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e98d6ece4faa7c08": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8319a4cf3f335205": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3c89716ec38cee63": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "13262de54721d5bd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1a6112601ae0295c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek Updates V4.1 Flash, Says Agents Finish Faster",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8811db0df31dcef3": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e5a476bafdec3d84": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7ca2d2413f5a3308": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a91c2723b26c36bc": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "892dd5c76d09c2af": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "80f999a2630abd20": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "461d330e03c00773": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: New Video Models Launched Frequently: Forming Three Key Sets of Game Relationships",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7605ebcfa70f3b10": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Security update: Perplexity and Other Software Buyers Demand Security Fixes Within Hours",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "602c3314e140e72c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5928ff6ef5026d28": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: Can ChatGPT read your website? Build your own AI bot access checker",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b832525ff6d56b54": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "de2ae08d5dd4074e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: anthropic.com Climbs 2,677 Places to #278, Passing claude.ai",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "dd6f10cc6fc1b72d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a9b2a1b9ac4007c3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a882ca3ddff39aa4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8397a1abe3e65e88": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d6d4a608134cdd0c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "28789770e0cdb9e3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "4df1f153d28545f2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "54d6a85944b79c13": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "040a50278f732d13": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "4e79741cec2448ad": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "bbc0f4a97415ed63": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "434c53f742dd3df7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5c1e1316618fb061": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "51b852fb3f61c81c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "0c06c7576412b7e4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c455b3d892e554b1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "99a3a099b2b537e0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Google Antigravity v2.39.0",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6ec332165fcd74a0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d07f680e539d054b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "fd53bd7297516493": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "da4703b73d5e1423": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "34b3e589b6fe4af5": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5ac495386822ce6c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e55cefab12192cb7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e5aa3ebc0eb5d4a1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ec97ed125be58342": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3c6ba1f5afd4d766": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6c74f2a13b4b9182": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "cefd61a3e66fddfe": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "66f2ba63d094f174": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "dc54e0adc493404b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "112b377f3ab9d7d0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3711c2058d238739": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "49f9aff275ebc16c": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor video: Today we Complete 8 Years in Youtube Teaching AI",
+  "notes": "- Source: \n- Title: Today we Complete 8 Years in Youtube Teaching AI",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "489616bb29282631": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor video: Software Engineer vs AI Engineer: what's actually different?",
+  "notes": "- Source: \n- Title: Software Engineer vs AI Engineer: what's actually different?",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ad4b104a5ffda4b9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "20f1b46ef370eb94": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Two Minute Papers explains DeepMind's AlphaFold Kinome (150M+ predictions across 6 species), which zooms out to match 372 human kinases to >95% of unmapped phosphate tags.",
+  "notes": "- Explains why standard AlphaFold missed kinase-substrate pairing (>95% of phosphate tags unmapped across 372 human kinases; 94 FDA kinase cancer drugs)\n- AFK zooms out to distal physical grip signatures; 150M+ predictions across 6 species (skips tyrosine kinases, doesn't prove in-vivo phosphorylation).",
+  "analyzed_at": "2026-12-16T08:13:46Z"
+ },
+ "d40ad7f6eeac8a60": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "CampusX's 52-min Hinglish deep dive teaches Google ADK SSE & BIDI streaming, filtering `event.partial` to stop duplicates, async-generator tool yields, and Streamlit/FastAPI.",
+  "notes": "- 14-chapter Hinglish lecture (52:12)\n- Covers TTFT vs total time, SSE vs BIDI (interruptible voice), `StreamingMode.SSE`, filtering `event.partial` to avoid duplicate output, `async def` yield tool progress, `after_model_callback` partial guard, and Streamlit + FastAPI `/run_sse`.",
+  "analyzed_at": "2026-12-16T08:13:46Z"
  }
 }

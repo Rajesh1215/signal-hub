@@ -1,0 +1,186 @@
+{
+ "entity": "code-quantumn",
+ "run_at": "2026-12-16T07:59:29Z",
+ "items": [
+  {
+   "id": "f97c4d989fbac6a3",
+   "entity": "code-quantumn",
+   "url": "https://x.com/simonw/status/2133049126451544567",
+   "canonical_url": "https://x.com/simonw/status/2133049126451544567",
+   "title": "Agent app startup latency and memory efficiency competition (quoting Codex's ~75% thread start speedup)",
+   "snippet": "Simon Willison hopes Charlie Marsh's report of reducing Codex macOS thread start latency by ~75% (3.34s to 0.87s via prewarming) sparks fierce competition among OpenAI, Anthropic, and Gemini to optimize agent app startup time and memory efficiency.",
+   "published_at": null,
+   "found_at": "2026-12-16T07:59:28Z",
+   "source_id": "agent",
+   "source_name": "X @simonw",
+   "role": "people",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": "simon-willison",
+   "meta": {
+    "points": 296,
+    "comments": 111
+   }
+  },
+  {
+   "id": "2ae35aad419ff521",
+   "entity": "code-quantumn",
+   "url": "https://x.com/simonw/status/2133026223786012790",
+   "canonical_url": "https://x.com/simonw/status/2133026223786012790",
+   "title": "Adding sandboxed code execution to Datasette Agent with Sprites 2.0",
+   "snippet": "Simon Willison shared a video demo showing how he used Fly.io's newly GA Sprites 2.0 sandboxing platform (2x faster restores, forking, custom images) to add sandboxed code execution to Datasette Agent.",
+   "published_at": null,
+   "found_at": "2026-12-16T07:59:28Z",
+   "source_id": "agent",
+   "source_name": "X @simonw",
+   "role": "people",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": "simon-willison",
+   "meta": {
+    "points": 78,
+    "comments": 63
+   }
+  },
+  {
+   "id": "0c557f23a917ff8b",
+   "entity": "code-quantumn",
+   "url": "https://x.com/rasbt/status/2132895966264991800",
+   "canonical_url": "https://x.com/rasbt/status/2132895966264991800",
+   "title": "Why restricting open-weight LLMs won't stop well-funded cyberattacks",
+   "snippet": "Sebastian Raschka argues that many AI-assisted cyberattacks could be prevented with basic cybersecurity hygiene, and that banning open-weight LLMs would only push well-funded groups with large GPU clusters to train custom models from scratch. He advocates mandatory minimum cybersecurity standards and cyber insurance over restricting local LLM use.",
+   "published_at": null,
+   "found_at": "2026-12-16T07:59:28Z",
+   "source_id": "agent",
+   "source_name": "X @rasbt",
+   "role": "people",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": "sebastian-raschka",
+   "meta": {
+    "points": 330,
+    "comments": 55
+   }
+  },
+  {
+   "id": "c6d4f2b34581eec2",
+   "entity": "code-quantumn",
+   "url": "https://x.com/rasbt/status/2132959432342421984",
+   "canonical_url": "https://x.com/rasbt/status/2132959432342421984",
+   "title": "Supporting open-source AI petition against the TRACE Act",
+   "snippet": "Sebastian Raschka endorsed an open-source AI petition shared by Matt White urging Congress to reject the TRACE Act as written in order to protect open-weight models.",
+   "published_at": null,
+   "found_at": "2026-12-16T07:59:28Z",
+   "source_id": "agent",
+   "source_name": "X @rasbt",
+   "role": "people",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": "sebastian-raschka",
+   "meta": {
+    "points": 224,
+    "comments": 12
+   }
+  },
+  {
+   "id": "d6f4b9fe4bc8e32d",
+   "entity": "code-quantumn",
+   "url": "https://x.com/natolambert/status/2132944415169663454",
+   "canonical_url": "https://x.com/natolambert/status/2132944415169663454",
+   "title": "Reckoning with AI progress and how ML research workflows are shifting",
+   "snippet": "Nathan Lambert reflected on a collaborator's clean research result achieved simply by prompting a model with the desired outcome, noting ML researchers' roles will increasingly shift toward parsing, socializing, and deeply understanding large leaps produced by models.",
+   "published_at": null,
+   "found_at": "2026-12-16T07:59:28Z",
+   "source_id": "agent",
+   "source_name": "X @natolambert",
+   "role": "people",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": "nathan-lambert",
+   "meta": {
+    "points": 352,
+    "comments": 10
+   }
+  },
+  {
+   "id": "b7a10723549c13eb",
+   "entity": "code-quantumn",
+   "url": "https://x.com/natolambert/status/2132846794589503581",
+   "canonical_url": "https://x.com/natolambert/status/2132846794589503581",
+   "title": "Hugging Face download tracking changes & 2026 takeoff in local open-model adoption",
+   "snippet": "Nathan Lambert highlighted an Interconnects AI investigation into how Hugging Face changed download tracking metrics and documented record local open-weight model adoption in 2026 driven by local agents.",
+   "published_at": null,
+   "found_at": "2026-12-16T07:59:28Z",
+   "source_id": "agent",
+   "source_name": "X @natolambert",
+   "role": "people",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": "nathan-lambert",
+   "meta": {
+    "points": 60,
+    "comments": 27
+   }
+  },
+  {
+   "id": "88913645ecf79349",
+   "entity": "code-quantumn",
+   "url": "https://x.com/emollick/status/2133041357723664392",
+   "canonical_url": "https://x.com/emollick/status/2133041357723664392",
+   "title": "Scientists using AI save ~8 hours/week, but shift toward safer research",
+   "snippet": "Quoting Alex Imas's new AI in Science findings (1M Gemini interactions, 185k Antigravity trajectories, and surveys of 1,600 scientists), Ethan Mollick notes scientists using AI save an average of 8 hours/week and 2/3 tackle previously impossible questions, though AI nudges them toward safer research.",
+   "published_at": null,
+   "found_at": "2026-12-16T07:59:28Z",
+   "source_id": "agent",
+   "source_name": "X @emollick",
+   "role": "people",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": "ethan-mollick",
+   "meta": {
+    "points": 163,
+    "comments": 83
+   }
+  },
+  {
+   "id": "eb87d33caf3ee9a1",
+   "entity": "code-quantumn",
+   "url": "https://x.com/emollick/status/2132888540396810515",
+   "canonical_url": "https://x.com/emollick/status/2132888540396810515",
+   "title": "Call for Google Books to open LLM access for scholars",
+   "snippet": "Ethan Mollick argued that Google Books should allow LLM access at least for scholars, noting that a massive trove of digitized knowledge—much of it unread by any living person—remains locked away from AI-assisted research.",
+   "published_at": null,
+   "found_at": "2026-12-16T07:59:28Z",
+   "source_id": "agent",
+   "source_name": "X @emollick",
+   "role": "people",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": "ethan-mollick",
+   "meta": {
+    "points": 1434,
+    "comments": 134
+   }
+  },
+  {
+   "id": "9d4e17eadcf78f31",
+   "entity": "code-quantumn",
+   "url": "https://x.com/sama/status/2132863679729144211",
+   "canonical_url": "https://x.com/sama/status/2132863679729144211",
+   "title": "OpenAI math repo update (quoting Dan Roberts)",
+   "snippet": "Sam Altman shared a post from Dan Roberts announcing an update to OpenAI's math repository (github.com/openai/math).",
+   "published_at": null,
+   "found_at": "2026-12-16T07:59:29Z",
+   "source_id": "agent",
+   "source_name": "X @sama",
+   "role": "people",
+   "type": "agent",
+   "competitor_id": null,
+   "person_id": "sam-altman",
+   "meta": {
+    "points": 5550,
+    "comments": 427
+   }
+  }
+ ]
+}

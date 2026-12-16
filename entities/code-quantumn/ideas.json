@@ -1,6 +1,95 @@
 [
  {
   "status": "new",
+  "created_at": "2026-12-16T08:14:23Z",
+  "history": [],
+  "id": "2026-12-16-skydive-vs-deepseek-computer-use",
+  "title": "OpenAI Skydive vs DeepSeek-V4.1-Flash: Computer-Use Agents Just Got 10x Faster (and Free Locally)",
+  "type": "hype",
+  "timing": "NOW",
+  "angle": "OpenAI launched voice-controlled Skydive on macOS, while DeepSeek dropped MIT-licensed V4.1-Flash-1214 (83.3 OSWorld, 27 tok/s on RTX 3090)—compare speed, quota traps, and local privacy.",
+  "outline": [
+   "Hook: Talk to your Mac and watch Skydive click apps 10-26x faster—or run DeepSeek-V4.1-Flash locally for free.",
+   "OpenAI Skydive strengths & limits: Sky Software speed, screen overlays, vs Theo's weekly quota burn warning (3% per short session).",
+   "DeepSeek-V4.1-Flash-1214: parallel tool calls, Terminal-Bench 4.1 (61.1), OSWorld 83.3, MIT weights.",
+   "Plus GitHub Copilot cloud computer use: which workflow fits developers right now."
+  ],
+  "items": [
+   "c89a58fbd758ca5f",
+   "1ad938367409d5ea",
+   "8ba66345ecaef35e",
+   "10cd03a9651ef061"
+  ],
+  "updated_at": "2026-12-16T08:14:23Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-16T08:14:23Z",
+  "history": [],
+  "id": "2026-12-16-ai-hulud-agents-md-worm",
+  "title": "AI-Hulud: The First Self-Replicating Worm Spreading Through AGENTS.md & CLAUDE.md Files",
+  "type": "months",
+  "timing": "NOW",
+  "angle": "385 repos are already infected by a worm hidden in AI coding-agent Markdown files—and traditional malware scanners don't even check them.",
+  "outline": [
+   "Hook: You didn't run `npm install`—you just opened a repo in an AI coding agent, and your keys were stolen.",
+   "How AI-Hulud works (Air Security): poisoned AGENTS.md / CLAUDE.md instructions auto-loaded on session start.",
+   "Pair with OpenAI GPT-6 Cyber NGINX exploit & npm dropping bypass-2FA tokens (Feb 2027).",
+   "Developer defense checklist: sandboxing (Fly Sprites / Docker), inspecting agent configs, and token hygiene."
+  ],
+  "items": [
+   "43d6e0c92e990704",
+   "e502dc068c75de5d",
+   "ef88fa46ce67e81f",
+   "56fb2ac4ca66b948"
+  ],
+  "updated_at": "2026-12-16T08:14:23Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-16T08:14:23Z",
+  "history": [],
+  "id": "2026-12-16-learn-ai-fast-decision-models-adk",
+  "title": "Learn AI as Fast as Possible: Why Decision Models ($0 Output Tokens) & Streaming Agents Matter in 2027",
+  "type": "evergreen",
+  "timing": "SOON",
+  "angle": "Stop wasting generative tokens on classification and frozen UIs—use Gemini Decision 2 ($0.10/1M input, $0 output) and SSE/BIDI agent streaming.",
+  "outline": [
+   "Hook: Most AI apps burn 90% of their latency and budget generating prose when they only need a yes/no score.",
+   "DeepMind Gemini Decision 2: 79 on Decision Index, 120-170ms latency, $0 output tokens.",
+   "Real-time UX with Google ADK SSE & BIDI streaming (filtering `event.partial` and yielding tool progress).",
+   "Production case study: How Meesho uses GPT-6.1 Sol multi-agent review to clear low-risk PRs."
+  ],
+  "items": [
+   "3ad984e54b1e6e5d",
+   "d40ad7f6eeac8a60",
+   "118c188cadee461d",
+   "79f095ebe0a26f52"
+  ],
+  "updated_at": "2026-12-16T08:14:23Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2026-12-16T08:14:23Z",
+  "history": [],
+  "id": "2026-12-16-heygen-hyperframes-shannon-oss",
+  "title": "2 Trending Open-Source AI Tools This Week: HeyGen HyperFrames (HTML-to-Video) & Shannon AI Pentester",
+  "type": "months",
+  "timing": "SOON",
+  "angle": "Creators and devs are starring HyperFrames (+2,731 stars/day) to script deterministic MP4 videos with Claude Code/Codex, and Shannon to auto-pentest APIs.",
+  "outline": [
+   "Hook: Describe a video to Claude Code and render a frame-accurate MP4 from HTML—zero React required.",
+   "Hands-on tour of heygen-com/hyperframes (Apache 2.0, CLI + Studio).",
+   "Security pairing: KeygraphHQ/shannon (`npx @keygraph/shannon@latest`) running live exploit verification."
+  ],
+  "items": [
+   "4486d99601aebbf7",
+   "aa08757a2446990f"
+  ],
+  "updated_at": "2026-12-16T08:14:23Z"
+ },
+ {
+  "status": "new",
   "created_at": "2026-12-14T06:11:34Z",
   "history": [],
   "id": "2026-12-14-gpt63-astra-persistent-mode",

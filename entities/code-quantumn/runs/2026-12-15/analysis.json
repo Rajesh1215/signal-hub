@@ -1,0 +1,835 @@
+{
+ "c89a58fbd758ca5f": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 3,
+  "reason": "tool_release",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "OpenAI launches Skydive in ChatGPT macOS app: real-time voice-controlled computer use with screen overlays, 10-26x faster than prior agents. Hook: 'You can now control your entire Mac by talking to ChatGPT in real time.'",
+  "notes": "- Official OpenAI release: Skydive inside ChatGPT macOS desktop app\n- Voice or text control; sees screen, clicks, types, overlays visuals/annotations, starts step 1 while you still speak\n- Rolling out to Pro (excl. EEA/UK/Switzerland) and all Business Premium globally; Windows coming soon\n- OSWorld 2.1 ~2m runtime, 10-26x faster than prior computer use.",
+  "actions": [
+   "Created NOW video idea on OpenAI Skydive vs DeepSeek-V4.1-Flash computer use"
+  ],
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1ad938367409d5ea": {
+  "label": "MAKE",
+  "importance": 5,
+  "timing": "NOW",
+  "evergreen": 3,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "DeepSeek releases open-weights DeepSeek-V4.1-Flash-1214 (MIT): major jump in desktop computer use (OSWorld 83.3) and parallel tool calls (Terminal-Bench 4.1 61.1). Hook: 'DeepSeek just dropped a free open-weights computer-use model.'",
+  "notes": "- Official DeepSeek V4.1-Flash-1214 release (MIT license, live on Web/App/API & HuggingFace)\n- Parallel tool calls dramatically cut end-to-end wall-clock time\n- Terminal-Bench 4.1: 61.1 (up from 39.2), OSWorld V2.1: 83.3\n- Trained jointly on Nvidia GPUs + Ascend 950DT; runs locally at ~27 tok/s on consumer RTX 3090/5090.",
+  "actions": [
+   "Created NOW video idea comparing DeepSeek-V4.1-Flash vs OpenAI Skydive"
+  ],
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8aa13f8c74066035": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "NOW",
+  "evergreen": 3,
+  "reason": "tool_release",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Google launches 'Gemini agent' tab across Android/iOS/web connecting Gmail, Calendar, Drive, Messages and calling businesses via UCP. Hook: 'Google's new Gemini Agent can now call stores and place orders for you.'",
+  "notes": "- New unified 'Agent' tab carries context across one persistent thread (competing with Instinct/Muse/Dot)\n- Connects Calendar, Gmail, Drive, Docs, Sheets, and US Google Messages; supports Universal Commerce Protocol (UCP) checkout\n- Can call businesses to check stock, pricing, and book appointments; keeps running when phone is locked\n- Rolling out in US, Canada, Australia, South Korea; Gemini Live video feed expands to 70+ languages.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d9e640a7d1402c06": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Secondary report on OpenAI Skydive's real-time Mac computer-use launch.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3801d3a5b9a33368": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "AINews roundup highlighting OpenAI Skydive's 10x-26x computer-use speedup and industry reactions.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1be554911901b02b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage of DeepSeek-V4.1-Flash-1214 release.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1cdb65db9ce0b0c6": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "HN (525 pts) discussion of Google's new Gemini agent tab.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6989f81f4aaec7c3": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "opinion",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Report on OpenAI's internal superintelligence roadmap and leadership priorities.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ef88fa46ce67e81f": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "security_incident",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "GitHub announces npm will end direct publishing with bypass-2FA granular access tokens on Feb 28, 2027 (use Trusted Publishing).",
+  "notes": "- GitHub announces npm will end direct publishing with bypass-2FA granular access tokens on Feb 28, 2027 (use Trusted Publishing).",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7fc348150902eb7f": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "system_design"
+  },
+  "summary": "ByteByteGo breaks down how ChatGPT's ad-serving architecture and retrieval stack work.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1d9b239b505bd007": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Cole Medin (70k views) demos agentic coding workflow and practical AI tool setup.",
+  "notes": "- Source: \n- Cole Medin (70k views) demos agentic coding workflow and practical AI tool setup.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c974620ba87ea6d7": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Paul J Lipsky (142k views) demos building a free Gemini AI agent workflow.",
+  "notes": "- Source: \n- Paul J Lipsky (142k views) demos building a free Gemini AI agent workflow.",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "dd21975675555143": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d2a65ec9fee6594f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "885bc91cf59f324b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: How teams across MIXI build software with Codex",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "6cb97563ae248727": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "930dd505a49b9edc": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1646262d6a993095": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e972bd3a9fef6c38": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "dabd2c9fa33f3b7c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2dc183ee243aee07": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "93c629134800906f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: Small model edits can remove AI refusal behavior, but a training-based defense persists",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "519a2964013b00e1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: Package firewall now supports Python packages",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e9adfdaa6e505d7c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3923f6c9cfe6a568": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8440d41430405317": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7c6f3b863db6723f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "11064cb1cc1b0cf8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: OpenAI API changelog: Training by role",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9a2f8aabbb7d187b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: OpenAI API changelog: Training by product",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a6b74734ab483514": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "05291ad95e8abb46": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: v2.1.347",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "816b8330596cd42c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: v0.40.23",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8097ddfdaa165868": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "59b9ee5167ef64c2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c5a23d4963fbc3cd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "0249fec6ca02f03c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: v0.49.1",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b6164eb2b1553cb1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: v0.49.0",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "58a77a67b4d73c34": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Security update: Exploring AI-Assisted Privacy Vulnerability Discovery",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2fb0f963b60e1cec": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "f291123838bf3424": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "752f53e64af52e9b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "375930c14bc4b7c5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b3472fbaaf291242": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: Ray-Ban Meta AI Glasses Distribution and Training in El Paso, Texas",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c6bb6f9fbc3aed6b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "db6cb85982c8e5ec": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ad0c4bd4159c680f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek Combines Huawei and Nvidia Chips to Train Latest AI Model, Signals China's Push for Semiconductor Independence",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "f64914f271b466e7": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek's Latest AI Model Has A Nvidia-Huawei Twist, And A Bigger Ambition",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "46ecd565d61784f9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "fa77f42e446a5764": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: DeepSeek V4.1 Flash 1214 vs V4.1 Flash: What Changed",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "31026fb4db3f472c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "33786020429f74a9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Apple Intelligence launches in China with iOS 27.3, powered by Alibaba's Qwen model",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8ea1e109b5bebc9d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Apple Launches China Rollout With Qwen Access in Apple Intelligence",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9675f4a313566a87": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: Apple's AI Features Officially Launch in China, With Siri and Other Services Integrated With Alibaba's Qwen",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d842da3e33f0a3ab": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "40e491b51313be1f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "cd4d600d35e51842": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "982803bf8e413ade": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "422c8daf6bf153ee": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c2dcac304d4ef4af": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7dac626ef3540f15": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1a738afd46e3a117": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "463411dbf4c5141d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "63151280f7eb2b98": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: Nvidia Takes 14% Stake in L&T's LTN Compute for $24 Million to Build India AI Factories",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "937f13e07f2b37db": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9adaa15bb9f26fc5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e0028bf89fc792da": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ec7759a51af7676f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5aa5485afe506a67": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "fe030c1cb61d7cfa": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "eb5987614df3e729": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b76705cc0da1eb20": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "0281c9a4e2bc65e3": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "f45e291f6a6f8e7b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "9b19501e544eb895": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3421796d09eef306": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "4ad4dfe265d41bdd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "8f0da8ba1b90a513": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "459a06cad973442b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c2f44b56e30ab4d7": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "98f31eda67d8f654": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2302979d650e4950": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c188cda481eb99bd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "782912108e0d47cb": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "c32f0d9695279ed1": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "929144de3fca0fe4": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "a978fbb2c6170ae2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3bf97181f20b16d8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "7362845e6c954098": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b52383247ff4cbc3": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: Wait till AI turns its attention to papers in the humanities and social sciences",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "e44e35f338f97818": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "48ac8eeeea4e3230": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "f22fdbe42b2fda17": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ea696c1f31b8e992": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "45385539e6022961": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "be322fa218623cdb": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/OSS update: OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "b53237827d14f0a6": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: NexTron: Next-Generation Training Engine for Frontier Models",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "dceb56f5b6fe1408": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Security update: Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "315fd9afc4d0206b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "f84a3dfeda153c63": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "cd40f49fa511f57e": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "76bb76dadd6f3c42": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "60ddbb8916dd6d93": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "14f70686abd8f4f9": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "114d0b5053fc7ab8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "fde6662ec1cde177": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3105af451381479f": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: 🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "ef3404056a1ad038": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Secondary coverage: GPT-6.3 Astra is WAY Better Than I Expected!",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "1f70a7c6264e85b0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "3683e5f108864727": {
+  "label": "SKIP",
+  "reason": "off_topic",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "2e1b841f54967f4b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "28926bf9272f4529": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor video: What xQc Gets Right About AI",
+  "notes": "- Source: \n- Title: What xQc Gets Right About AI",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "4a0cc877f2c12485": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor video: Is Claude Sabotaging Your Work?",
+  "notes": "- Source: \n- Title: Is Claude Sabotaging Your Work?",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "d711e6e0eb45fad7": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor video: What Is an AI Token?",
+  "notes": "- Source: \n- Title: What Is an AI Token?",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "453d76b76dcce932": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor video: Instant Outbound Campaigns That Actually Work (Here's Why...)",
+  "notes": "- Source: \n- Title: Instant Outbound Campaigns That Actually Work (Here's Why...)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "05cedcd87eb6da45": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor video: GPT-6.3 Astra Is Incredible At Knowledge Work",
+  "notes": "- Source: \n- Title: GPT-6.3 Astra Is Incredible At Knowledge Work",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "97ea3c4dae5c8541": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "5cd761c8c02a79e2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "f8895e31ed638e73": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2026-12-16T08:03:27Z"
+ },
+ "29d1a5d8206219dc": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Fireship (1.15M views) covers GPT-6.3 Astra's $4.40 Terminal-Bench win vs $50 Claude Fable 5.2, 24h persistent mode, native video, and Interoperable Context standard.",
+  "notes": "- GPT-6.3 Astra released Dec 14 (24 days after 6.2 flop), $8/$40 per 1M tokens\n- Native video+audio understanding + 24h persistent mode; 67.3% Terminal Bench at $4.40/task (~1/11th of $50 Claude Fable 5.2)\n- Notes OpenAI/MS/Nvidia/Notion Interoperable Context standard (without Anthropic); scores 8.5/10 on live Three.js horse & beaver anti-benchmax test.",
+  "analyzed_at": "2026-12-16T08:13:46Z"
+ },
+ "79f095ebe0a26f52": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "tutorial"
+  },
+  "summary": "Tech With Tim's 2027 AI Engineer Roadmap splits into Software (APIs, RAG, MCP, LangGraph, evals, FastAPI) vs Data (PyTorch, fine-tuning, local models) tracks.",
+  "notes": "- 11-chapter roadmap (12:54) citing WEF +85% AI/ML specialist demand by 2030\n- Stage 1: Python/JSON/HTTP/retries -> Stage 2: tokens, tools, structured outputs -> Fork: Software (RAG, MCP, LangGraph) vs Data (PyTorch, fine-tuning, Llama) -> Stage 4: evals, FastAPI, security, 2-3 real projects.",
+  "analyzed_at": "2026-12-16T08:13:46Z"
+ }
+}
