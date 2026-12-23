@@ -3,11 +3,6 @@
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 17,
-    "new": 3
-   },
-   {
     "at": "2026-11-23T23:05:10Z",
     "found": 20,
     "new": 4
@@ -366,11 +361,16 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 23,
     "new": 2
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 25,
+    "new": 6
    }
   ],
   "state": {},
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "vogue-india": {
   "consecutive_errors": 0,
@@ -443,11 +443,6 @@
  "ie-fashion": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 1,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 3,
@@ -807,20 +802,20 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 7,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 6,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "esquire-style": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 50,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 50,
@@ -1180,11 +1175,16 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 50,
     "new": 3
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 50,
+    "new": 4
    }
   ],
   "state": {},
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "allure": {
   "consecutive_errors": 0,
@@ -1476,11 +1476,6 @@
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
-   {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
     "new": 0
@@ -1794,20 +1789,20 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "comp-justine-yt": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -2117,30 +2112,20 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "comp-pranaysai-yt": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-22T18:51:31Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T06:05:00Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -2455,21 +2440,20 @@
     "at": "2026-12-22T18:28:11Z",
     "found": 15,
     "new": 3
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-22T18:28:11Z",
-  "last_run": "2026-12-22T18:28:11Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "neuroscience-news": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 12,
@@ -2792,6 +2776,11 @@
    },
    {
     "at": "2026-12-23T07:05:54Z",
+    "found": 0,
+    "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
     "found": 0,
     "new": 0
    }
@@ -2800,17 +2789,12 @@
    "etag": "\"b301627d5defbbd58a8a3a485009db6f\"",
    "last_modified": "Mon, 21 Dec 2026 20:28:57 GMT"
   },
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "sd-mind-brain": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 60,
@@ -3170,22 +3154,22 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 0,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 60,
+    "new": 1
    }
   ],
   "state": {
-   "last_modified": "Tue, 22 Dec 2026 15:41:13 GMT"
+   "last_modified": "Wed, 23 Dec 2026 17:32:02 GMT"
   },
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "gn-psypost": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 8,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 9,
@@ -3545,21 +3529,21 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 6,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 7,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "greater-good": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 50,
-    "new": 0
-   },
-   {
     "at": "2026-11-23T23:05:10Z",
     "found": 50,
     "new": 1
@@ -3918,21 +3902,23 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 0,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 50,
+    "new": 0
    }
   ],
-  "state": {},
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "state": {
+   "last_modified": "Tue, 22 Dec 2026 15:05:55 GMT"
+  },
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "psyche": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 20,
-    "new": 0
-   },
-   {
     "at": "2026-11-23T23:05:10Z",
     "found": 20,
     "new": 1
@@ -4291,20 +4277,20 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 20,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 20,
+    "new": 2
    }
   ],
   "state": {},
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "big-think": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 10,
-    "new": 1
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 10,
@@ -4664,23 +4650,23 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 10,
     "new": 2
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 10,
+    "new": 3
    }
   ],
   "state": {
-   "etag": "W/\"21c82a423c391cb272cffe1875475e49\"",
-   "last_modified": "Wed, 23 Dec 2026 07:00:18 GMT"
+   "etag": "W/\"60a03741175c53d14b5ed3d1f23d6c40\"",
+   "last_modified": "Wed, 23 Dec 2026 18:03:54 GMT"
   },
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "peter-attia": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 0,
@@ -5038,6 +5024,11 @@
    },
    {
     "at": "2026-12-23T07:05:54Z",
+    "found": 0,
+    "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
     "found": 0,
     "new": 0
    }
@@ -5046,17 +5037,12 @@
    "etag": "\"495fc3068af350df2b03752bafe853b6\"",
    "last_modified": "Mon, 21 Dec 2026 05:15:00 GMT"
   },
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "stronger-by-science": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -5404,6 +5390,11 @@
    },
    {
     "at": "2026-12-23T07:05:54Z",
+    "found": 15,
+    "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
     "found": 15,
     "new": 0
    }
@@ -5412,17 +5403,12 @@
    "etag": "W/\"6d8af93e64191ed87e37ba81876b1450\"",
    "last_modified": "Thu, 03 Dec 2026 00:45:24 GMT"
   },
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "sd-fitness": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 60,
@@ -5782,32 +5768,22 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 0,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 60,
+    "new": 1
    }
   ],
   "state": {
-   "last_modified": "Tue, 22 Dec 2026 15:39:56 GMT"
+   "last_modified": "Wed, 23 Dec 2026 17:30:46 GMT"
   },
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "yt-huberman": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-22T18:51:31Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T06:05:00Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -6127,31 +6103,20 @@
     "at": "2026-12-22T18:28:11Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-22T18:28:11Z",
-  "last_run": "2026-12-22T18:28:11Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "yt-sahar-yousef": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-22T18:51:31Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T06:05:00Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -6451,31 +6416,20 @@
     "at": "2026-12-22T18:28:11Z",
     "found": 15,
     "new": 2
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-22T18:28:11Z",
-  "last_run": "2026-12-22T18:28:11Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "yt-modern-wisdom": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-22T18:51:31Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-23T06:05:00Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -6785,31 +6739,20 @@
     "at": "2026-12-22T18:28:11Z",
     "found": 15,
     "new": 2
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 2
    }
   ],
   "state": {},
-  "last_ok": "2026-12-22T18:28:11Z",
-  "last_run": "2026-12-22T18:28:11Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "yt-mel-robbins": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-22T18:51:31Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-23T06:05:00Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -7129,31 +7072,20 @@
     "at": "2026-12-22T18:28:11Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-22T18:28:11Z",
-  "last_run": "2026-12-22T18:28:11Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "yt-peter-attia": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-22T18:51:31Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T06:05:00Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -7468,31 +7400,20 @@
     "at": "2026-12-22T18:28:11Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-22T18:28:11Z",
-  "last_run": "2026-12-22T18:28:11Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "yt-bryan-johnson": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-22T18:51:31Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T06:05:00Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -7812,31 +7733,20 @@
     "at": "2026-12-22T18:28:11Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-22T18:28:11Z",
-  "last_run": "2026-12-22T18:28:11Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "yt-jeff-nippard": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-22T18:51:31Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T06:05:00Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -8136,31 +8046,20 @@
     "at": "2026-12-22T18:28:11Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-22T18:28:11Z",
-  "last_run": "2026-12-22T18:28:11Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "yt-rp-israetel": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-22T18:51:31Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-23T06:05:00Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -8465,21 +8364,20 @@
     "at": "2026-12-22T18:28:11Z",
     "found": 15,
     "new": 2
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-22T18:28:11Z",
-  "last_run": "2026-12-22T18:28:11Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "comp-healthygamergg-yt": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -8799,20 +8697,20 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 2
    }
   ],
   "state": {},
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "comp-ali-abdaal-yt": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -9132,30 +9030,20 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "comp-better-ideas-yt": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-22T18:51:31Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T06:05:00Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -9455,31 +9343,20 @@
     "at": "2026-12-22T18:28:11Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-22T18:28:11Z",
-  "last_run": "2026-12-22T18:28:11Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "comp-hamza-yt": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-22T18:51:31Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T06:05:00Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -9789,31 +9666,20 @@
     "at": "2026-12-22T18:28:11Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-22T18:28:11Z",
-  "last_run": "2026-12-22T18:28:11Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "comp-beerbiceps-yt": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-22T18:51:31Z",
-    "found": 15,
-    "new": 2
-   },
-   {
-    "at": "2026-11-23T06:05:00Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 15,
@@ -10128,21 +9994,20 @@
     "at": "2026-12-22T18:28:11Z",
     "found": 15,
     "new": 3
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-22T18:28:11Z",
-  "last_run": "2026-12-22T18:28:11Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "search-demand-mind-style": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 22,
@@ -10502,6 +10367,11 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 22,
     "new": 15
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 0,
+    "new": 0
    }
   ],
   "state": {
@@ -12337,17 +12207,12 @@
    "last_run": "2026-12-23T07:06:27Z",
    "v": 3
   },
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  },
  "dappered": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-23T08:47:10Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-23T23:05:10Z",
     "found": 10,
@@ -12707,13 +12572,17 @@
     "at": "2026-12-23T07:05:54Z",
     "found": 10,
     "new": 1
+   },
+   {
+    "at": "2026-12-23T18:21:36Z",
+    "found": 0,
+    "new": 0
    }
   ],
   "state": {
-   "etag": "\"6f593b36cb2cb1a1cc8e346fa6ecb30b\"",
-   "last_modified": "Tue, 22 Dec 2026 23:01:20 GMT"
+   "etag": "\"6f593b36cb2cb1a1cc8e346fa6ecb30b\""
   },
-  "last_ok": "2026-12-23T07:05:54Z",
-  "last_run": "2026-12-23T07:05:54Z"
+  "last_ok": "2026-12-23T18:21:36Z",
+  "last_run": "2026-12-23T18:21:36Z"
  }
 }
