@@ -3,16 +3,6 @@
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 10,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 10,
-    "new": 0
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 10,
     "new": 0
@@ -341,28 +331,23 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 10,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 10,
+    "new": 10
    }
   ],
   "state": {
-   "etag": "W/\"5fd1cf2aa096dd1:0\"",
-   "last_modified": "Mon, 28 Dec 2026 07:50:54 GMT"
+   "etag": "W/\"3e59ad1f1497dd1:0\"",
+   "last_modified": "Mon, 28 Dec 2026 21:40:57 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "rbi-notifications": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 10,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 10,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 10,
@@ -687,14 +672,19 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 10,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 10,
+    "new": 0
    }
   ],
   "state": {
-   "etag": "W/\"d26ecd2aa096dd1:0\"",
-   "last_modified": "Mon, 28 Dec 2026 07:50:54 GMT"
+   "etag": "W/\"fdf6aa1f1497dd1:0\"",
+   "last_modified": "Mon, 28 Dec 2026 21:40:57 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "sebi": {
   "consecutive_errors": 0,
@@ -1033,27 +1023,22 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 30,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 30,
+    "new": 0
    }
   ],
   "state": {
-   "last_modified": "Mon, 28 Dec 2026 06:30:06 GMT"
+   "last_modified": "Mon, 28 Dec 2026 16:30:05 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "finshots": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -1388,27 +1373,22 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {
-   "etag": "W/\"27474-KVPbtAT3GUCHUjW3DcdpnDdMA9o\""
+   "etag": "W/\"27474-W7S+1aRw9ajMF2O2550r5Y5QQR8\""
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "et-markets": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 50,
-    "new": 6
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 50,
-    "new": 6
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 50,
@@ -1743,28 +1723,23 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 50,
     "new": 6
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 50,
+    "new": 6
    }
   ],
   "state": {
-   "etag": "\"0704fa9a8d9ff1394857443fe2757ee3c-gzip\"",
-   "last_modified": "Mon, 28 Dec 2026 07:37:46 GMT"
+   "etag": "\"0950cf8d63f17e276c7cb2b455bdc5053-gzip\"",
+   "last_modified": "Mon, 28 Dec 2026 21:30:16 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "et-wealth": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 50,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 50,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 50,
@@ -2099,28 +2074,23 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 50,
     "new": 9
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 50,
+    "new": 1
    }
   ],
   "state": {
-   "etag": "\"09f5d4b5642f9713c52bb25d9e2f79623-gzip\"",
-   "last_modified": "Mon, 28 Dec 2026 07:37:51 GMT"
+   "etag": "\"0b2448b07a2846227cbd3eadf73d206db-gzip\"",
+   "last_modified": "Mon, 28 Dec 2026 21:33:16 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "mint-markets": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 35,
-    "new": 6
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 35,
-    "new": 6
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 35,
@@ -2455,25 +2425,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 35,
     "new": 6
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 35,
+    "new": 6
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "mint-money": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 35,
-    "new": 10
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 35,
-    "new": 10
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 35,
@@ -2808,25 +2773,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 35,
     "new": 10
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 35,
+    "new": 10
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "businessline-markets": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 60,
-    "new": 5
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 60,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 60,
@@ -3161,13 +3121,18 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 60,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 60,
+    "new": 5
    }
   ],
   "state": {
-   "last_modified": "Mon, 28 Dec 2026 07:43:02 GMT"
+   "last_modified": "Mon, 28 Dec 2026 18:34:40 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "r-indiainvestments": {
   "consecutive_errors": 0,
@@ -3209,23 +3174,8 @@
   "last_run": "2026-10-17T07:31:33Z"
  },
  "yt-zerodha": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -3495,12 +3445,16 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 2
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "yt-think-school": {
   "consecutive_errors": 0,
@@ -3561,23 +3515,8 @@
   "last_run": "2026-10-18T14:55:22Z"
  },
  "comp-sharan-yt": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 2
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -3837,31 +3776,20 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 2
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "comp-rachana-yt": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 1
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -4121,26 +4049,20 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "comp-akshat-yt": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -4405,11 +4327,16 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "comp-kamra-yt": {
   "consecutive_errors": 0,
@@ -4473,16 +4400,6 @@
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 1
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
     "new": 0
@@ -4751,30 +4668,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "yt-day-trader-telugu": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -5034,27 +4941,21 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 2
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "yc-blog": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 0
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
     "new": 0
@@ -5386,29 +5287,24 @@
    },
    {
     "at": "2026-12-28T07:50:43Z",
+    "found": 15,
+    "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
     "found": 15,
     "new": 0
    }
   ],
   "state": {
-   "etag": "W/\"666dc3cae4d0251fab87acf9cf7bf1e8\""
+   "etag": "W/\"85d917f2f4af0828d304063376c23413\""
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "hn-launch": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 0,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 0,
@@ -5743,25 +5639,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 0,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 0,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-yc": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 11,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 9,
@@ -6096,26 +5987,21 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 10,
     "new": 4
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 9,
+    "new": 4
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "tc-venture": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 0,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 20,
-    "new": 0
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 20,
     "new": 0
@@ -6449,29 +6335,24 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 20,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 20,
+    "new": 0
    }
   ],
   "state": {
-   "etag": "W/\"d34cdb6837929db7b6e84f3425c339da\"",
-   "last_modified": "Sun, 27 Dec 2026 22:15:06 GMT"
+   "etag": "W/\"1fbc9871b1ebcc6f0dfd402812cf9a56\"",
+   "last_modified": "Mon, 28 Dec 2026 21:27:21 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "tc-startups": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 0,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 20,
-    "new": 2
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 20,
     "new": 1
@@ -6805,14 +6686,19 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 20,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 20,
+    "new": 3
    }
   ],
   "state": {
-   "etag": "W/\"d34cdb6837929db7b6e84f3425c339da\"",
-   "last_modified": "Sun, 27 Dec 2026 22:15:06 GMT"
+   "etag": "W/\"1fbc9871b1ebcc6f0dfd402812cf9a56\"",
+   "last_modified": "Mon, 28 Dec 2026 21:27:21 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "crunchbase-news": {
   "consecutive_errors": 0,
@@ -6966,7 +6852,7 @@
   "last_run": "2026-10-24T06:09:24Z"
  },
  "inc42": {
-  "consecutive_errors": 0,
+  "consecutive_errors": 1,
   "history": [
    {
     "at": "2026-11-28T08:43:35Z",
@@ -7319,22 +7205,13 @@
    "last_modified": "Mon, 28 Dec 2026 07:08:17 GMT"
   },
   "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_run": "2026-12-28T07:50:43Z",
+  "last_error": "ParseError: no element found: line 1, column 0"
  },
  "yourstory": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 20,
-    "new": 5
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 20,
-    "new": 2
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 20,
     "new": 0
@@ -7668,28 +7545,23 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 20,
     "new": 6
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 20,
+    "new": 6
    }
   ],
   "state": {
-   "etag": "W/\"4dcbb-o51PCFEDLhDfUrnpdX9OY+OHiG0\""
+   "etag": "W/\"42b42-uJlX5oQbERZCy5JLzCtdZuKTIJ0\""
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "et-tech-startups": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 50,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 50,
-    "new": 0
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 50,
     "new": 0
@@ -8023,28 +7895,23 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 50,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 50,
+    "new": 3
    }
   ],
   "state": {
-   "etag": "\"0ee5ece0df7e5e04e0e349bf7a35a4a46-gzip\"",
-   "last_modified": "Mon, 28 Dec 2026 07:35:13 GMT"
+   "etag": "\"0a11b00002c5f6238bb68166fa0951d4f-gzip\"",
+   "last_modified": "Mon, 28 Dec 2026 21:33:05 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-entrackr": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 30,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 24,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 16,
@@ -8374,25 +8241,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 13,
     "new": 3
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 16,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-india-funding": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 27,
-    "new": 5
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 55,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 29,
@@ -8727,26 +8589,21 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 55,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 56,
+    "new": 5
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "mint-companies": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 35,
-    "new": 6
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 35,
-    "new": 6
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 35,
     "new": 6
@@ -9080,26 +8937,21 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 35,
     "new": 6
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 35,
+    "new": 6
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "businessline-companies": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 60,
-    "new": 6
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 60,
-    "new": 6
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 60,
     "new": 6
@@ -9433,28 +9285,23 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 60,
     "new": 1
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 60,
+    "new": 6
    }
   ],
   "state": {
-   "last_modified": "Mon, 28 Dec 2026 07:14:58 GMT"
+   "last_modified": "Mon, 28 Dec 2026 18:40:18 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "ndtv-profit": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 20,
-    "new": 6
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 20,
-    "new": 6
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 20,
     "new": 6
@@ -9788,27 +9635,22 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 20,
     "new": 6
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 20,
+    "new": 6
    }
   ],
   "state": {
-   "last_modified": "Mon, 28 Dec 2026 07:25:22 GMT"
+   "last_modified": "Mon, 28 Dec 2026 20:58:11 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "tomshardware": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 50,
-    "new": 5
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 50,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 50,
@@ -10143,25 +9985,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 50,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 50,
+    "new": 5
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "semianalysis": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 20,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 20,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 20,
@@ -10496,27 +10333,22 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 20,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 20,
+    "new": 0
    }
   ],
   "state": {
-   "etag": "W/\"370863-23om510vf/IipKe6oPaqkj3xEAs\""
+   "etag": "W/\"370863-BTSUib+L5dgWXSsaDtSc3vL6/0U\""
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-semis": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 70,
-    "new": 5
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 29,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 55,
@@ -10851,25 +10683,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 68,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 65,
+    "new": 5
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "bbc-world": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 22,
-    "new": 6
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 26,
-    "new": 6
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 21,
@@ -11204,11 +11031,16 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 22,
     "new": 6
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 23,
+    "new": 6
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "bbc-business": {
   "consecutive_errors": 0,
@@ -11362,16 +11194,6 @@
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 60,
-    "new": 5
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 60,
-    "new": 5
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 60,
     "new": 5
@@ -11705,28 +11527,23 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 60,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 60,
+    "new": 5
    }
   ],
   "state": {
-   "last_modified": "Mon, 28 Dec 2026 07:40:27 GMT"
+   "last_modified": "Mon, 28 Dec 2026 21:20:00 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "cnbc-top": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 30,
-    "new": 6
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 30,
-    "new": 6
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 30,
     "new": 6
@@ -12060,26 +11877,21 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 30,
     "new": 6
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 30,
+    "new": 6
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "cnbc-economy": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 30,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 30,
-    "new": 0
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 30,
     "new": 0
@@ -12411,27 +12223,22 @@
    },
    {
     "at": "2026-12-28T07:50:43Z",
+    "found": 30,
+    "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
     "found": 30,
     "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "marketwatch": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 10,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 10,
-    "new": 1
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 10,
@@ -12766,27 +12573,22 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 10,
     "new": 2
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 10,
+    "new": 5
    }
   ],
   "state": {
-   "etag": "W/\"2080-gxWzcM6/vqrH5b9OA/nkvE4NfEA\""
+   "etag": "W/\"20a7-yjSgCqRPp00H+GMAqow+BgaT58s\""
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-trump-markets": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 26,
-    "new": 5
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 49,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 27,
@@ -13121,11 +12923,16 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 51,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 50,
+    "new": 5
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-fed": {
   "consecutive_errors": 0,
@@ -13273,16 +13080,6 @@
  "gn-trade-war": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 27,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 28,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 31,
@@ -13617,11 +13414,16 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 52,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 52,
+    "new": 5
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-wall-street-views": {
   "consecutive_errors": 0,
@@ -13769,16 +13571,6 @@
  "gn-production": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 54,
-    "new": 5
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 55,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 55,
@@ -14113,25 +13905,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 19,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 25,
+    "new": 5
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-big-investors": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 44,
-    "new": 3
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 18,
-    "new": 3
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 21,
@@ -14466,26 +14253,21 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 53,
     "new": 3
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 40,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "google-trends-in": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 10,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 10,
-    "new": 0
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 10,
     "new": 0
@@ -14817,27 +14599,22 @@
    },
    {
     "at": "2026-12-28T07:50:43Z",
+    "found": 10,
+    "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
     "found": 10,
     "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "freefincal": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 20,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 20,
@@ -15172,28 +14949,23 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 20,
     "new": 1
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 0,
+    "new": 0
    }
   ],
   "state": {
    "etag": "\"23f370ece8c2add30da2f8586b6fb718-gzip\"",
    "last_modified": "Mon, 28 Dec 2026 04:54:15 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "safal-niveshak": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 0,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 10,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 0,
@@ -15526,6 +15298,11 @@
    },
    {
     "at": "2026-12-28T07:50:43Z",
+    "found": 0,
+    "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
     "found": 0,
     "new": 0
    }
@@ -15533,22 +15310,12 @@
   "state": {
    "last_modified": "Sun, 27 Dec 2026 15:00:12 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "zerodha-zconnect": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 50,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 50,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 50,
@@ -15881,6 +15648,11 @@
    },
    {
     "at": "2026-12-28T07:50:43Z",
+    "found": 50,
+    "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
     "found": 50,
     "new": 0
    }
@@ -15888,22 +15660,12 @@
   "state": {
    "etag": "W/\"dc8e41e43288745c30f5d71b2eca9a5d\""
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "wealth-common-sense": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 10,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 0,
@@ -16238,14 +16000,19 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 10,
     "new": 1
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 10,
+    "new": 1
    }
   ],
   "state": {
-   "etag": "\"a8925507f394f251fd980c8c6c69d984\"",
-   "last_modified": "Mon, 28 Dec 2026 03:46:23 GMT"
+   "etag": "\"5ed41273505651866ef657a3e3837435\"",
+   "last_modified": "Mon, 28 Dec 2026 13:00:42 GMT"
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "yt-cnbc-tv18": {
   "consecutive_errors": 2,
@@ -16521,23 +16288,8 @@
   "last_error": "HTTPError: HTTP Error 500: Internal Server Error"
  },
  "yt-zee-business": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 3
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 3
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 3
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -16812,12 +16564,16 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 3
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "yt-moneycontrol": {
   "consecutive_errors": 2,
@@ -16954,23 +16710,8 @@
   "last_error": "HTTPError: HTTP Error 404: Not Found"
  },
  "yt-cnbc-tv": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 3
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 3
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 3
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -17245,26 +16986,20 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "yt-bloomberg-tv": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 3
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 3
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -17574,11 +17309,16 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 15,
     "new": 3
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "yt-warikoo": {
   "consecutive_errors": 0,
@@ -17616,16 +17356,6 @@
  "gn-rbi-rules": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 42,
-    "new": 5
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 39,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 40,
@@ -17960,25 +17690,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 58,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 57,
+    "new": 5
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-sebi-rules": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 37,
-    "new": 5
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 38,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 32,
@@ -18313,25 +18038,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 64,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 57,
+    "new": 5
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-nse-bse": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 59,
-    "new": 5
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 60,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 69,
@@ -18666,25 +18386,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 53,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 46,
+    "new": 5
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-global-markets": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 4
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 26,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 24,
@@ -19019,25 +18734,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 47,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 43,
+    "new": 5
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-world-leaders": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 33,
-    "new": 5
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 42,
-    "new": 5
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 45,
@@ -19372,25 +19082,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 44,
     "new": 5
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 41,
+    "new": 5
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-china-economy": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 100,
-    "new": 4
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 100,
-    "new": 4
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 100,
@@ -19725,25 +19430,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 100,
     "new": 4
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 100,
+    "new": 4
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "search-demand-money": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 0,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 32,
-    "new": 15
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 0,
@@ -20078,6 +19778,11 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 32,
     "new": 15
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 0,
+    "new": 0
    }
   ],
   "state": {
@@ -23558,22 +23263,12 @@
    "last_run": "2026-12-28T07:50:43Z",
    "v": 3
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "startuptalky": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -23908,27 +23603,22 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 5
    }
   ],
   "state": {
-   "etag": "W/\"13691c-QsS3OBSSTuW55I3uvAgm9V7aKgA\""
+   "etag": "W/\"120284-nTe1M6EAsWpu8dlXxpWnrZoOlk4\""
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-firstround": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 0,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 0,
@@ -24263,28 +23953,23 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 0,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 0,
+    "new": 0
    }
   ],
   "state": {
    "etag": "W/\"57d77-eySknyV8ERkjR1bbbfPVTJW0xuA\""
   },
-  "last_ok": "2026-12-28T07:50:43Z",
+  "last_ok": "2026-12-28T21:43:47Z",
   "baselined": true,
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-hbr": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 19,
-    "new": 2
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 14,
-    "new": 1
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 14,
@@ -24619,25 +24304,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 7,
     "new": 1
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 3,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-a16z": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 39,
-    "new": 3
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 26,
-    "new": 3
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 12,
@@ -24972,26 +24652,21 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 2,
     "new": 1
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 7,
+    "new": 3
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "lennys-newsletter": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 20,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 20,
-    "new": 0
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 20,
     "new": 1
@@ -25325,28 +25000,23 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 20,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 20,
+    "new": 2
    }
   ],
   "state": {
-   "etag": "W/\"5180b-1ejyFbjQmW5hEijQZ3k7uWVq3fc\""
+   "etag": "W/\"51b1e-HedESCNJxi9Mm9kOM+hHP7J/ItI\""
   },
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "pg-essays": {
   "consecutive_errors": 0,
   "history": [
    {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 219,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 0,
-    "new": 0
-   },
-   {
     "at": "2026-11-29T08:23:42Z",
     "found": 219,
     "new": 0
@@ -25680,33 +25350,21 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 219,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 0,
+    "new": 0
    }
   ],
-  "state": {
-   "last_modified": "Sat, 23 Dec 2023 12:00:01 GMT"
-  },
-  "last_ok": "2026-12-28T07:50:43Z",
+  "state": {},
+  "last_ok": "2026-12-28T21:43:47Z",
   "baselined": true,
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "yt-yc": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 1
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -26001,31 +25659,20 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "yt-lennys-podcast": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -26305,31 +25952,20 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "yt-my-first-million": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -26604,26 +26240,20 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "yt-diary-of-a-ceo": {
   "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -26908,30 +26538,20 @@
     "at": "2026-12-28T07:50:43Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-28T07:50:43Z",
-  "last_run": "2026-12-28T07:50:43Z"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "comp-think-school-yt": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 1
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -27196,31 +26816,20 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "comp-raj-shamani-yt": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 2
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -27480,31 +27089,20 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "comp-nikhil-kamath-yt": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 3
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 1
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -27764,31 +27362,20 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 2
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "comp-ankur-warikoo-yt": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 1
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -28048,31 +27635,20 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 1
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 1
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "comp-barbershop-shantanu-yt": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 0,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 0,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 0,
-    "new": 0
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 0,
@@ -28337,31 +27913,20 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 0,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 0,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "comp-varun-mayya-yt": {
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "history": [
-   {
-    "at": "2026-11-27T20:22:20Z",
-    "found": 15,
-    "new": 1
-   },
-   {
-    "at": "2026-11-28T08:43:35Z",
-    "found": 15,
-    "new": 0
-   },
-   {
-    "at": "2026-11-28T19:10:59Z",
-    "found": 15,
-    "new": 1
-   },
    {
     "at": "2026-11-29T08:23:42Z",
     "found": 15,
@@ -28616,12 +28181,16 @@
     "at": "2026-12-27T17:32:00Z",
     "found": 15,
     "new": 0
+   },
+   {
+    "at": "2026-12-28T21:43:47Z",
+    "found": 15,
+    "new": 0
    }
   ],
   "state": {},
-  "last_ok": "2026-12-27T17:32:00Z",
-  "last_run": "2026-12-27T17:32:00Z",
-  "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  "last_ok": "2026-12-28T21:43:47Z",
+  "last_run": "2026-12-28T21:43:47Z"
  },
  "gn-cbdt-tax": {
   "consecutive_errors": 0,
