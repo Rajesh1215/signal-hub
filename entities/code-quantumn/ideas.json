@@ -1,6 +1,54 @@
 [
  {
   "status": "new",
+  "created_at": "2027-01-02T06:45:20Z",
+  "history": [],
+  "id": "2027-01-02-grok5-arcee-neo-raise-act",
+  "title": "Grok 5 Takes #1 in AI Research, Arcee Drops 426B Open Looped Model & NY RAISE Act Starts",
+  "type": "hype",
+  "timing": "NOW",
+  "angle": "2027 opens with Grok 5 beating GPT-6.3 Astra on FrontierRSI, Arcee releasing an open-license 426B/7B-active looped transformer, and NY's 72-hour AI incident law taking effect.",
+  "outline": [
+   "Hook: Day 1 of 2027 already reshaped the AI leaderboard and AI regulation.",
+   "Grok 5 (1.8T looped): #1 on FrontierRSI (83.44 vs Astra 80.41, 36-pt GPU kernel lead), Cursor retired into Grok Build.",
+   "Open-weight wave: Arcee's Neo-Flash-Base (426B total, 7B active, 18T tokens) + #DeClaude privacy backlash pushing devs to local.",
+   "Regulation: NY RAISE Act (72-hr incident reporting) + China's 81-article draft AI law."
+  ],
+  "items": [
+   "fc2167710722610d",
+   "c975814704071ede",
+   "2fff59a390be3bd0",
+   "b87ab73bf59f11d2"
+  ],
+  "updated_at": "2027-01-02T06:45:20Z"
+ },
+ {
+  "status": "new",
+  "created_at": "2027-01-02T06:45:15Z",
+  "history": [
+   {
+    "at": "2027-01-02T06:45:20Z",
+    "event": "updated by agent"
+   }
+  ],
+  "id": "2027-01-02-learn-ai-fast-tools-in-a-loop",
+  "title": "Learn AI as Fast as Possible: Why 'Tools in a Loop' Defined 2026 (and What to Build in 2027)",
+  "type": "evergreen",
+  "timing": "ANYTIME",
+  "angle": "Simon Willison's 2026 review nails the single architectural pattern behind modern coding agents—and what engineers should master next.",
+  "outline": [
+   "Hook: Forget prompt tricks—the entire 2026 AI leap came down to one loop: model -> tool -> observation -> repeat.",
+   "Why tool loops unlocked 95% AI-written code, automated security audits, and Recursive Self-Improvement.",
+   "How to build reliable tool-loop agents safely in 2027 (sandboxing, evals, cost caps, and hardware like Sabi Nimbus-1)."
+  ],
+  "items": [
+   "7da964f703916562",
+   "54d07e986bac5247"
+  ],
+  "updated_at": "2027-01-02T06:45:20Z"
+ },
+ {
+  "status": "new",
   "created_at": "2026-12-16T08:14:23Z",
   "history": [],
   "id": "2026-12-16-skydive-vs-deepseek-computer-use",

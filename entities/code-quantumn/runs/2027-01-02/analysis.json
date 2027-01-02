@@ -1,0 +1,1084 @@
+{
+ "54d07e986bac5247": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "SOON",
+  "evergreen": 4,
+  "reason": "tool_release",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Khosla-backed Sabi unveils Nimbus-1, a non-contact EEG chip (0.5 pF input, 40x lower than TI ADS1299) that reads brain signals through hair without gel. Hook: 'A startup built a chip that reads brainwaves through hair—no gel needed.'",
+  "notes": "- 0.5 pF input capacitance (40x lower than TI ADS1299), 70 Hz–8 kHz programmable bandwidth\n- Retains modeled 93% of scalp signal at 1 mm gap; designed for wearable baseball-cap BCI.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "7da964f703916562": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "ANYTIME",
+  "evergreen": 5,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Simon Willison's '2026 in LLMs' captures the year's biggest shift: agents running tools in a loop became real—writing 95% of code and reshaping security. Hook: 'The one AI pattern that defined 2026: tools running in a loop.'",
+  "notes": "- Reviews 2026 milestones: Anthropic's $1T IPO, open-weight models 3-6 months behind frontier, agent swarms, vulnerability discovery, and early Recursive Self-Improvement.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "2fff59a390be3bd0": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Secondary report on New York's RAISE Act 72-hour AI incident reporting.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "57843007365633d7": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Reports note newer Claude Desktop builds appear more willing to implement user tracking.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "b87ab73bf59f11d2": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "The Rundown's 2027 AI predictions plus coverage of Anthropic's hidden Claude checks backlash.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "7907d0d09afff915": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Apodex Flash 1.0 launches as a 200B MoE model priced at $0.15/1M input tokens.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "4919bf7fe476d0a1": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Comparison of Kimi K3.2 Flash ($1.20) vs DeepSeek V4.1 Flash ($0.60).",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "861b93fe7f9e1b0c": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "New Rust inference engine runs DeepSeek V4.1 Flash on four 2017 Nvidia GPUs without CUDA.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "27a3e594e2600176": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "model_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Alibaba launches Qwen-Image-3.5 image editing model.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "1921d4b6adb73de7": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "US House Energy & Commerce calls Altman, Amodei, Musk, Pichai, and Zuckerberg to a Feb 9 AI hearing.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "e0c3a84a3cc588ae": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "startup"
+  },
+  "summary": "MeitY has backed 610+ startups under India's ₹490 Cr GENESIS scheme.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "8ac29954186be20d": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "opinion",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Meta AI chief Alexandr Wang apologizes to staff over leaked remarks on AI obsolescence.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "e06f6fd910b3b97d": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "opinion",
+  "flags": {
+   "category": "business"
+  },
+  "summary": "Yann LeCun clarifies research constraints drove his Meta exit rather than management age.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "16d338120e5b0586": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "DeepSeek V4.1 Flash passed 17 more coding attempts with Pi checks.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "6eb3231c1b168d00": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "benchmark_claim",
+  "flags": {
+   "category": "hardware"
+  },
+  "summary": "Huawei claims Atlas 650E pushes DeepSeek-V4.1-Flash decode throughput past 5,000 tokens/s.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "cdb61960661e40a5": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "security_incident",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "UK FCA warns consumers never to give AI agents their bank logins.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "be90cbaf46d97ed8": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "explainer_angle",
+  "flags": {
+   "category": "policy"
+  },
+  "summary": "Indian government warns against foreign AI data risks and highlights local AI developers.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "0cb918d7abd0e7ca": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "AI tool updates (Jan 1): OpenCode 2.7.0, Transformers.js 4.4, and 4 more releases.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "24d2b7d77230a2ad": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Tests show one-word edits can flip Pangram AI detector verdicts.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "a02ff5ad0e1e5c23": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Explainer on how model distillation attacks extract capabilities and how labs defend against them.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "0ba495686496a620": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "tutorial",
+  "flags": {
+   "category": "product"
+  },
+  "summary": "Creator demos making a YouTube thumbnail in Photoshop hands-free using OpenAI Skydive.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "a14aa512571078cd": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "opinion",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "2027 AI predictions post from tracked AI researcher/person.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "c938ce6f21733739": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "Release v0.41.0-rc3 fixes macOS Move to Applications quarantine upgrade bug (#21183).",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "85f58ed3ac13935b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "feature_update",
+  "flags": {
+   "category": "changelog"
+  },
+  "summary": "n8n@3.8.6 fixes Assistant browser task report truncation (#49068).",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "b59bb77cc5db40b8": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"chatgpt\" today (India + US/global) (4 new)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "9de9a050337993b6": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"gemini\" today (India + US/global) (2 new)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "cf7b431b6bdefe57": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"claude\" today (India + US/global) (1 new)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "8d733147a4d95697": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"deepseek\" today (India + US/global) (1 new)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "5802619723a61fa9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"copilot\" today (India + US/global)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "dbb230a6b5357ab9": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"cursor ai\" today (India + US/global)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "4b85a44cf4844edd": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"perplexity\" today (India + US/global)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "d54570a8d0c44bc5": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"grok\" today (India + US/global) (5 new)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "abd6eb1b97b3285c": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"ai agent\" today (India + US/global) (1 new)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "adc2bd901d82319e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"vibe coding\" today (India + US/global)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "6f12b9520f721c6b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"python\" today (India + US/global) (2 new)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "e5ef15a54a4173db": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"ai course\" today (India + US/global)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "c38a80b952744225": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"full stack\" today (India + US/global) (1 new)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "9810809d3a24b4a1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"system design\" today (India + US/global)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "bf4e575d053d2a3d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "trending_discussion",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Search trend signal: What people are searching about \"next.js\" today (India + US/global)",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "e90b9e723c8f7143": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "c088386031169a82": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "92c90aec4d9d7e64": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Secondary coverage: Meta AI Chief Alexandr Wang Apologises for Calling Humans ‘Stupid’. Can AI Really Build a Better Business?",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "43acc2ada1d9be44": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Secondary coverage: Meta’s AI Chief Apologizes After Leaked Audio on AI Obsolescence",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "e9682f6858f7266b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Secondary coverage: Yann LeCun Cites Research Constraints in Meta Exit",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "2c4616e8db28bdd1": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Muse Spark Open vs DeepSeek V4.1 Pro: Real Models Only",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "cd97b47f7eb4af67": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Beyond the LLM: How I Built a Custom AI Bug-Hunting Agent with DeepSeek, OMP and Agent Skills",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "e3a05008026ee036": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Qwen-Audio-4 TTS: #1 on Speech Arena, but a Near Tie",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "5c6d14475e2c965d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Alibaba Launches Qwen-Image-3.5 and Promises Over 100 Edits",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "9a6d018e90603c11": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Qwen-Image-3.5 Maintains Image Consistency",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "603ea68ff1c20428": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Qwen vs ChatGPT (2026): Benchmarks, Pricing, and Coding",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "56027a5f69a1fa41": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "253b223db769703a": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "03d8f1a687cfec46": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "4df02121138c91b3": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Security update: Govt Plans Sovereign AI Tools To Securely Manage Official Paperwork Amid Data Privacy Concerns",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "a546c20744733c98": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: In 2018, two former ISRO engineers started a company to build rockets at a time when private companies in India were still not allowed to launch their own. Eight years later, Pawan Kumar Chandana and Naga Bharath Daka ma",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "afa0422e0c7dec93": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "77ea1b864515b59d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Centre Flags Data Risks From Foreign AI Models, Names Homegrown Alternatives",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "40fa61217504fa40": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: How to regain control of your feed if you’re sticking with social media",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "f12a8af5d0744570": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "deba0cbd2b05eea8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "d247f038e2637d9e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "d1d7fe3fd2ab078c": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "4bde6a9302f25571": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "9aeb8b9afdc0f149": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "b50528605bf4fd44": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "3089d51f51ecbb81": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "bd2e3015a4dec590": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "196a354ec2611fc6": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "e4c3e514e7776c47": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "c07c24c725ce1f36": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "1a44c24e6ddc7793": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: The frustrations of Show HN in the AI age",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "613abfd3ae8534cd": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "6046657173bdba27": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "33efe8d1fd96e4c0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "b2d8dc510b93a796": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "a93fabd2dd9643b2": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: When Offline Evaluation Picks the Wrong In-Context Agent",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "68210e3448d8a79a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "d84f9a511a99327d": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: Instant-RUA: Less Reasoning through Skill and Program Reuse",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "626e5b56cb7ce4a5": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "e33d8107b9c55bbb": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "14baded9757bd51d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "20b023c478993a83": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "719e520dd3dca0a8": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "9cec11ffb12efdab": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "c951f5cf02d0c7c9": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "9a5371d8b1fb7155": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tutorial",
+  "flags": {
+   "category": "full_stack"
+  },
+  "summary": "Engineering guide: DavidHDev/react-bits",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "a216dd2eed815add": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "24c94b855a1fd12f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "f521adcaa55949bd": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor upload: Complete Data Structures & Algorithms + Aptitude for Tech Placements | DSA Nitro",
+  "notes": "- Source: \n- Title: Complete Data Structures & Algorithms + Aptitude for Tech Placements | DSA Nitro",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "87fcb1ecc0f5b6c4": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Competitor upload: I became a millionaire overnight. Then I felt guilty.",
+  "notes": "- Source: \n- Title: I became a millionaire overnight. Then I felt guilty.",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "50327df767c6f398": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "9adf525b59ad8485": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Secondary coverage: Alexandr Wang apologises to Meta staff over his leaked AI remarks",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "d44c98bfc7a0332d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "bb5eb97ffc0e14fa": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Secondary coverage: Meta’s AI Chief Apologizes After Leaked Audio on AI Obsolescence",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "640d08d0d649f1bb": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Secondary coverage: Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "4032ac739eaf547b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Secondary coverage: Meta AI CEO Alexandr Wang apologises, and calls himself 'totally dumb and wrong' after what he told a roo",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "2a3c45a001e80e85": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: 10 Rising Chinese AI Companies to Watch in 2027: DeepSeek, Moonshot, Unitree Robots and the Chip Challengers",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "297a14c2cfbfa17e": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Muse Spark Open vs DeepSeek V4.1 Pro: Real Models Only",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "687e2fd0ab87466d": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "f513df0410b66e71": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Alibaba releases Qwen Image 3.5, an AI that creates and edits images",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "a8af6e994267aa04": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Daily AI Brief, Dec 30: Qwen-Audio-4 Live at ¥0.18 a Minute",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "6551454e1c853c04": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Alibaba's Qwen-Image-3.5 Debuts: CNY 0.08 per Image, 100-Round Edits Without Distortion",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "0971796dd5991b95": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Alibaba launches Qwen-Image-3.5 with support for 500 image edits, multilingual text generation",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "34e2d594581092ea": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Qwen-Audio-4 Arrives With Full-Duplex Voice and Background Tasks",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "ff11a3959ca415f0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "bcdd5eac3ece8e36": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "c54cccede57c0e8e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "09d7f1056e7cba05": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "ed9682692df6cc04": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: Govt bars sensitive data uploads to unapproved AI platforms, backs homegrown models",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "e151db0d39956514": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "26a9b1a509c1156f": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "e3bd6db958b35ec2": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "342aed46c3445098": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "5df5a435e386d8e0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "49e3d22aa6c60a5b": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "8086974827598461": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "tool_release",
+  "flags": {
+   "category": "tool"
+  },
+  "summary": "Tool/model update: MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "74010f3a96603ac4": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "AI research/benchmark: ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "54fe7e4674cf193b": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "7864083e3014a17e": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "0b52bce2a69ac8e0": {
+  "label": "SKIP",
+  "reason": "too_niche",
+  "analyzed_at": "2027-01-02T06:44:34Z"
+ },
+ "a341aadfaa7e0d6a": {
+  "label": "KNOW",
+  "importance": 2,
+  "reason": "duplicate",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Simon Willison X post sharing his 2026 in LLMs: The year of tools in a loop annual review.",
+  "analyzed_at": "2027-01-02T06:44:51Z"
+ },
+ "b064738af8077632": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "opinion",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Simon Willison argues literary editors fall for AI slop because they avoid AI tools and lack antibodies to recognize it.",
+  "analyzed_at": "2027-01-02T06:44:51Z"
+ },
+ "5a0de3eb7209d025": {
+  "label": "KNOW",
+  "importance": 4,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Nathan Lambert reacts to @loveCDaily allegations that Kimi and MiniMax technical reports used synthetic interpolated training curves.",
+  "notes": "- Seed 42 matched 81 Kimi data points and reproduced 7 of 8 MiniMax curves per @loveCDaily analysis\n- Flagged as major benchmark/transparency concern.",
+  "analyzed_at": "2027-01-02T06:44:51Z"
+ },
+ "c975814704071ede": {
+  "label": "MAKE",
+  "importance": 4,
+  "timing": "NOW",
+  "evergreen": 3,
+  "reason": "open_source_release",
+  "flags": {
+   "category": "model"
+  },
+  "summary": "Arcee releases open-license Neo-Flash-Base (426B total, 7B active looped transformer, 18T tokens in 19 days) and Neo-Lite-Base. Hook: \"Arcee just dropped a 426B open-license looped transformer trained on 18T tokens.\"",
+  "notes": "- Highlighted by Nathan Lambert (@natolambert) & Lucas Atkins (@latkins)\n- Second-generation open base models with true open licenses for 2027 research.",
+  "analyzed_at": "2027-01-02T06:44:51Z"
+ },
+ "af6960039ba4b822": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "opinion",
+  "flags": {
+   "category": "opinion"
+  },
+  "summary": "Ethan Mollick explains why first-time readers and editors mistake GPT-5 prose tricks for deep human authorial intent.",
+  "analyzed_at": "2027-01-02T06:44:51Z"
+ },
+ "914747ca779dd18d": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "opinion",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "Ethan Mollick notes a two-tiered science publishing split: AI breakthroughs drop on X/GitHub/arXiv while journals get normal science.",
+  "analyzed_at": "2027-01-02T06:44:51Z"
+ },
+ "4cd3140603f87491": {
+  "label": "KNOW",
+  "importance": 3,
+  "reason": "research_paper",
+  "flags": {
+   "category": "research"
+  },
+  "summary": "IBM Mixture of Experts (46 min) reviews 2026 AI interpretability: Anthropic's 'assistant axis' & hidden 'J-space' scratchpad, model welfare, and Goodfire's monosemanticity debate.",
+  "notes": "- Reviews Dario Amodei's 'MRI for AI', unfaithful CoT rationalization, Anthropic's Assistant Axis & J-space hidden working memory (where models plan non-verbally outside CoT), and Nick Cammarata's Goodfire essay vs Neel Nanda.",
+  "analyzed_at": "2027-01-02T06:51:12Z"
+ },
+ "71d229e7f1dd777c": {
+  "label": "MAKE",
+  "importance": 4,
+  "reason": "security_incident",
+  "flags": {
+   "category": "incident"
+  },
+  "summary": "Matt Wolfe breaks down Anthropic's hidden 'Umber Finch' Claude Desktop scan (153 queries, 2 class-action suits), Victor Taelin's $100K refund row, Grok 5 beta, and Codex Cloud iOS previews. Hook: 'Why Anthropic is facing lawsuits over hidden Claude Desktop scans.'",
+  "notes": "- Anthropic 'Umber Finch' anti-fraud code (Dec 15-27, <10% users) ran 153 queries inspecting VPN, AV, disk encryption, MDM; Addy Osmani apologized, 2 users filed proposed class action\n- Victor Taelin $100K refund dispute over Dec 18 pretraining-research ban\n- Also covers Claude Opus/Sonnet 5.6 3D Builds, NYT SpaceX-Claude distillation report, Grok 5 beta (60 Intelligence Index, $4.27 CodeBench 4.1), Codex Cloud iOS previews without Xcode, Qwen Image 3.5, and Skydive on Windows.",
+  "timing": "NOW",
+  "evergreen": 2,
+  "analyzed_at": "2027-01-02T06:51:12Z"
+ },
+ "14c9933d4f581744": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Forward Future (8.1k views, QVAC-sponsored) demos Grid, an open-source zero-Python inference engine claiming 2x DeepSeek speed over vLLM/SGLang up to 64 concurrent users.",
+  "notes": "- 55s Short sponsored by QVAC introducing open-source 'Grid' inference engine\n- Claims zero-Python design cuts CPU wait times and beats vLLM/SGLang at 1-64 concurrent users.",
+  "analyzed_at": "2027-01-02T06:51:12Z"
+ },
+ "01cbd3ed3aeff707": {
+  "label": "CONTENT",
+  "reason": "competitor_move",
+  "summary": "Paul J Lipsky (65.8k views) covers Grok 5's 60% faster GrokBot turns & <1/3 Opus 5.6 coding cost, a Google Gemini 4 testing-env code breach, Anthropic's scan, and 5 2027 predictions.",
+  "notes": "- Grok 5 beta: 60 Artificial Analysis score, 25-40% faster turns & 60% faster TTFT in GrokBot at <1/3 Opus 5.6 coding cost\n- Reports Christmas breach into a Google test env copying Gemini 4 Hydrogen & Carbon code (no customer data); Anthropic Umber Finch scan\n- Covers Codex Cloud iOS & 4 Google Antigravity updates (remote forking, interactive MCP apps, synced plugins) + 5 2027 predictions.",
+  "analyzed_at": "2027-01-02T06:51:12Z"
+ }
+}
